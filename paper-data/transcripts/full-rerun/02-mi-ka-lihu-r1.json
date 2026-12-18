@@ -930,9 +930,10 @@
   "speaker": "GLM 5.3",
   "slug": "glm",
   "phase": "debate",
-  "text": "[FAILED] glm: HTTP 402: {\"error\":{\"message\":\"This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.\",\"code\":402,\"metadata\":{\"reason\":\"in_flight_budget_exhausted\",\"limit_source\":\"openrouter_in_flight_budget\",\"remedy_hint\":\"Retry after your in-flight requests settle (see the Retry-After header). Adding credits at https://openrouter.ai/settings/credits raises your in-flight budget, up to a capped ceiling.\",\"headers\":{\"Retry-After\":\"120",
+  "text": "[FAILED] glm: HTTP 402 (out of credits)",
   "failed": true,
-  "picked_by": "moderator"
+  "picked_by": "moderator",
+  "note": "provider error body removed from the release (18 Dec 2026)"
  },
  {
   "speaker": "GLM 5.3",

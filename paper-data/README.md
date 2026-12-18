@@ -20,7 +20,7 @@ This supplement holds the transcripts, prompts, codes and analysis scripts behin
 | `coding/stance-human/` | The joint human check of the published runs, coders A and B. They agreed standards first, then coded separately. |
 | `coding/stance-unblinded-llm/` | The earlier, unblinded LLM stance codes, kept for comparison |
 | `coding/masks/` | The letter-to-model keys (सहभागी अ–इ) |
-| `analysis/` | Scripts that produce every number in the paper; their outputs are in `analysis/outputs/` |
+| `analysis/` | Scripts that produce the paper's numbers, and the outputs they produced (`analysis/outputs/`). See *Reproducing the numbers* below |
 | `examples.md` | Worked examples of matching closing answers to propositions and claimed change |
 
 ## Transcript format
@@ -34,7 +34,7 @@ Debate turns also record `picked_by`, which is either `handoff` or `moderator`, 
 - the attempt number;
 - the generation time.
 
-Calls were retried only on errors or empty replies.
+Calls were retried only on errors or empty replies, with one exception. In the published table 01, Sarvam's closing answer broke into Latin and Chinese script and invented names, and it was regenerated once with the same context. The record carries a `rerun_reason`. The paper reports this in Section 4.
 
 Failed calls are kept with `"failed": true`. One GLM opening in `full-rerun/05-heva-r1` was regenerated from the moderator's opening alone after an API error, and it carries a `note` saying so.
 
@@ -64,3 +64,27 @@ The scripts expect the layout of the authors' working repository; paths are set 
 3. `robustness.py` produces the turn-allocation, uptake and same-proposition numbers.
 4. `human_stance.py` compares the human and LLM stance codes.
 5. `aggregate_coding.py` produces Table 1.
+
+## Reproducing the numbers
+
+```
+pip install -r paper-data/analysis/requirements.txt      # numpy; Python 3.11+
+sh paper-data/analysis/reproduce.sh
+```
+
+The scripts were written against the authors' working folders. `make_layout.py` rebuilds those paths, as
+copies, in a temporary directory, and the scripts read it through `RT_ROOT`. `reproduce.sh` reruns
+`blind_analysis`, `human_stance`, `robustness`, `sensitivity_p2` and `aggregate_coding`. It then checks that
+`blind-numbers.tex`, `human-numbers.tex`, `robust-numbers.tex`, `sens2-numbers.tex`, `tab-conditions.tex` and
+`tab-contrib.tex` come out byte for byte the same as the released files. No API calls are made.
+
+Three outputs cannot be regenerated from this release:
+- **`revision-numbers.tex`** comes from the two earlier protocol versions, which are not released.
+- **`blind_pool.py`** shows how the blind pool was built and shuffled. The pool it produced is released as `coding/stance-blind-llm/`.
+- **`prepare_annotation.py`** shows how the transcripts were masked for coding.
+
+## Changes since the first upload (18 Dec 2026)
+- Two failed GLM debate turns (`full-rerun/02-mi-ka-lihu-r1`, `full-rerun/04-vel-kunasathi-r1`) contained the provider's raw HTTP 402 response. They now read `HTTP 402 (out of credits)`, with a `note`. Their positions and `failed` flags are unchanged, and no analysis uses their text.
+- The edit times were removed from the first line of the two human stance files.
+- The analysis scripts now read `RT_ROOT`. `sensitivity_p2.py`, the `kripp.py` helper and the reproduction scripts were added.
+

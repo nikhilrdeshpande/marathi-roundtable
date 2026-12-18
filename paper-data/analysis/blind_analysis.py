@@ -17,6 +17,7 @@ Comparisons (bootstrap 95% CIs, resampling table x model clusters):
 Writes paper-2-roundtable/figures/blind-numbers.tex and figures/tab-conditions.tex.
   .venv/bin/python paper-2-roundtable/scripts/blind_analysis.py
 """
+import os
 import csv
 import json
 import random
@@ -24,7 +25,8 @@ import statistics as st
 from collections import Counter, defaultdict
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[2]
+# RT_ROOT: the working layout built by make_layout.py (see README.md in this folder)
+ROOT = Path(os.environ["RT_ROOT"]) if os.environ.get("RT_ROOT") else Path(__file__).resolve().parents[2]
 BL = ROOT / "data-local/coding/blind"
 FIG = ROOT / "paper-2-roundtable/figures"
 KEY = json.loads((BL / "key.json").read_text())

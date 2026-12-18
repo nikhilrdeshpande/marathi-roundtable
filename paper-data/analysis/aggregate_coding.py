@@ -9,6 +9,7 @@ and prints everything.
   .venv/bin/python paper-2-roundtable/scripts/aggregate_coding.py
   .venv/bin/python paper-2-roundtable/scripts/aggregate_coding.py --agree data-local/coding/human/04-vel-kunasathi-coder1.csv data-local/coding/human/04-vel-kunasathi-coder2.csv
 """
+import os
 import argparse
 import csv
 import itertools
@@ -20,7 +21,8 @@ from pathlib import Path
 
 import numpy as np
 
-ROOT = Path(__file__).resolve().parents[2]
+# RT_ROOT: the working layout built by make_layout.py (see README.md in this folder)
+ROOT = Path(os.environ["RT_ROOT"]) if os.environ.get("RT_ROOT") else Path(__file__).resolve().parents[2]
 CODED = ROOT / "data-local/coding/claude"
 KEY = json.loads((ROOT / "data-local/roundtable-key.json").read_text())
 OUT = ROOT / "paper-2-roundtable/figures"
@@ -29,8 +31,7 @@ LABEL = {"claude": "Claude", "gemini": "Gemini", "gpt": "GPT", "glm": "GLM", "sa
 ACTS = ["question", "dig", "challenge", "confront", "praise", "redirect", "bring_in", "summary"]
 LETTER = re.compile(r"(?:सहभागी\s*)?([अबकडइ])")  # coders wrote bare letters ("अ;क"); "all" is not counted per panelist
 
-sys.path.insert(0, str(ROOT / "shared/analysis"))
-from recompute_ratings import kripp_alpha  # noqa: E402
+from kripp import kripp_alpha  # noqa: E402
 
 
 def ids(cell):

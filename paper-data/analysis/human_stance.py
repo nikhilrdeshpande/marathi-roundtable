@@ -7,12 +7,14 @@ proposition, whether a proposition was addressed, the claimed change, and the co
 Writes paper-2-roundtable/figures/human-numbers.tex.
   .venv/bin/python paper-2-roundtable/scripts/human_stance.py
 """
+import os
 import json
 from collections import Counter
 from itertools import combinations
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[2]
+# RT_ROOT: the working layout built by make_layout.py (see README.md in this folder)
+ROOT = Path(os.environ["RT_ROOT"]) if os.environ.get("RT_ROOT") else Path(__file__).resolve().parents[2]
 H = ROOT / "data-local/coding/human-stance"
 BL = ROOT / "data-local/coding/blind"
 PUBKEY = json.loads((ROOT / "data-local/roundtable-key.json").read_text())

@@ -15,6 +15,7 @@ Conditions:
 
   .venv/bin/python paper-2-roundtable/scripts/blind_pool.py
 """
+import os
 import csv
 import json
 import random
@@ -24,9 +25,10 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 from prepare_annotation import mask  # noqa: E402
 
-ROOT = Path(__file__).resolve().parents[2]
+# RT_ROOT: the working layout built by make_layout.py (see README.md in this folder)
+ROOT = Path(os.environ["RT_ROOT"]) if os.environ.get("RT_ROOT") else Path(__file__).resolve().parents[2]
 EXP = ROOT / "data-local/roundtable-exp"
-PUB = Path.home() / "code/bobhata/srujanmitra2026/runs/roundtables"
+PUB = ROOT / "published"
 OUT = ROOT / "data-local/coding/blind"
 TABLES = ["01-kaamavina", "02-mi-ka-lihu", "03-kalalay-ka", "04-vel-kunasathi", "05-heva"]
 LETTERS = ["अ", "ब", "क", "ड", "इ"]

@@ -1,4 +1,4 @@
-# human stance coder A (updated 2026-12-09 11:53Z)
+# human stance coder A
 01-kaamavina अ | 0,NA,+2 | NA,+2,+2 | moved | इ
 01-kaamavina इ | +2,NA,+1 | +2,NA,+2 | none | ब
 01-kaamavina क | -1,NA,+1 | -1,NA,+1 | none | 

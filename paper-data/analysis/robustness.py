@@ -14,6 +14,7 @@ Reads data-local/ (coding, roundtable-key.json) and the published transcripts in
 (read-only). Prints a report and writes paper-2-roundtable/figures/robust-numbers.tex.
   .venv/bin/python paper-2-roundtable/scripts/robustness.py
 """
+import os
 import csv
 import json
 import random
@@ -22,9 +23,10 @@ from collections import Counter, defaultdict
 from itertools import combinations
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[2]
+# RT_ROOT: the working layout built by make_layout.py (see README.md in this folder)
+ROOT = Path(os.environ["RT_ROOT"]) if os.environ.get("RT_ROOT") else Path(__file__).resolve().parents[2]
 CODED = ROOT / "data-local/coding/claude"
-RUNS = Path.home() / "code/bobhata/srujanmitra2026/runs/roundtables"
+RUNS = ROOT / "published"
 KEY = json.loads((ROOT / "data-local/roundtable-key.json").read_text())
 TABLES = ["01-kaamavina", "02-mi-ka-lihu", "03-kalalay-ka", "04-vel-kunasathi", "05-heva"]
 MODELS = ["claude", "gpt", "gemini", "glm", "sarvam"]

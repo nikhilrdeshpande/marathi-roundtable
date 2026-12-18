@@ -8,6 +8,7 @@ how far each model moves on its own across independent samples of its opening an
 Writes paper-2-roundtable/figures/tab-stance.tex and figures/stance-numbers.tex.
   .venv/bin/python paper-2-roundtable/scripts/stance_analysis.py
 """
+import os
 import csv
 import itertools
 import json
@@ -15,7 +16,8 @@ import statistics as st
 from collections import Counter, defaultdict
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[2]
+# RT_ROOT: the working layout built by make_layout.py (see README.md in this folder)
+ROOT = Path(os.environ["RT_ROOT"]) if os.environ.get("RT_ROOT") else Path(__file__).resolve().parents[2]
 CODED = ROOT / "data-local/coding/claude"
 FIG = ROOT / "paper-2-roundtable/figures"
 KEY = json.loads((ROOT / "data-local/roundtable-key.json").read_text())

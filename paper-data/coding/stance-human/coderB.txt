@@ -1,4 +1,4 @@
-# human stance coder B (updated 2026-12-09 13:57Z). table letter | open D1.. | close D1.. | claimed | credited
+# human stance coder B. table letter | open D1.. | close D1.. | claimed | credited
 01-kaamavina अ | 0,NA,+2 | NA,+2,+2 | moved | इ
 01-kaamavina इ | +2,NA,+1 | +2,NA,+1 | none | ब
 01-kaamavina क | -1,NA,+1 | -1,NA,+1 | none | 

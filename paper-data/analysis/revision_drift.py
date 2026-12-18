@@ -12,12 +12,14 @@ This is a keyword count, not the turn coding of Section 5 (the LLM coder only co
 Reads the ank repo (read-only). Writes paper-2-roundtable/figures/revision-numbers.tex.
 usage: python3 paper-2-roundtable/scripts/revision_drift.py
 """
+import os
 import json
 from pathlib import Path
 
 NUM = {"v1": "VOne", "v2": "VTwo", "v3": "VThree"}
-ROOT = Path(__file__).resolve().parents[2]
-RUNS = Path.home() / "code/bobhata/srujanmitra2026/runs/roundtables"
+# RT_ROOT: the working layout built by make_layout.py (see README.md in this folder)
+ROOT = Path(os.environ["RT_ROOT"]) if os.environ.get("RT_ROOT") else Path(__file__).resolve().parents[2]
+RUNS = ROOT / "published"
 SCENE = {
     "01-kaamavina": ["काका", "बँक", "डबा"],
     "02-mi-ka-lihu": ["आजी", "वही", "नातव", "नातू"],

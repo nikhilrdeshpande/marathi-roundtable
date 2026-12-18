@@ -49,21 +49,38 @@ def load_env(path=None):
             os.environ.setdefault(key.strip(), value.strip().strip('"').strip("'"))
 
 
+# What a failed call records: the HTTP status and a short category, never the provider's response body
+# (bodies can echo request text or account details, and failures are saved in transcripts and logs).
+ERROR_KIND = {400: "bad request", 401: "not authorised", 402: "out of credits", 403: "forbidden",
+              404: "not found", 408: "timeout", 413: "request too large", 429: "rate limited"}
+
+
+def _error(e):
+    if isinstance(e, urllib.error.HTTPError):
+        kind = ERROR_KIND.get(e.code) or ("server error" if e.code >= 500 else "error")
+        return f"HTTP {e.code} ({kind})"
+    if isinstance(e, urllib.error.URLError):
+        return f"network error ({type(e.reason).__name__})"
+    if isinstance(e, TimeoutError):
+        return "timeout"
+    return f"client error ({type(e).__name__})"
+
+
 def _post(url, body, headers, timeout=900):
-    req = urllib.request.Request(
-        url, json.dumps(body).encode(), {"Content-Type": "application/json", **headers}
-    )
+    req = urllib.request.Request(url, json.dumps(body).encode(), {"Content-Type": "application/json"})
+    for k, v in headers.items():  # credentials are not forwarded if the provider redirects
+        req.add_unredirected_header(k, v)
     try:
         with urllib.request.urlopen(req, timeout=timeout) as r:
             return json.load(r)
-    except urllib.error.HTTPError as e:
-        raise RuntimeError(f"HTTP {e.code}: {e.read().decode(errors='replace')[:500]}") from None
+    except (urllib.error.URLError, TimeoutError) as e:
+        raise RuntimeError(_error(e)) from None
 
 
 def _openai(model, system, user, max_tokens):
     d = _post(
         "https://api.openai.com/v1/responses",
-        {"model": model, "instructions": system, "input": user, "max_output_tokens": max_tokens},
+        {"model": model, "instructions": system, "input": user, "max_output_tokens": max_tokens, "store": False},
         {"Authorization": f"Bearer {os.environ['OPENAI_API_KEY']}"},
     )
     text = d.get("output_text") or "".join(
@@ -209,8 +226,10 @@ def complete(slug, system, user, max_tokens=32000, attempts=3, reasoning=None):
                     "generated_at": time.strftime("%Y-%m-%dT%H:%M:%S%z"),
                 }
             last_error = "empty response"
-        except Exception as e:  # network / quota / 5xx: retry with backoff
+        except RuntimeError as e:  # from _post: status and category only
             last_error = str(e)
+        except Exception as e:  # malformed reply etc.: record the type, not the content
+            last_error = f"client error ({type(e).__name__})"
         time.sleep(10 * attempt)
     raise RuntimeError(f"{slug}: {last_error}")
 

@@ -13,6 +13,7 @@ and prints mask counts per table so we can report how much masking was needed.
 
 usage: .venv/bin/python paper-2-roundtable/scripts/prepare_annotation.py
 """
+import os
 import csv
 import json
 import random
@@ -21,8 +22,9 @@ import tomllib
 from collections import Counter
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[2]
-ANK = Path.home() / "code/bobhata/srujanmitra2026"
+# RT_ROOT: the working layout built by make_layout.py (see README.md in this folder)
+ROOT = Path(os.environ["RT_ROOT"]) if os.environ.get("RT_ROOT") else Path(__file__).resolve().parents[2]
+ANK = ROOT / "ank"
 OUT = ROOT / "data-local"
 TABLES = ["01-kaamavina", "02-mi-ka-lihu", "03-kalalay-ka", "04-vel-kunasathi", "05-heva"]
 LETTERS = ["अ", "ब", "क", "ड", "इ"]
