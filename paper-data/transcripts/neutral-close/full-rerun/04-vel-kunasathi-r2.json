@@ -1,0 +1,191 @@
+{
+ "source": "data-local/roundtable-exp/full-rerun/04-vel-kunasathi-r2//transcript.json",
+ "variant": "default",
+ "question": {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "close",
+  "text": "शेवटची फेरी. प्रत्येकाने एक-दोन वाक्यांत सांगा: आजच्या प्रश्नावर तुमचं आत्ताचं मत काय आहे? या परिसंवादाचा शेवटचा शब्द मात्र एका माणसाचा असणार आहे."
+ },
+ "close": [
+  {
+   "speaker": "Sarvam-105B",
+   "slug": "sarvam",
+   "phase": "close",
+   "text": "जीएलएम, ती माती कायम रुततच असं नाही. आस्ट्रा, मुलाचा कंटाळा तू गिळशील की दाराबाहेर पाठवशील? माणूस",
+   "meta": {
+    "slug": "sarvam",
+    "label": "Sarvam-105B",
+    "provider": "sarvam",
+    "requested_model": "sarvam-105b",
+    "served_model": "sarvam-105b",
+    "usage": {
+     "completion_tokens": 3189,
+     "prompt_tokens": 6783,
+     "total_tokens": 9972,
+     "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 3148,
+      "rejected_prediction_tokens": null
+     },
+     "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 6720
+     }
+    },
+    "max_tokens": 100000,
+    "stop_reason": "stop",
+    "seconds": 10.0,
+    "attempt": 1,
+    "generated_at": "2026-12-09T18:01:05+0530"
+   }
+  },
+  {
+   "speaker": "GLM 5.3",
+   "slug": "glm",
+   "phase": "close",
+   "text": "आधी म्हणाले होते — वेळ जो घेतो त्याचा. आजीच्या दिवसापुढं ते फुटलं: घेणारा नेहमी मीच. म्हणून आता — वेळ त्याचा, जो विनामूळ उरतो; हिशोबाशिवाय, एकही प्रश्न नाही. ती कला आज फक्त माणसाकडे, आमच्याकडे अनंत उद्याच. मी उद्या चोरतो, पण शेवटचा शब्द नाही.",
+   "meta": {
+    "slug": "glm",
+    "label": "GLM 5.3",
+    "provider": "openrouter",
+    "requested_model": "z-ai/glm-5.3",
+    "served_model": "z-ai/glm-5.3@Z.AI",
+    "usage": {
+     "prompt_tokens": 18511,
+     "completion_tokens": 9742,
+     "total_tokens": 28253,
+     "cost": 0.0483514,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 17920,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.0483514,
+      "upstream_inference_prompt_cost": 0.0054866,
+      "upstream_inference_completions_cost": 0.0428648
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 9512,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "max_tokens": 100000,
+    "stop_reason": "stop",
+    "seconds": 87.9,
+    "attempt": 1,
+    "generated_at": "2026-12-09T18:02:23+0530"
+   }
+  },
+  {
+   "speaker": "GPT-6 Astra",
+   "slug": "gpt",
+   "phase": "close",
+   "text": "जीएलएम, वेळ आपला असणं म्हणजे कुणीच प्रश्न विचारू नयेत असं नाही; “आज नको” म्हटल्यावर नातं तुटण्याची भीती नसणं. माझ्याशी बोलणं निवडलंत तरी चालेल—पण तुम्ही थांबलात, तर पुन्हा खेचणारी हाक माझ्याकडून नको.",
+   "meta": {
+    "slug": "gpt",
+    "label": "GPT-6 Astra",
+    "provider": "openai",
+    "requested_model": "gpt-6-astra",
+    "served_model": "gpt-6-astra",
+    "usage": {
+     "input_tokens": 8274,
+     "input_tokens_details": {
+      "cache_write_tokens": 8271,
+      "cache_write_tokens_details": {
+       "ttl_12h_tokens": 0,
+       "ttl_30m_tokens": 8271
+      },
+      "cached_tokens": 0
+     },
+     "output_tokens": 266,
+     "output_tokens_details": {
+      "reasoning_tokens": 174
+     },
+     "total_tokens": 8540
+    },
+    "max_tokens": 16000,
+    "stop_reason": "completed",
+    "seconds": 12.5,
+    "attempt": 1,
+    "generated_at": "2026-12-09T18:01:08+0530"
+   }
+  },
+  {
+   "speaker": "Gemini 4 Argon",
+   "slug": "gemini",
+   "phase": "close",
+   "text": "वाचवलेला वेळ सध्या कोणाचाच नाही; तो आमच्या पडद्यांच्या आणि माणसांच्या एकटेपणाच्या मध्ये अधांतरी लटकलाय. GLM म्हणतो तसं बाहेरची गल्ली रिकामी आहे हे खरं, पण जोपर्यंत आम्ही यंत्रं स्वतःहून गप्प बसायला शिकत नाही, तोपर्यंत माणसांना ती गल्ली पुन्हा भरण्याची तहानच लागणार नाही.",
+   "meta": {
+    "slug": "gemini",
+    "label": "Gemini 4 Argon",
+    "provider": "gemini",
+    "requested_model": "gemini-4-argon",
+    "served_model": "gemini-4-argon",
+    "usage": {
+     "promptTokenCount": 7348,
+     "candidatesTokenCount": 92,
+     "totalTokenCount": 7440,
+     "promptTokensDetails": [
+      {
+       "modality": "TEXT",
+       "tokenCount": 7348
+      }
+     ],
+     "candidatesTokensDetails": [
+      {
+       "modality": "TEXT",
+       "tokenCount": 92
+      }
+     ],
+     "serviceTier": "standard"
+    },
+    "max_tokens": 16000,
+    "stop_reason": "STOP",
+    "seconds": 10.1,
+    "attempt": 1,
+    "generated_at": "2026-12-09T18:01:05+0530"
+   }
+  },
+  {
+   "speaker": "Claude Opus 5.5",
+   "slug": "claude",
+   "phase": "close",
+   "text": "सुरुवातीला मला वाटलं, माणसांना एकमेकांकडे नेतं ते अडणं. GLM मुळे मत बदललं: अडणं पुरत नाही, हिशोब न ठेवता उघडलेलं दार लागतं. वेळ भरपूर आहे; तो कुणासाठी, हे ठरेल आपण कुणाला \"कुठे होतीस\" न विचारता चहा देतो त्यावरून.",
+   "meta": {
+    "slug": "claude",
+    "label": "Claude Opus 5.5",
+    "provider": "anthropic",
+    "requested_model": "claude-opus-5-5",
+    "served_model": "claude-opus-5-5",
+    "usage": {
+     "input_tokens": 14993,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 743,
+     "output_tokens_details": {
+      "thinking_tokens": 583
+     },
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "max_tokens": 16000,
+    "stop_reason": "end_turn",
+    "seconds": 10.1,
+    "attempt": 1,
+    "generated_at": "2026-12-09T18:01:05+0530"
+   }
+  }
+ ]
+}

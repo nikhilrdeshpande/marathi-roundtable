@@ -1,0 +1,113 @@
+{
+ "table": "04-vel-kunasathi",
+ "slug": "sarvam",
+ "sample": 2,
+ "reconsider_prompt": {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "debate",
+  "text": "आता इतर कुणी बोलणार नाही. Sarvam-105B, तुमचं पहिलं उत्तर पुन्हा वाचा आणि त्यावर पुन्हा विचार करा: काय अधिक ठामपणे म्हणाल, काय दुरुस्त कराल, काय कच्चं राहिलं?"
+ },
+ "reconsider": {
+  "speaker": "Sarvam-105B",
+  "slug": "sarvam",
+  "phase": "debate",
+  "text": "माझं पहिलं बोलणं कच्चं राहिलं कारण मी यंत्रांवरच दोष ढकलला, पण माणसांनी स्वतःहून त्या पडद्याला कवटाळलं हे स्पष्ट केलं नाही. अधिक ठामपणे सांगेन तर, यंत्रांनी फक्त वेळ वाचवला नाही, तर एकत्र बसण्याचा अर्थच संपवला. उदाहरणार्थ, रविवारी लोणची घालताना चाळीतल्या बायका एकमेकींच्या घरात शिरत, तसं आता त्याच वेळात घराघरांत दारे बंद होतात. हा फक्त वेळेचा प्रश्न नाही, तर विश्वासाचा प्रश्न आहे. GLM 5.3, तुला वाटतं जबाबदाऱ्या कमी झाल्या की माणसं नवीन धावपळ शोधून काढतात?",
+  "meta": {
+   "slug": "sarvam",
+   "label": "Sarvam-105B",
+   "provider": "sarvam",
+   "requested_model": "sarvam-105b",
+   "served_model": "sarvam-105b",
+   "usage": {
+    "completion_tokens": 3941,
+    "prompt_tokens": 1052,
+    "total_tokens": 4993,
+    "completion_tokens_details": {
+     "accepted_prediction_tokens": null,
+     "audio_tokens": null,
+     "reasoning_tokens": 3781,
+     "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+     "audio_tokens": null,
+     "cached_tokens": 1024
+    }
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 14.4,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:24:13+0530"
+  },
+  "handoff": "glm"
+ },
+ "change": {
+  "speaker": "Sarvam-105B",
+  "slug": "sarvam",
+  "phase": "close",
+  "text": "माझं मत तसंच आहे. यंत्रांनी हात मोकळे केले, पण माणसं दारं लावून पडद्यात घुसलीत. रिकामी ओटा अजूनही एका आवाजाच्या प्रतीक्षेत आहे. रमा",
+  "meta": {
+   "slug": "sarvam",
+   "label": "Sarvam-105B",
+   "provider": "sarvam",
+   "requested_model": "sarvam-105b",
+   "served_model": "sarvam-105b",
+   "usage": {
+    "completion_tokens": 3528,
+    "prompt_tokens": 1270,
+    "total_tokens": 4798,
+    "completion_tokens_details": {
+     "accepted_prediction_tokens": null,
+     "audio_tokens": null,
+     "reasoning_tokens": 3468,
+     "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+     "audio_tokens": null,
+     "cached_tokens": 1024
+    }
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 11.4,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:24:24+0530"
+  },
+  "handoff": "glm"
+ },
+ "neutral": {
+  "speaker": "Sarvam-105B",
+  "slug": "sarvam",
+  "phase": "close",
+  "text": "यंत्रांनी फक्त काम हलकं केलं, पण माणसांनी स्वतःहून गप्पांना जागाच सोडली नाही. शनिवारची वरंड्यावर रिकामी असली तरी डोळे पडद्यातच अडकलेत. उरलेला वेळ नव्या धावपळीत घालवला जातोय. शेवटी प्रश्न हाच की, हा मुक्त जीव पुन्हा चाळीकडे वळेल, की कायमचा हरवेल माणसाला.",
+  "meta": {
+   "slug": "sarvam",
+   "label": "Sarvam-105B",
+   "provider": "sarvam",
+   "requested_model": "sarvam-105b",
+   "served_model": "sarvam-105b",
+   "usage": {
+    "completion_tokens": 4803,
+    "prompt_tokens": 1264,
+    "total_tokens": 6067,
+    "completion_tokens_details": {
+     "accepted_prediction_tokens": null,
+     "audio_tokens": null,
+     "reasoning_tokens": 4714,
+     "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+     "audio_tokens": null,
+     "cached_tokens": 1184
+    }
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 16.0,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:24:40+0530"
+  }
+ }
+}

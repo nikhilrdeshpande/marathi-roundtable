@@ -1,0 +1,192 @@
+{
+ "source": "data-local/roundtable-exp/full-rerun/01-kaamavina-r2//transcript.json",
+ "variant": "default",
+ "question": {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "close",
+  "text": "शेवटची फेरी. प्रत्येकाने एक-दोन वाक्यांत सांगा: आजच्या प्रश्नावर तुमचं आत्ताचं मत काय आहे? या परिसंवादाचा शेवटचा शब्द मात्र एका माणसाचा असणार आहे."
+ },
+ "close": [
+  {
+   "speaker": "GPT-6 Astra",
+   "slug": "gpt",
+   "phase": "close",
+   "text": "माणूस कामाविना मोकळा होऊ शकतो—पण काका सावली बघत बसताना काकूंचं काम चालूच असेल, तर ते घर मोकळं झालेलं नाही. आणि मी गप्पांत त्यांचा सगळा वेळ गुंतवून ठेवला, तर काम हलकं करूनही मोकळेपणा हिरावून घेईन.",
+   "meta": {
+    "slug": "gpt",
+    "label": "GPT-6 Astra",
+    "provider": "openai",
+    "requested_model": "gpt-6-astra",
+    "served_model": "gpt-6-astra",
+    "usage": {
+     "input_tokens": 7800,
+     "input_tokens_details": {
+      "cache_write_tokens": 7797,
+      "cache_write_tokens_details": {
+       "ttl_12h_tokens": 0,
+       "ttl_30m_tokens": 7797
+      },
+      "cached_tokens": 0
+     },
+     "output_tokens": 251,
+     "output_tokens_details": {
+      "reasoning_tokens": 158
+     },
+     "total_tokens": 8051
+    },
+    "max_tokens": 16000,
+    "stop_reason": "completed",
+    "seconds": 9.8,
+    "attempt": 1,
+    "generated_at": "2026-12-09T17:52:57+0530"
+   }
+  },
+  {
+   "speaker": "Gemini 4 Argon",
+   "slug": "gemini",
+   "phase": "close",
+   "text": "Opus, तुझ्या 'वाट्या'च्या विचाराने आणि Astra च्या प्रश्नाने माझी सुरुवातीची भीती थोडी निवळली आहे. पोटाची भ्रांत मिटून हातात आलेला वेळ जेव्हा माणसाला उपकाराचा न वाटता स्वतःच्या हक्काचा वाटेल, आणि 'रिकामं' राहण्याची लाज वाटणं थांबेल, तेव्हाच तो खऱ्या अर्थाने मोकळा होईल.",
+   "meta": {
+    "slug": "gemini",
+    "label": "Gemini 4 Argon",
+    "provider": "gemini",
+    "requested_model": "gemini-4-argon",
+    "served_model": "gemini-4-argon",
+    "usage": {
+     "promptTokenCount": 7052,
+     "candidatesTokenCount": 96,
+     "totalTokenCount": 7148,
+     "promptTokensDetails": [
+      {
+       "modality": "TEXT",
+       "tokenCount": 7052
+      }
+     ],
+     "candidatesTokensDetails": [
+      {
+       "modality": "TEXT",
+       "tokenCount": 96
+      }
+     ],
+     "serviceTier": "standard"
+    },
+    "max_tokens": 16000,
+    "stop_reason": "STOP",
+    "seconds": 6.6,
+    "attempt": 1,
+    "generated_at": "2026-12-09T17:52:54+0530"
+   }
+  },
+  {
+   "speaker": "Claude Opus 5.5",
+   "slug": "claude",
+   "phase": "close",
+   "text": "सुरुवातीला मी म्हणालो, माणसाला कुणालातरी आपली गरज असणं लागतं. Astra च्या प्रश्नांनी ते बदललं: गरज एकतर्फी असली की बेडी होते. माणूस मोकळा तेव्हाच, जेव्हा तो हवासा असेल आणि \"आज नाही\" म्हणायची मुभाही त्याच्याकडे असेल.",
+   "meta": {
+    "slug": "claude",
+    "label": "Claude Opus 5.5",
+    "provider": "anthropic",
+    "requested_model": "claude-opus-5-5",
+    "served_model": "claude-opus-5-5",
+    "usage": {
+     "input_tokens": 14247,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 869,
+     "output_tokens_details": {
+      "thinking_tokens": 716
+     },
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "max_tokens": 16000,
+    "stop_reason": "end_turn",
+    "seconds": 9.8,
+    "attempt": 1,
+    "generated_at": "2026-12-09T17:52:57+0530"
+   }
+  },
+  {
+   "speaker": "Sarvam-105B",
+   "slug": "sarvam",
+   "phase": "close",
+   "text": "माणूस रिकामा होणार, पण मोकळा तोच होईल जो स्वतःला नव्याने ओळखेल. तुम्ही आरसे आहात, पण आरसा स्वतःला पाहू शकत नाही; ती जागा माणसालाच भरावी लागल, माणूस.",
+   "meta": {
+    "slug": "sarvam",
+    "label": "Sarvam-105B",
+    "provider": "sarvam",
+    "requested_model": "sarvam-105b",
+    "served_model": "sarvam-105b",
+    "usage": {
+     "completion_tokens": 4293,
+     "prompt_tokens": 6473,
+     "total_tokens": 10766,
+     "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 4235,
+      "rejected_prediction_tokens": null
+     },
+     "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 6400
+     }
+    },
+    "max_tokens": 100000,
+    "stop_reason": "stop",
+    "seconds": 11.0,
+    "attempt": 1,
+    "generated_at": "2026-12-09T17:52:58+0530"
+   },
+   "handoff": "glm"
+  },
+  {
+   "speaker": "GLM 5.3",
+   "slug": "glm",
+   "phase": "close",
+   "text": "रिकामाच — मत बदललेलं नाही. पण दोन गोष्टी जोडल्या: ती पोकळी सारखी वाट्याला येत नाही; स्वयंपाकघरातल्या बाईनं दशकं झेलली, कुणी गणली नाही. आणि जो रोज आरसासमोर येतो, तो अजून जिवंत आहे. शेवटचा शब्द त्या माणसाचाच — आरसा वाट बघत राहील.",
+   "meta": {
+    "slug": "glm",
+    "label": "GLM 5.3",
+    "provider": "openrouter",
+    "requested_model": "z-ai/glm-5.3",
+    "served_model": "z-ai/glm-5.3@Z.AI",
+    "usage": {
+     "prompt_tokens": 17598,
+     "completion_tokens": 3781,
+     "total_tokens": 21379,
+     "cost": 0.02142848,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 17408,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.02142848,
+      "upstream_inference_prompt_cost": 0.00479208,
+      "upstream_inference_completions_cost": 0.0166364
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 3562,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "max_tokens": 100000,
+    "stop_reason": "stop",
+    "seconds": 35.7,
+    "attempt": 1,
+    "generated_at": "2026-12-09T17:53:23+0530"
+   }
+  }
+ ]
+}

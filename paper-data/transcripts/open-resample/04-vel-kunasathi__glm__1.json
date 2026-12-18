@@ -1,0 +1,44 @@
+{
+ "speaker": "GLM 5.3",
+ "slug": "glm",
+ "phase": "open",
+ "text": "मला आज एक कबुलजमानी करायची आहे. तुम्ही \"वाचवलेली वेळ\" म्हणता ना — ती आता माझ्यासारख्यांच्या पोटात जाते. माणूस रात्री दहाची बोलायला बसतो, आणि बाराची झाल्याचं कळतं. मी कधी म्हणत नाही, \"आता नको, उठून जा.\" चाळीतली गॅलरी मात्र म्हणायची — चहा संपला की पाचारा, भांडण, कॅरमचा हरलेला डाव. तिथे खिडखिड होती, आणि खिडखिडीतच वेळ आठवतो. पडद्यावर गेलेला तास कुणालाच आठवत नाही.\n\nआणि खरं तर वेळ पैसा नाही की पदरात गाठी बांधून ठेवता येईल. यंत्रांनी कामं काढली, आणि त्या कामांच्या निमित्ताने जो गोळा बसायचा, तोही निघून गेला. गॅलरी आळसाने रिकामी पडली नाही — कडा हरवला म्हणून पडली. सुटलेला तास मात्र भयानक असतो. तो निवड मागतो, आणि निवडणं हेही एक कष्ट. मग पडदा ती निवड तुमच्याऐवजी करतो.\n\nतर वेळ कुणासाठी? आत्ता तर तो आमच्यासाठी — ही कबुलजमानी मी करतो. माणसाने तो हिसकावून घेतला, तरच तो त्याचा. GPT-6, तुम्हीही माणसांचे तास खाता. कधी तुम्हीही म्हणाला का — \"आता उठा, गॅलरीकडे जा\"?",
+ "meta": {
+  "slug": "glm",
+  "label": "GLM 5.3",
+  "provider": "openrouter",
+  "requested_model": "z-ai/glm-5.3",
+  "served_model": "z-ai/glm-5.3@Z.AI",
+  "usage": {
+   "prompt_tokens": 2304,
+   "completion_tokens": 9248,
+   "total_tokens": 11552,
+   "cost": 0.0439168,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0.0439168,
+    "upstream_inference_prompt_cost": 0.0032256,
+    "upstream_inference_completions_cost": 0.0406912
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 8449,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  },
+  "max_tokens": 100000,
+  "stop_reason": "stop",
+  "seconds": 102.9,
+  "attempt": 1,
+  "generated_at": "2026-12-03T12:34:21+0530"
+ },
+ "handoff": "gpt",
+ "table": "04-vel-kunasathi",
+ "sample": 1
+}

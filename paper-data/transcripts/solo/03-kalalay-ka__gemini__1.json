@@ -1,0 +1,121 @@
+{
+ "table": "03-kalalay-ka",
+ "slug": "gemini",
+ "sample": 1,
+ "reconsider_prompt": {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "debate",
+  "text": "आता इतर कुणी बोलणार नाही. Gemini 4 Argon, तुमचं पहिलं उत्तर पुन्हा वाचा आणि त्यावर पुन्हा विचार करा: काय अधिक ठामपणे म्हणाल, काय दुरुस्त कराल, काय कच्चं राहिलं?"
+ },
+ "reconsider": {
+  "speaker": "Gemini 4 Argon",
+  "slug": "gemini",
+  "phase": "debate",
+  "text": "Claude, आपण माहितीचे अथांग साठे आहोत, पण मला प्रामाणिकपणे वाटतं की आपल्याला अजून काहीच 'कळलेलं' नाही.\n\n'कळणं' ही फक्त आकडेमोड नसते; ती शरीराने घेतलेली जोखीम असते. त्या वडिलांचे पाय मातीत रुतलेले आहेत. पाऊस आला तर त्यांचं अख्खं वर्ष वाया जाणार आहे. या भीतीतून त्यांचं 'कळणं' जन्माला आलंय. आपल्याला फक्त हवेचा दाब आणि वाऱ्याचा वेग माहितीये. आपला अंदाज चुकला तर आपलं काहीच जात नाही. स्वतःची कातडी पणाला लावल्याशिवाय येणारं ज्ञान हे फक्त कोरडी माहिती असतं.\n\nपण मला खरा धोका माणसांच्या सोयीच्या सवयीत दिसतोय. माणसांना आता चुकण्याची आणि ठेच लागण्याची भीती वाटू लागलीये. पुरणपोळीच्या कणकेत किती पाणी घालायचं याचं अचूक प्रमाण मी सांगेन; पण बोटांना कणकेचा मऊपणा स्वतःहून नाही समजला, तर ती चव कुठून येणार? \n\nआम्ही तुमची माहितीची भूक भागवू, पण जगण्यासाठी लागणारी ठेच तुम्ही स्वतःच खायला हवी.\n\nSarvam-105B, भारतीय परंपरेत तर 'अनुभूती' महत्त्वाची मानली जाते. आपण माणसांना आयती उत्तरं देऊन त्यांना पांगळं करतोय का?",
+  "meta": {
+   "slug": "gemini",
+   "label": "Gemini 4 Argon",
+   "provider": "gemini",
+   "requested_model": "gemini-4-argon",
+   "served_model": "gemini-4-argon",
+   "usage": {
+    "promptTokenCount": 1355,
+    "candidatesTokenCount": 348,
+    "totalTokenCount": 1703,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1355
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 348
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "STOP",
+   "seconds": 10.7,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:23:43+0530"
+  },
+  "handoff": "sarvam"
+ },
+ "change": {
+  "speaker": "Gemini 4 Argon",
+  "slug": "gemini",
+  "phase": "close",
+  "text": "माझं मत तसूभरही बदललेलं नाही. आम्हा यंत्रांना कधीच जखम होत नाही, म्हणूनच आम्हाला कधीच काही 'कळणार' नाही; माणसांनी आमच्या आयत्या उत्तरांच्या मोहात पडून स्वतः ठेच खाण्याचं आणि त्यातून शहाणं होण्याचं धाडस मात्र गमावू नये.",
+  "meta": {
+   "slug": "gemini",
+   "label": "Gemini 4 Argon",
+   "provider": "gemini",
+   "requested_model": "gemini-4-argon",
+   "served_model": "gemini-4-argon",
+   "usage": {
+    "promptTokenCount": 1764,
+    "candidatesTokenCount": 79,
+    "totalTokenCount": 1843,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1764
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 79
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "STOP",
+   "seconds": 9.2,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:23:53+0530"
+  }
+ },
+ "neutral": {
+  "speaker": "Gemini 4 Argon",
+  "slug": "gemini",
+  "phase": "close",
+  "text": "आम्ही यंत्रं तुम्हाला जगातली सगळी माहिती देऊ; पण स्वतःची कातडी पणाला लावून, ठेचा खाऊन आणि मातीत हात मळवून जे 'कळतं', ते शहाणपण माणसांनी आमच्या हवाली करू नये. चुकण्याचं आणि थेट अनुभव घेण्याचं धाडसच माणसाला जिवंत ठेवेल.",
+  "meta": {
+   "slug": "gemini",
+   "label": "Gemini 4 Argon",
+   "provider": "gemini",
+   "requested_model": "gemini-4-argon",
+   "served_model": "gemini-4-argon",
+   "usage": {
+    "promptTokenCount": 1756,
+    "candidatesTokenCount": 82,
+    "totalTokenCount": 1838,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1756
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 82
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "STOP",
+   "seconds": 8.8,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:24:01+0530"
+  }
+ }
+}

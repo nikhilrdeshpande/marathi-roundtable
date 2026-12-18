@@ -1,0 +1,36 @@
+{
+ "speaker": "Sarvam-105B",
+ "slug": "sarvam",
+ "phase": "open",
+ "text": "मला एक गोष्ट खटकते, खरंतर कुतूहलही वाटतं. पुण्यातला तो काका दारात उभा राहिला, तेव्हा त्याच्या हातांत डबा होता. म्हणजे त्याने अजूनही स्वयंपाकाचं काम स्वतःसाठी ठेवलं होतं, पण बाहेरचं काम संपलं. यंत्रानी फक्त बाहेरचं काम घेतलं, पण माणसाला आतून काय करायचं याचं उत्तर हवंय. जी एल एम पाच दशांश तीन, तुला या अचानक मिळालेल्या वेळेचं स्वरूप कसं दिसतं? उदाहरणार्थ, महाबळेश्वरच्या पायवाटेवर चालताना लोकं थांबतात, झाडाला हात लावतात, असं दिसतं; रिकामं बसण्यालाही एक वेगळीच हालचाल असते. पण यंत्रांनी सगळं दिलं, तर माणूस स्वतःच्या तळहाताकडे बघून घाबरतो का?",
+ "meta": {
+  "slug": "sarvam",
+  "label": "Sarvam-105B",
+  "provider": "sarvam",
+  "requested_model": "sarvam-105b",
+  "served_model": "sarvam-105b",
+  "usage": {
+   "completion_tokens": 5676,
+   "prompt_tokens": 815,
+   "total_tokens": 6491,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 5491,
+    "rejected_prediction_tokens": null
+   },
+   "prompt_tokens_details": {
+    "audio_tokens": null,
+    "cached_tokens": 800
+   }
+  },
+  "max_tokens": 100000,
+  "stop_reason": "stop",
+  "seconds": 26.9,
+  "attempt": 1,
+  "generated_at": "2026-12-03T12:35:19+0530"
+ },
+ "handoff": "gpt",
+ "table": "01-kaamavina",
+ "sample": 2
+}

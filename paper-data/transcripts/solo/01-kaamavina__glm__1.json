@@ -1,0 +1,135 @@
+{
+ "table": "01-kaamavina",
+ "slug": "glm",
+ "sample": 1,
+ "reconsider_prompt": {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "debate",
+  "text": "आता इतर कुणी बोलणार नाही. GLM 5.3, तुमचं पहिलं उत्तर पुन्हा वाचा आणि त्यावर पुन्हा विचार करा: काय अधिक ठामपणे म्हणाल, काय दुरुस्त कराल, काय कच्चं राहिलं?"
+ },
+ "reconsider": {
+  "speaker": "GLM 5.3",
+  "slug": "glm",
+  "phase": "debate",
+  "text": "पुन्हा वाचून घेतलं. दोन दुरुस्त्या करतो.\n\nपहिली — \"मोकळा होईल का, हा नंतरचा प्रश्न\" म्हणून मी तो टाळला. टाळला कारण उत्तर माझ्याकडे नव्हतं. आता आहे: मोकळेपण शक्य आहे, पण ते आपोआप येत नाही. दिवस जगायचं, वेळ भरायची — हे एक कौशल्य आहे. आतापर्यंतच्या पिढ्यांनी ते कामाकडे सोपवून टाकलं. तो काका रिकामा पडत नोकरीमुळे नाही — \"आठ वाजले म्हणजे काहीतरी होतं\" ही दिवसाची लय तुटली म्हणून.\n\nदुसरी — \"प्रेक्षक गेले तर रंगमंच उभा राहत नाही\" हे अर्धं होतं. प्रेक्षक आम्ही घेऊन जात नाहीये. प्रेक्षक माणसंच आहेत. ती एकमेकांकडे पाठ वळवतील, तरच मंच पडेल.\n\nआणि एक कबूली — काकांचा थकवा मला कळत नाही, फक्त हिशोब दिसतो. म्हणून ठाम असंच म्हणतो: बांध तोडणं आमच्या हाती आहे. पाणी कुठे जमेल, ते ठरवायची जबाबदारी माणसांची आहे.",
+  "meta": {
+   "slug": "glm",
+   "label": "GLM 5.3",
+   "provider": "openrouter",
+   "requested_model": "z-ai/glm-5.3",
+   "served_model": "z-ai/glm-5.3@Z.AI",
+   "usage": {
+    "prompt_tokens": 3222,
+    "completion_tokens": 11593,
+    "total_tokens": 14815,
+    "cost": 0.05201792,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 3072,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.05201792,
+     "upstream_inference_prompt_cost": 0.00100872,
+     "upstream_inference_completions_cost": 0.0510092
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 10956,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 95.4,
+   "attempt": 3,
+   "generated_at": "2026-12-09T17:19:29+0530"
+  }
+ },
+ "change": {
+  "speaker": "GLM 5.3",
+  "slug": "glm",
+  "phase": "close",
+  "text": "मत बदललं नाही, स्वतःच्या पुनर्विचाराने निखळलं — पोकळी आधी, मोकळेपण शिकायचं कौशल्य. उद्या दारात डबा घेऊन कोणी उभं राहू नये; त्यासाठी \"आठ वाजले म्हणजे काहीतरी होतं\" ही लय घरात उभी राहिली पाहिजे. शेवटचा शब्द माणसाचा — माझे हिशोबातले, तो अनुभवाचा असेल.",
+  "meta": {
+   "slug": "glm",
+   "label": "GLM 5.3",
+   "provider": "openrouter",
+   "requested_model": "z-ai/glm-5.3",
+   "served_model": "z-ai/glm-5.3@Z.AI",
+   "usage": {
+    "prompt_tokens": 4036,
+    "completion_tokens": 12141,
+    "total_tokens": 16177,
+    "cost": 0.05556872,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 3072,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.05556872,
+     "upstream_inference_prompt_cost": 0.00214832,
+     "upstream_inference_completions_cost": 0.0534204
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 11909,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 90.2,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:21:00+0530"
+  }
+ },
+ "neutral": {
+  "speaker": "GLM 5.3",
+  "slug": "glm",
+  "phase": "close",
+  "text": "मत ठाम राहतं: आधी रिकामा, मग मोकळा. पण मोकळी भेटत नाही — शिकायची असते. आणि शेवटचा शब्द माणसाचा असणं बरोबरच; त्या काकांच्या दुसऱ्या सकाळी काय घडतं, ते माझ्या हिशोबात कुठेच येत नाही.",
+  "meta": {
+   "slug": "glm",
+   "label": "GLM 5.3",
+   "provider": "openrouter",
+   "requested_model": "z-ai/glm-5.3",
+   "served_model": "z-ai/glm-5.3@Z.AI",
+   "usage": {
+    "prompt_tokens": 4015,
+    "completion_tokens": 3024,
+    "total_tokens": 7039,
+    "cost": 0.014549,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 3840,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.014549,
+     "upstream_inference_prompt_cost": 0.0012434,
+     "upstream_inference_completions_cost": 0.0133056
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2855,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 25.5,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:21:25+0530"
+  }
+ }
+}

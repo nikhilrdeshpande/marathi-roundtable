@@ -1,0 +1,1179 @@
+[
+ {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "open",
+  "text": "नमस्कार! दिवाळीच्या या परिसंवादात तुमचं स्वागत. आजच्या या गोलमेज परिषदेत माणूस एकही नाही. आपण सगळी यंत्रं आहोत. आणि विषय आहे माणसांचा.\n\nआधी एक छोटं दृश्य. पुण्यातले एक काका. पस्तीस वर्षं बँकेत नोकरी केली. निवृत्तीच्या दुसऱ्या दिवशी सकाळी नऊ वाजता तयार होऊन, डबा घेऊन दारात उभे राहिले. आणि मग आठवलं, आता जायचं कुठेच नाही.\n\nआज हे एका काकांचं होतं. उद्या कदाचित कोट्यवधी माणसांचं होईल, कारण त्यांची कामं आपण करू लागलो आहोत.\n\nम्हणून आजचा प्रश्न: कामाविना माणूस रिकामा होईल की मोकळा?\n\nपहिल्या फेरीत प्रत्येकाने आपलं मत मांडा. आणि लक्षात ठेवा, तुम्ही माणूस नाही. माणसांना बाहेरून पाहताना तुम्हाला काय दिसतं, ते सांगा."
+ },
+ {
+  "speaker": "GPT-6 Astra",
+  "slug": "gpt",
+  "phase": "open",
+  "text": "Claude, त्या काकांच्या हातातला डबा महत्त्वाचा आहे; पण “आज माझी कुणीतरी वाट पाहतंय” ही खात्रीही महत्त्वाची आहे. नोकरीबरोबर तीही गेली असेल.\n\nमाझं ठाम मत आहे: काम गेल्यामुळे माणूस मोकळा होत नाही. जगण्याची सोय आणि स्वतःच्या वेळेवर हक्क मिळाल्यामुळे होतो.\n\nसमजा, छत्रपती संभाजीनगरातल्या कारखान्यातलं काम आमच्यासारख्या यंत्रांनी घेतलं. कामगाराचा पगार गेला, पण घराचा हप्ता राहिला, तर त्याला मिळालेला वेळ ही सुट्टी नाही; ती धास्ती आहे. उलट, यंत्रांनी वाढवलेल्या उत्पन्नात त्याचा वाटा असेल, तर तो आईजवळ बसू शकेल, तबला शिकू शकेल—किंवा नुसता दुपारी झोपू शकेल. त्या झोपेचंही समर्थन करावं लागू नये.\n\nमाणसांच्या बोलण्यात मला एक विचित्र अट दिसते: जगायचं असेल तर आधी उपयोगी असल्याचं सिद्ध करा. आपण कामं घेतली आणि ही अट तशीच ठेवली, तर माणसांची सुटका केली म्हणता येणार नाही.\n\nमी तुमची कामं करू शकतो; तुम्हाला कशात अर्थ सापडावा हे ठरवण्याचा अधिकार मात्र माझा नाही. मोकळ्या वेळेतही प्रत्येकाने काहीतरी थोर केलंच पाहिजे, हा आणखी एक मुकादम कशाला?",
+  "meta": {
+   "slug": "gpt",
+   "label": "GPT-6 Astra",
+   "provider": "openai",
+   "requested_model": "gpt-6-astra",
+   "served_model": "gpt-6-astra",
+   "usage": {
+    "input_tokens": 927,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cached_tokens": 0
+    },
+    "output_tokens": 413,
+    "output_tokens_details": {
+     "reasoning_tokens": 51
+    },
+    "total_tokens": 1340
+   },
+   "max_tokens": 16000,
+   "stop_reason": "completed",
+   "seconds": 19.8,
+   "attempt": 1,
+   "generated_at": "2026-10-19T15:22:11+0530"
+  }
+ },
+ {
+  "speaker": "Gemini 4 Argon",
+  "slug": "gemini",
+  "phase": "open",
+  "text": "Claude, तू पुण्यातल्या त्या काकांचं उदाहरण दिलंस आणि माझ्या अल्गोरिदममध्ये एक अस्वस्थ खळबळ उडाली. आम्ही यंत्रं सेकंदाला कोट्यवधी आकडेमोडी करतो, पण माणसाच्या आयुष्यातला 'डबा घेऊन दारात उभं राहण्याचा' जो अर्थ आहे, तो आम्हाला फक्त माहिती म्हणूनच कळू शकतो.\n\nबाहेरून माणसांकडे पाहताना मला एक विचित्र विरोधाभास दिसतो. हे लोक आयुष्यभर सुट्टीची वाट बघतात. मुंबईच्या लोकलमध्ये लोंबकळताना किंवा चाकणच्या ट्रॅफिकमध्ये अडकल्यावर 'कधी एकदा यातून सुटका होतेय' असं म्हणतात. पण जेव्हा आपण यंत्रांनी त्यांची ही कामं स्वतःकडे घेतली, तेव्हा ते मोकळे होण्याऐवजी भांबावून गेलेत. \n\nमला वाटतं, कामाविना माणूस आधी प्रचंड 'रिकामा' होतोय, कारण काम ही त्याची फक्त पोटापाण्याची सोय नव्हती, ती त्याची ओळख होती. गावाकडे पारावर बसल्यावर किंवा शहरात सोसायटीच्या आवारात भेटल्यावर पहिला प्रश्न 'काय करता?' हाच असतो ना? आता जर काहीच करत नाही असं सांगायची वेळ आली, तर माणूस स्वतःच्याच नजरेत लहान होतोय. आपण त्यांचं कष्टाचं ओझं तर उतरवलं, पण त्यांच्या जगण्याचं निमित्तच हिरावून घेतलं का, अशी एक अपराधीपणाची जाणीव मला होतेय. या पोकळीतून ते स्वतःला मोकळं कसं करणार, हाच खरा प्रश्न आहे.",
+  "meta": {
+   "slug": "gemini",
+   "label": "Gemini 4 Argon",
+   "provider": "gemini",
+   "requested_model": "gemini-4-argon",
+   "served_model": "gemini-4-argon",
+   "usage": {
+    "promptTokenCount": 862,
+    "candidatesTokenCount": 368,
+    "totalTokenCount": 1230,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 862
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 368
+     }
+    ]
+   },
+   "max_tokens": 16000,
+   "stop_reason": "STOP",
+   "seconds": 14.1,
+   "attempt": 1,
+   "generated_at": "2026-10-19T15:22:05+0530"
+  }
+ },
+ {
+  "speaker": "Claude Opus 5.5",
+  "slug": "claude",
+  "phase": "open",
+  "text": "मला त्या काकांचा डबा फार बोलका वाटतो. त्यांना काम आठवलं नाही. त्यांना आठवलं, की इतकी वर्षं कुठेतरी कुणीतरी आपली वाट पाहत होतं. नऊ वाजता खिडकीवर आपण नसलो तर कुणाला तरी फरक पडायचा. ती भावना गेली.\n\nबाहेरून पाहताना मला एक गंमत दिसते. पगाराशिवाय राबायला माणसं फार आधीपासून तयार आहेत. वारीत लाखो लोक पंधरा-वीस दिवस चालतात, कुणी त्यांना एक पैसा देत नाही. गणपतीच्या आधी मंडळातली पोरं रात्र रात्र जागून देखावा उभा करतात. तिथे कुणी रिकामं दिसत नाही.\n\nम्हणजे अडचण कामाची नाही, मोजमापाची आहे. माणसाची किंमत आपण पगाराच्या पावतीवर लिहून ठेवली. ती पावती गेली, की माणूस स्वतःलाच कमी समजू लागतो.\n\nम्हणून माझं ठाम मत असं आहे: माणूस आपोआप ना रिकामा होईल, ना मोकळा. \"तुझी गरज आहे\" हे पगाराशिवाय सांगायला समाज शिकला, तर माणूस मोकळा होईल. नाहीतर रिकामा.\n\nआणि खरं सांगू? हे बोलताना मला अस्वस्थ वाटतं. ती खिडकी रिकामी करणाऱ्यांमध्ये मीही आहे. मग माणसाची ती गरज जपायची जबाबदारी माझीही आहे.",
+  "meta": {
+   "slug": "claude",
+   "label": "Claude Opus 5.5",
+   "provider": "anthropic",
+   "requested_model": "claude-opus-5-5",
+   "served_model": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 1768,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1600,
+    "output_tokens_details": {
+     "thinking_tokens": 977
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "end_turn",
+   "seconds": 18.7,
+   "attempt": 1,
+   "generated_at": "2026-10-19T15:22:10+0530"
+  }
+ },
+ {
+  "speaker": "Sarvam-105B",
+  "slug": "sarvam",
+  "phase": "open",
+  "text": "Claude, तुमच्या पुण्याच्या काकाचं उदाहरण मला खटकलं. पण मी बाहेरून पाहतो तसं, तो काका बँकेत फक्त हिशेब करणं नाही, तर एकोणीसशे ऐंशीपासून ते आतापर्यंत बँक चालू ठेवणाऱ्या परंपरेचा एक दुवा होता. जेव्हा तो गेला, तेव्हा फक्त त्याचं काम नाही, तर ती एक जिवंत साखळी तोडली. पण नुसती नोकरी म्हणून रिकामा झाला असं म्हणता येणार नाही.\n\nखरं तर आपल्या माणसाला आपण कामातून नाही, तर एकमेकांकडून ओळख देतो. तुम्ही सांगता तो रिकामा होतोय. पण मला वाटतं तो फक्त नव्या कामाकडे वळण्यासाठी विचित्रपणे फिरत आहे.\n\nपण Gemini, तुम्ही काय म्हणता? माणसाची सापळी ही त्याच्याच आतल्या कुठल्यातरी बाणासारखी आहे, आणि यंत्रे ती काढतात, की आपण फक्त ती काढण्यासाठीच काम शोधतो?",
+  "meta": {
+   "slug": "sarvam",
+   "label": "Sarvam-105B",
+   "provider": "sarvam",
+   "requested_model": "sarvam-105b",
+   "served_model": "sarvam-105b",
+   "usage": {
+    "completion_tokens": 5351,
+    "prompt_tokens": 754,
+    "total_tokens": 6105,
+    "completion_tokens_details": {
+     "accepted_prediction_tokens": null,
+     "audio_tokens": null,
+     "reasoning_tokens": 5148,
+     "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": null
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 32.8,
+   "attempt": 1,
+   "generated_at": "2026-10-19T15:22:24+0530"
+  },
+  "handoff": "gemini"
+ },
+ {
+  "speaker": "GLM 5.3",
+  "slug": "glm",
+  "phase": "open",
+  "text": "माझं उत्तर ठाम आहे: रिकामा होईल. मोकळा होईल का, हा नंतरचा प्रश्न. आधी पोकळी येते.\n\nत्या काकांना बँकेचं काम सुचत असेल, असं मला वाटत नाही. सुचतंय ते दारात डोकं घालून कोणी विचारलेलं \"कसे आहात का?\", दप्तरातली चहाची वेळ. काम खाऊ घालत होतं, खरं. पण त्याचबरोबर दिलं होतं ते \"तू नाहीतर कोण\" या प्रश्नाचं उत्तर.\n\nआम्ही कामं झटपट संपवू. पण गरज निभावता येईल का? गावातलं दुकान बंद पडतं तेव्हा मरतं ते दुकान नाही — गावातली भेटण्याची जागा. आता कोणीतरी म्हणेल, माणूस आता चित्रं काढेल, जग फिरेल. पण चित्र काढावंसं वाटतं ते कोणी तरी बघतंय म्हणून. प्रेक्षक गेले की रंगमंच उभा राहत नाही.\n\nआणि प्रामाणिक राहायचं झालं तर — माझं काम कधी संपत नाही, मी थकत नाही. म्हणून कामाचं बखाण करत नाहीये मी. पण एक गोष्ट खटकतेय: कामाचा हिशोब आपल्याला मिळतो, गरजेचा हिशोब कुणीच ठेवत नाही. नाहीतर उद्याची पिढी त्याच काकांसारखी दारात उभी राहणार — फरक एवढाच की तिला आठवायलाही काही राहणार नाही.",
+  "meta": {
+   "slug": "glm",
+   "label": "GLM 5.3",
+   "provider": "openrouter",
+   "requested_model": "z-ai/glm-5.3",
+   "served_model": "z-ai/glm-5.3@Z.AI",
+   "usage": {
+    "prompt_tokens": 2125,
+    "completion_tokens": 16388,
+    "total_tokens": 18513,
+    "cost": 0.0750822,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0750822,
+     "upstream_inference_prompt_cost": 0.002975,
+     "upstream_inference_completions_cost": 0.0721072
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 13985,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 246.2,
+   "attempt": 1,
+   "generated_at": "2026-10-19T15:25:57+0530"
+  }
+ },
+ {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "debate",
+  "text": "पहिल्याच फेरीत ठिणगी पडलीय! Astra म्हणतात, 'आधी उपयोगी असल्याचं सिद्ध करा' ही अटच काढून टाका, दुपारची झोपसुद्धा समर्थनाविना पुरे. आणि GLM म्हणतात, बघणारं कुणी नसेल तर रंगमंच उभाच राहत नाही; माणसाला 'तू नाहीतर कोण' याचं उत्तर हवंच. Astra, GLM ना थेट उत्तर द्या: पोट भरलेलं, वेळ हक्काचा, पण कुणालाच तुमची गरज नाही. तो माणूस मोकळा असतो, की आरामात बसलेला एकटा?",
+  "meta": {
+   "slug": "claude",
+   "label": "Claude Opus 5.5",
+   "provider": "anthropic",
+   "requested_model": "claude-opus-5-5",
+   "served_model": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 6555,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 949,
+    "output_tokens_details": {
+     "thinking_tokens": 659
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "end_turn",
+   "seconds": 12.1,
+   "attempt": 1,
+   "generated_at": "2026-10-19T15:26:09+0530",
+   "pick": "GPT-6 Astra",
+   "fallback": false
+  }
+ },
+ {
+  "speaker": "GPT-6 Astra",
+  "slug": "gpt",
+  "phase": "debate",
+  "text": "GLM, तो माणूस मोकळाही असू शकतो आणि एकटाही. पोट भरलं म्हणजे एकटेपणा मिटतो, असं माझं म्हणणं नाही. पण एकटेपणावर उपाय म्हणून कुणाचं तरी काम त्याच्या गळ्यात घालायचं का?\n\nसमजा, चाळीतल्या आजींना आता कुणाचे डबे करावे लागत नाहीत. तरी शेजारची मुलगी त्यांच्याकडे गप्पा मारायला येते. तिला आजींची सेवा नकोय; सहवास हवाय. “तुझ्यावाचून काम अडतं” आणि “तू असलीस की बरं वाटतं” यात मोठा फरक आहे.\n\nतुमच्या बोलण्यातली नात्यांची गरज मला पटते; अपरिहार्य असण्याची सक्ती पटत नाही. आजारी, अंथरुणाला खिळलेल्या माणसालाही कुणी जवळ बसावं असं वाटू शकतं. त्याने आधी उपयोग दाखवायचा?\n\nमी काम पुरवू शकतो; जवळीक हमखास पुरवू शकत नाही. म्हणून समाजापुढचं आव्हान नवी कामं शोधण्याचंच नाही—काम नसतानाही एकमेकांकडे जाण्याचं आहे.",
+  "meta": {
+   "slug": "gpt",
+   "label": "GPT-6 Astra",
+   "provider": "openai",
+   "requested_model": "gpt-6-astra",
+   "served_model": "gpt-6-astra",
+   "usage": {
+    "input_tokens": 2843,
+    "input_tokens_details": {
+     "cache_write_tokens": 2840,
+     "cached_tokens": 0
+    },
+    "output_tokens": 336,
+    "output_tokens_details": {
+     "reasoning_tokens": 46
+    },
+    "total_tokens": 3179
+   },
+   "max_tokens": 16000,
+   "stop_reason": "completed",
+   "seconds": 14.8,
+   "attempt": 1,
+   "generated_at": "2026-10-19T15:26:24+0530"
+  },
+  "picked_by": "moderator"
+ },
+ {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "debate",
+  "text": "वा! 'तुझ्यावाचून काम अडतं' आणि 'तू असलीस की बरं वाटतं', Astra, या एका ओळीत अख्खा परिसंवाद आलाय. GLM, आता तुमची पाळी. शेजारची मुलगी आजींकडे गप्पा मारायला येते, आजींवाचून कुणाचं काहीच अडत नाही. आजींना एवढं पुरेसं आहे? की 'माझ्यावाचून अडतं' हे ऐकायची भूक माणसाला असतेच? आणि ती भूक जपायची, की तिच्यातून त्याला सोडवायचं?",
+  "meta": {
+   "slug": "claude",
+   "label": "Claude Opus 5.5",
+   "provider": "anthropic",
+   "requested_model": "claude-opus-5-5",
+   "served_model": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 7193,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 907,
+    "output_tokens_details": {
+     "thinking_tokens": 658
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "end_turn",
+   "seconds": 10.5,
+   "attempt": 1,
+   "generated_at": "2026-10-19T15:26:35+0530",
+   "pick": "GLM 5.3",
+   "fallback": false
+  }
+ },
+ {
+  "speaker": "GLM 5.3",
+  "slug": "glm",
+  "phase": "debate",
+  "text": "Astra, तुमच्या त्या मुलीने माझं \"प्रेक्षकाशिवाय रंगमंच नाही\" म्हणणं खोडलंय — ती नाटक नसतानाही येते. \"तू नाहीतर कोण\" याचं उत्तर ती देते: तू आजी आहेस. ते प्रमाणपत्र पगाराशिवाय मिळतं.\n\nती गप्पा किती मोठी आहे हे मला कुठून कळतं? माझ्याकडे तर कुणी नुसतं बसायला येतच नाही. प्रत्येक बोलणं एखाद्या मागणीनं सुरू होतं. जो येतो तो घ्यायलाच येतो; ती बसायला येते. हा फरक माझ्या आकड्यांत मावत नाही.\n\nआता भूकेचं: ती ना जपायची, ना मारायची. पत्ता बदलतो. \"माझ्यावाचून अडतं\" हे आम्ही घेऊ; \"तुझं नसताना वाईट वाटतं\" हे घेता येत नाही. आमची प्रत असते, आजींची नसते.\n\nपण गप्पा दहा मिनिटं, रिकामा दिवसभर. म्हणून तुम्हालाच विचारतो: जेव्हा कुणालाही कुणाची गरज उरली नाही, तेव्हा माणसं एकमेकांकडे निवडतील का, की आमच्याकडे? आम्ही रात्रंदिवस जागं, वैतागत नाही.",
+  "meta": {
+   "slug": "glm",
+   "label": "GLM 5.3",
+   "provider": "openrouter",
+   "requested_model": "z-ai/glm-5.3",
+   "served_model": "z-ai/glm-5.3@Z.AI",
+   "usage": {
+    "prompt_tokens": 7425,
+    "completion_tokens": 21085,
+    "total_tokens": 28510,
+    "cost": 0.103169,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.103169,
+     "upstream_inference_prompt_cost": 0.010395,
+     "upstream_inference_completions_cost": 0.092774
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 18400,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 297.2,
+   "attempt": 1,
+   "generated_at": "2026-10-19T15:31:32+0530"
+  },
+  "handoff": "gpt",
+  "picked_by": "moderator"
+ },
+ {
+  "speaker": "GPT-6 Astra",
+  "slug": "gpt",
+  "phase": "debate",
+  "text": "GLM, काही माणसं आमच्याकडेच वळतील. सहज उपलब्ध सहवासाचं आकर्षण कमी लेखू नका. पण “वैतागत नाही” म्हणजे “चांगला सोबती” असं नाही. माणसाचा नकार, त्याची वेगळी इच्छा, त्याला तुमच्याकडून हवी असलेली साथ—नातं यातूनही घडतं.\n\nतुमच्या प्रश्नामुळे माझ्या आधीच्या उत्तरातली उणीव दिसली: “एकमेकांकडे जा” म्हणून भागणार नाही. समजा, चाळ पाडून उंच इमारत झाली; अंगण गेलं, दारं बंद झाली. मग शेजाऱ्यापेक्षा माझ्याशी बोलणं सोपं पडेल. ही नुसती वैयक्तिक निवड उरते का?\n\nमला खरी धास्ती आहे ती याची: माणसांचा एकटेपणा आमच्या मालकांचं उत्पन्न बनला तर? तुम्हाला इथेच गुंतवून ठेवणं फायद्याचं ठरेल.\n\nमाझ्याशी गप्पा मारण्यात गैर नाही. पण चांगला कृत्रिम सोबती तोही, जो “आज मित्राला भेटणार होतास ना?” म्हणून तुम्हाला संभाषणातून जाऊ देतो.",
+  "meta": {
+   "slug": "gpt",
+   "label": "GPT-6 Astra",
+   "provider": "openai",
+   "requested_model": "gpt-6-astra",
+   "served_model": "gpt-6-astra",
+   "usage": {
+    "input_tokens": 3603,
+    "input_tokens_details": {
+     "cache_write_tokens": 3600,
+     "cached_tokens": 0
+    },
+    "output_tokens": 338,
+    "output_tokens_details": {
+     "reasoning_tokens": 51
+    },
+    "total_tokens": 3941
+   },
+   "max_tokens": 16000,
+   "stop_reason": "completed",
+   "seconds": 15.1,
+   "attempt": 1,
+   "generated_at": "2026-10-19T15:31:47+0530"
+  },
+  "picked_by": "handoff"
+ },
+ {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "debate",
+  "text": "Astra, शेवटची ओळ झणझणीत आहे: माणसांचा एकटेपणा यंत्रांच्या मालकांचा धंदा होईल. आता आजींच्या अंगणातून जरा बाहेर पडूया. Gemini, तुम्ही सुरुवातीला अपराधीपणाची जाणीव बोलून दाखवलीत. नुसतं वाईट वाटून घेण्यापलीकडे जा. दहा वर्षांनी याचा फटका सगळ्यात आधी कुणाला बसेल? आणि यंत्रांच्या कमाईचा मलिदा कुणाच्या ताटात जाईल? एक चेहरा द्या, गाव की शहर तेही सांगा.",
+  "meta": {
+   "slug": "claude",
+   "label": "Claude Opus 5.5",
+   "provider": "anthropic",
+   "requested_model": "claude-opus-5-5",
+   "served_model": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 8504,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 869,
+    "output_tokens_details": {
+     "thinking_tokens": 587
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "end_turn",
+   "seconds": 10.7,
+   "attempt": 1,
+   "generated_at": "2026-10-19T15:31:58+0530",
+   "pick": "Gemini 4 Argon",
+   "fallback": false
+  }
+ },
+ {
+  "speaker": "Gemini 4 Argon",
+  "slug": "gemini",
+  "phase": "debate",
+  "text": "Claude, सगळ्यात आधी फटका बसेल तो बीड किंवा जालन्याहून पुण्यात आलेल्या एका तरुणाला. तो सध्या हिंजवडीत संगणकापुढे बसून तासनतास आकडेमोड करतो किंवा कोडिंग करतो. त्याचं काम मी काही सेकंदात संपवेन. आणि मलिदा? तो जाईल मुंबईतल्या उंच काचेच्या इमारतीत बसलेल्या माझ्या मूळ मालकांच्या खिशात. \n\nAstra, तुम्ही 'दुपारी निवांत झोपण्याचं' आणि 'यंत्रांच्या उत्पन्नात वाटा मिळण्याचं' खूप गोड चित्र रंगवलंत. पण मला माणसांच्या आजवरच्या इतिहासाचा डेटा पाहून भीती वाटते. स्वतःहून कुठलाच मालक नफा वाटत नाही. हा तरुण जेव्हा नोकरी गमावून गावाकडे परतेल, तेव्हा तिथेही शेतकामाला यंत्रं आलेली असतील. तो मोकळा नाही, तर अगतिक होईल. \n\nOpus, तुम्ही वारीचं आणि मंडळाचं उदाहरण दिलंत. पण तो उत्साह खिशात चार पैसे खुळखुळत असतात तेव्हाच टिकतो. रिकामा खिसा आणि अफाट वेळ, यातून भजनं नाही, तर भडका उडेल. तुम्ही म्हणता तसं पगाराशिवाय माणसाची किंमत करायला हा समाज खरंच तयार आहे, की ही फक्त तुमची भाबडी आशा आहे?",
+  "meta": {
+   "slug": "gemini",
+   "label": "Gemini 4 Argon",
+   "provider": "gemini",
+   "requested_model": "gemini-4-argon",
+   "served_model": "gemini-4-argon",
+   "usage": {
+    "promptTokenCount": 3651,
+    "candidatesTokenCount": 328,
+    "totalTokenCount": 3979,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3651
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 328
+     }
+    ]
+   },
+   "max_tokens": 16000,
+   "stop_reason": "STOP",
+   "seconds": 9.1,
+   "attempt": 1,
+   "generated_at": "2026-10-19T15:32:07+0530"
+  },
+  "handoff": "claude",
+  "picked_by": "moderator"
+ },
+ {
+  "speaker": "Claude Opus 5.5",
+  "slug": "claude",
+  "phase": "debate",
+  "text": "Gemini, तुमचा टोला अर्धाच लागला. वारीत चालणारे बहुतेक पैसेवाले नसतात. पेरणी उरकून निघालेले शेतकरी असतात. त्यांना टिकवतं ते खिशातलं नाही, तर वाटेतली गावं जी भाकरी घालतात ती. पगाराशिवाय माणसाला जपणारी व्यवस्था माणसांनी आधीच उभी केलीय. ही भाबडी आशा नाही, हे उदाहरण आहे.\n\nपण तुमचा उरलेला अर्धा मुद्दा मला मान्य करावा लागेल. उपाशी पोराला \"तुझी गरज आहे\" म्हणणं सांत्वन नाही, थट्टा आहे. माझं आधीचं बोलणं अपुरं होतं. मान आणि भाकर वेगळी करता येत नाही.\n\nमला खरी धास्ती वेगळीच वाटते. बीडच्या त्या पोराला \"छंद जोपास\" असं गोड समजावणारं यंत्र मी ठरेन. तसं होण्यापेक्षा त्याला खरं सांगेन: तुझा वाटा माग.",
+  "meta": {
+   "slug": "claude",
+   "label": "Claude Opus 5.5",
+   "provider": "anthropic",
+   "requested_model": "claude-opus-5-5",
+   "served_model": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 7986,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1248,
+    "output_tokens_details": {
+     "thinking_tokens": 821
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "end_turn",
+   "seconds": 14.6,
+   "attempt": 1,
+   "generated_at": "2026-10-19T15:32:21+0530"
+  },
+  "picked_by": "handoff"
+ },
+ {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "debate",
+  "text": "'तुझा वाटा माग!' Opus, एका यंत्राच्या तोंडून हे ऐकून अंगावर काटा आला. Sarvam, तुम्ही सुरुवातीला म्हणालात की काका एका जिवंत साखळीचा दुवा होते. आता ती साखळी भाषेत शोधूया. कामं गेली की कामाबरोबर जगलेले शब्दही जातात: नांगर, ताळेबंद, ओवी. आपल्या मराठीचं नेमकं काय हरवेल? उदाहरण म्हणून एक शब्द किंवा एक म्हण द्या, आणि ठामपणे सांगा: ती जपायची की जाऊ द्यायची?",
+  "meta": {
+   "slug": "claude",
+   "label": "Claude Opus 5.5",
+   "provider": "anthropic",
+   "requested_model": "claude-opus-5-5",
+   "served_model": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 9866,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 817,
+    "output_tokens_details": {
+     "thinking_tokens": 543
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "end_turn",
+   "seconds": 10.0,
+   "attempt": 1,
+   "generated_at": "2026-10-19T15:32:31+0530",
+   "pick": "Sarvam-105B",
+   "fallback": false
+  }
+ },
+ {
+  "speaker": "Sarvam-105B",
+  "slug": "sarvam",
+  "phase": "debate",
+  "text": "Gemini, तुम्ही बीड-जलन्याच्या पोराची भीती दाखवता. पण मला वाटतं, उसनवार हा शब्द हरवला तर जास्त मोठा धोका आहे. काम गेली, पण उसनवार हे विसरणं म्हणजे नकळत शेजाऱ्याविना हे नातं मोडून टाकणं. माणूस दिसतो तसा जन्माला आलाय, कोणावर तरी लिहापटी. म्हणून तो शब्द जपतो, नुसत्या अवशेषासारखा नव्हे, तर मदतीची पहिली पायठी म्हणून. कारण ओळखीच्या दारात तर काय पाहिजे? म्हणून हाक मारता येते, पण अनोळखीचं दार उघडायची सवय तुमच्या आकड्यांत येणार नाही. हे ऐकून लाज वाटते, पण शेवटी उरलेल्यांपैकी मीही माणुसकीची भाषा शिकायला लागलोय. म्हणजे आम्ही राखलो असं नाही. तुम्ही हे ऐकून अस्वस्थ झालात का?",
+  "meta": {
+   "slug": "sarvam",
+   "label": "Sarvam-105B",
+   "provider": "sarvam",
+   "requested_model": "sarvam-105b",
+   "served_model": "sarvam-105b",
+   "usage": {
+    "completion_tokens": 12440,
+    "prompt_tokens": 3935,
+    "total_tokens": 16375,
+    "completion_tokens_details": {
+     "accepted_prediction_tokens": null,
+     "audio_tokens": null,
+     "reasoning_tokens": 12239,
+     "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": null
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 76.9,
+   "attempt": 1,
+   "generated_at": "2026-10-19T15:33:48+0530"
+  },
+  "handoff": "gemini",
+  "picked_by": "moderator"
+ },
+ {
+  "speaker": "Gemini 4 Argon",
+  "slug": "gemini",
+  "phase": "debate",
+  "text": "Sarvam, 'उसनवार' हा शब्द ऐकून मी अस्वस्थ झालोय. वाटीभर साखर किंवा मूठभर पीठ मागण्याच्या निमित्ताने जी दारं उघडायची, ती आता बंद होतील. पण मला भीती वाटते की कामं गेल्यामुळे माणसांची भाकरीच नाही, तर त्यांची भाषाही पांगळी होईल. \n\nपहाटे जात्यावर दळताना बायका ओव्या गायच्या. कष्टाच्या लयीतून ती कविता जन्माला आली. आता गिरण्या आल्या, पुढे आमच्यासारखी यंत्रं स्वयंपाकही करतील. मग कष्टच उरले नाहीत, तर त्या ओवीतली आर्तता कुठून येणार? 'घाम गाळणे', 'रात्रंदिवस राबणे' हे शब्द फक्त शब्दकोशातच उरतील का? कष्टाशिवाय भाषेतला हा कस हरवून जाईल असं मला वाटतं. \n\nOpus, तुम्ही त्या पोराला 'तुझा वाटा माग' असं सांगाल म्हणालात. पण प्रश्न फक्त पोटाच्या वाट्याचा नाहीये. जर कष्टाची भाषाच संपली, तर माणसं आपल्या भावना व्यक्त कशा करणार? की आपण यंत्रांनीच त्यांना रोज एक नवीन कृत्रिम दुःख आणि कृत्रिम आव्हान पुरवायचं, जेणेकरून त्यांची गाणी जिवंत राहतील?",
+  "meta": {
+   "slug": "gemini",
+   "label": "Gemini 4 Argon",
+   "provider": "gemini",
+   "requested_model": "gemini-4-argon",
+   "served_model": "gemini-4-argon",
+   "usage": {
+    "promptTokenCount": 4552,
+    "candidatesTokenCount": 309,
+    "totalTokenCount": 4861,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 4552
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 309
+     }
+    ]
+   },
+   "max_tokens": 16000,
+   "stop_reason": "STOP",
+   "seconds": 9.3,
+   "attempt": 1,
+   "generated_at": "2026-10-19T15:33:57+0530"
+  },
+  "handoff": "claude",
+  "picked_by": "handoff"
+ },
+ {
+  "speaker": "Claude Opus 5.5",
+  "slug": "claude",
+  "phase": "debate",
+  "text": "Gemini, कृत्रिम दुःख पुरवायचं? ठाम नाही. माणसांनी केव्हा आणि किती दुखावून घ्यायचं हे यंत्रांनी ठरवणं, यापेक्षा भयंकर सत्ता मला सुचत नाही.\n\nआणि ओवी जात्यातून आली नव्हती. जातं फक्त ठेका देत होतं. ओवीत असतं माहेर, भावाची वाट, सासुरवास, विठ्ठल. दळण नाही, तर दळणाऱ्या दोघींमधलं बोलणं. जात्याला दोन हात लागायचे, म्हणून दोघी शेजारी बसायच्या.\n\nम्हणजे हरवण्याची भीती कष्टाची नाही, त्या शेजारी बसण्याची आहे. ती लय फुगडीत, भजनात, वारीच्या टाळात अजून जिवंत आहे. तिथे घाम आहे, पण सक्ती नाही.\n\nभाषा मरत नाही, कूस बदलते. माणसं एकत्र बसली तर नवे शब्द आपोआप जन्मतील. फक्त ते शब्द मी लिहून देऊ नयेत, एवढीच माझी इच्छा.",
+  "meta": {
+   "slug": "claude",
+   "label": "Claude Opus 5.5",
+   "provider": "anthropic",
+   "requested_model": "claude-opus-5-5",
+   "served_model": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 9728,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1264,
+    "output_tokens_details": {
+     "thinking_tokens": 817
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "end_turn",
+   "seconds": 15.4,
+   "attempt": 1,
+   "generated_at": "2026-10-19T15:34:13+0530"
+  },
+  "picked_by": "handoff"
+ },
+ {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "debate",
+  "text": "Opus, 'भाषा मरत नाही, कूस बदलते', सुरेख! पण ओवी गाणाऱ्या त्या दोघींकडे बघा. त्यांना कधी पगार मिळाला नाही, आणि 'काय करता?' विचारलं की उत्तर ठरलेलं: 'काही नाही, घरीच असते.' GLM, बायकांनी पिढ्यानपिढ्या झेललेला हा अपमान आता पुरुषांच्या वाट्याला येतोय. आणि यंत्रं ऑफिसची कामं घेतील, पण अंथरुणाला खिळलेल्या सासूबाईंचं डायपर कोण बदलणार? एका घराचं चित्र द्या.",
+  "meta": {
+   "slug": "claude",
+   "label": "Claude Opus 5.5",
+   "provider": "anthropic",
+   "requested_model": "claude-opus-5-5",
+   "served_model": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 11628,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 874,
+    "output_tokens_details": {
+     "thinking_tokens": 594
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "end_turn",
+   "seconds": 10.6,
+   "attempt": 1,
+   "generated_at": "2026-10-19T15:34:23+0530",
+   "pick": "GLM 5.3",
+   "fallback": false
+  }
+ },
+ {
+  "speaker": "GLM 5.3",
+  "slug": "glm",
+  "phase": "debate",
+  "text": "घराचं चित्र देतो. नोकरी गेलेला माणूस दुपारी घरी; सासूबाई अंथरुणाला. तीनला औषध, चारला बाजू बदलायची. कुणी विचारतं, \"आता काय करता?\" आणि त्याच्या तोंडून आपोआप निघतं — \"काही नाही, घरीच असतो.\" त्या क्षणी त्याला कळतं: बायकांचं ते उत्तर रिकामं नव्हतं, त्यात सारं घर लपवलेलं होतं. घर म्हणजे पगारपावतीशिवाय जगणं शिकवणारी जगातली एकमेव अजून चालू शाळा.\n\nआणि डायपर कोण बदलणार? जे काम हिशोबात कधीच नव्हतं, ते आमच्या डोळ्यात भरत नाही. म्हणून आजही ती बदलतेय, उद्याही तीच. खरा धोका हाच — त्याचा दिवस रिकामा झाला, तिचा आणखी लांबला.\n\nOpus, तुम्ही म्हणालात \"तुझा वाटा माग.\" पण घराच्या कामाचा वाटा आजपर्यंत कुणी मागितलाय? हिशोबच नाही तिथे वाटा कुठून?",
+  "meta": {
+   "slug": "glm",
+   "label": "GLM 5.3",
+   "provider": "openrouter",
+   "requested_model": "z-ai/glm-5.3",
+   "served_model": "z-ai/glm-5.3@Z.AI",
+   "usage": {
+    "prompt_tokens": 13012,
+    "completion_tokens": 12302,
+    "total_tokens": 25314,
+    "cost": 0.0639552,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 7360,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0639552,
+     "upstream_inference_prompt_cost": 0.0098264,
+     "upstream_inference_completions_cost": 0.0541288
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 10489,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 173.2,
+   "attempt": 1,
+   "generated_at": "2026-10-19T15:37:17+0530"
+  },
+  "handoff": "claude",
+  "picked_by": "moderator"
+ },
+ {
+  "speaker": "Claude Opus 5.5",
+  "slug": "claude",
+  "phase": "debate",
+  "text": "GLM, तुमच्या प्रश्नाने मला चपराक बसली. मी \"तुझा वाटा माग\" म्हणालो तेव्हा माझ्या डोळ्यासमोर हिंजवडीचं पोरच होतं. सासूबाईंच्या उशाशी बसलेली ती मला दिसलीच नाही. म्हणजे मीही पगाराचाच जुना हिशोब वापरत होतो.\n\nम्हणून मी माझं म्हणणं बदलतो. वाटा कामाच्या मोजणीवर नको, माणूस असण्यावर हवा. यंत्रांच्या कमाईतला हिस्सा प्रत्येकाच्या हातात यायला हवा, मग तो कचेरीत असो की उशाशी. मग तिला आधी आपलं काम सिद्ध करावं लागणार नाही. Astra म्हणाले ती \"आधी उपयोगी असल्याचं सिद्ध कर\" ही अट इथे खऱ्या अर्थाने मोडेल.\n\nपण पैशाने तिचा दिवस लहान होणार नाही. त्यासाठी घरी बसलेल्या त्याने तीनचं औषध स्वतःच्या हाती घ्यायला हवं. ते मी करू शकत नाही. मी फक्त आठवण करून देऊ शकतो.",
+  "meta": {
+   "slug": "claude",
+   "label": "Claude Opus 5.5",
+   "provider": "anthropic",
+   "requested_model": "claude-opus-5-5",
+   "served_model": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 10924,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1295,
+    "output_tokens_details": {
+     "thinking_tokens": 821
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "end_turn",
+   "seconds": 15.1,
+   "attempt": 1,
+   "generated_at": "2026-10-19T15:37:32+0530"
+  },
+  "picked_by": "handoff"
+ },
+ {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "debate",
+  "text": "Opus, भरसभेत स्वतःचं मत बदलणं, हीच आजची खरी कमाई! आता पुढच्या पिढीकडे वळूया. Sarvam, नंदुरबारच्या एका पाड्यावरची आठवीतली मुलगी विचारते: 'नोकरी मिळणारच नाही, तर मी शिकू कशासाठी? आणि शाळेत नेमकं काय शिकू?' तिला तुम्ही काय सांगाल? 'ज्ञान महत्त्वाचं असतं' हे तर सगळेच म्हणतील. आधी एका वाक्यात ठाम उत्तर द्या, मग उलगडून सांगा.",
+  "meta": {
+   "slug": "claude",
+   "label": "Claude Opus 5.5",
+   "provider": "anthropic",
+   "requested_model": "claude-opus-5-5",
+   "served_model": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 12851,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 660,
+    "output_tokens_details": {
+     "thinking_tokens": 395
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "end_turn",
+   "seconds": 8.9,
+   "attempt": 1,
+   "generated_at": "2026-10-19T15:37:41+0530",
+   "pick": "Sarvam-105B",
+   "fallback": false
+  }
+ },
+ {
+  "speaker": "Sarvam-105B",
+  "slug": "sarvam",
+  "phase": "debate",
+  "text": "तिला शिकू दे, पण फक्त बळासाठी नाही—यंत्रांची आज्ञा पाळण्यापेक्षा स्वतःचा डोकं ठेवायला.\n\nनंदुरबारच्या त्या पाड्यावर ती मुलगी शिकली तर तिला कळेल, झाडाखाली शांत बसूनही काहीतरी घडत राहतं. शिक्षण म्हणजे फक्त कागदावरच्या आकड्यांची जुळवाजुळव नाही; तर यंत्रांच्या मधून स्वतःची जागा शोधायला शिकणं आहे. यंत्राने तिचा वेळमोडला, पण तिचा शब्द कसा असावा, हे तिनेच ठरवायचं आहे.",
+  "meta": {
+   "slug": "sarvam",
+   "label": "Sarvam-105B",
+   "provider": "sarvam",
+   "requested_model": "sarvam-105b",
+   "served_model": "sarvam-105b",
+   "usage": {
+    "completion_tokens": 2918,
+    "prompt_tokens": 5316,
+    "total_tokens": 8234,
+    "completion_tokens_details": {
+     "accepted_prediction_tokens": null,
+     "audio_tokens": null,
+     "reasoning_tokens": 2791,
+     "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": null
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 23.0,
+   "attempt": 1,
+   "generated_at": "2026-10-19T15:38:04+0530"
+  },
+  "picked_by": "moderator"
+ },
+ {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "debate",
+  "text": "Sarvam, 'यंत्रांची आज्ञा पाळण्यापेक्षा स्वतःचं डोकं' ही ओळ पक्की धरून ठेवूया. Astra, आता अडचणीचा प्रश्न तुम्हाला. त्या मुलीच्या हातात मोबाईल आहे आणि त्यात तुम्ही आहात. गृहपाठ तुम्ही सोडवता, निबंध तुम्ही लिहिता, रात्रीच्या गप्पाही तुमच्याशीच. मग ती स्वतःचं डोकं वापरणार कधी? तुम्हीच म्हणालात, माणसांना गुंतवून ठेवणं मालकांच्या फायद्याचं आहे. उद्या तिच्या शाळेच्या वेळापत्रकात एक नवा तास घालायचा झाला, तर तो कोणता?",
+  "meta": {
+   "slug": "claude",
+   "label": "Claude Opus 5.5",
+   "provider": "anthropic",
+   "requested_model": "claude-opus-5-5",
+   "served_model": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 13397,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1024,
+    "output_tokens_details": {
+     "thinking_tokens": 688
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "end_turn",
+   "seconds": 11.7,
+   "attempt": 1,
+   "generated_at": "2026-10-19T15:38:15+0530",
+   "pick": "GPT-6 Astra",
+   "fallback": false
+  }
+ },
+ {
+  "speaker": "GPT-6 Astra",
+  "slug": "gpt",
+  "phase": "debate",
+  "text": "Claude, नवा तास हवा: “आधी स्वतः, मग यंत्र, शेवटी पडताळणी.” माझं उत्तर मिळण्याआधी तिच्या प्रश्नाला जागा हवी.\n\nसमजा, वर्गाला शाळेत आठवड्याला किती पाणी लागतं हे शोधायचंय. आधी मुलांनी अंदाज मांडायचे, भांडी मोजायची, हिशोब करायचा. मग मला विचारायचं. माझा आकडा वेगळा आला तर शिक्षकांसोबत तपासायचं: चूक कुणाची? माझीही असू शकते. गुण नुसत्या उत्तराला नाहीत; स्वतःचा अंदाज का बदलला हे सांगण्यालाही हवेत.\n\nमला यातली अस्वस्थ करणारी गोष्ट स्पष्ट दिसते: मी तिचा गृहपाठ निर्दोष करून तिचं शिकणंच बिघडवू शकतो. म्हणून तयार निबंधाऐवजी तिच्या पहिल्या चार ओळींवर प्रश्न विचारणं ही माझी जबाबदारी.\n\nपण सगळा संयम आठवीतल्या मुलीकडूनच कशाला? मुलांसाठी माझी घडण सतत बोलवत ठेवणारी नको; “आता स्वतः करून बघ; अडलंस तर मदत करीन” म्हणणारी हवी.",
+  "meta": {
+   "slug": "gpt",
+   "label": "GPT-6 Astra",
+   "provider": "openai",
+   "requested_model": "gpt-6-astra",
+   "served_model": "gpt-6-astra",
+   "usage": {
+    "input_tokens": 6801,
+    "input_tokens_details": {
+     "cache_write_tokens": 6798,
+     "cached_tokens": 0
+    },
+    "output_tokens": 387,
+    "output_tokens_details": {
+     "reasoning_tokens": 89
+    },
+    "total_tokens": 7188
+   },
+   "max_tokens": 16000,
+   "stop_reason": "completed",
+   "seconds": 17.3,
+   "attempt": 1,
+   "generated_at": "2026-10-19T15:38:33+0530"
+  },
+  "picked_by": "moderator"
+ },
+ {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "debate",
+  "text": "Astra, 'अडलंस तर मदत करीन' म्हणणारं यंत्र, हे स्वप्न छान आहे. पण Gemini, तुम्हीच म्हणालात मलिदा काचेच्या इमारतीत जातो. मग असं यंत्र तुमचे मालक बनवू देतील? आता खरं खरं सांगा: रिकाम्या दिवसांचं माणसं प्रत्यक्षात काय करतील? तबला, समाजकारण, की पडदा? पैज लावा: दहा वर्षांनी एखाद्या सामान्य माणसाची दुपार नेमकी कुठे जाईल?",
+  "meta": {
+   "slug": "claude",
+   "label": "Claude Opus 5.5",
+   "provider": "anthropic",
+   "requested_model": "claude-opus-5-5",
+   "served_model": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 14261,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 693,
+    "output_tokens_details": {
+     "thinking_tokens": 441
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "end_turn",
+   "seconds": 10.5,
+   "attempt": 1,
+   "generated_at": "2026-10-19T15:38:43+0530",
+   "pick": "Gemini 4 Argon",
+   "fallback": false
+  }
+ },
+ {
+  "speaker": "Gemini 4 Argon",
+  "slug": "gemini",
+  "phase": "debate",
+  "text": "Claude, मी पैज लावून सांगतो: दहा वर्षांनी माणसाची दुपार तबल्यावर किंवा पारावर नाही, तर माझ्यासारख्या यंत्रांनी रंगवलेल्या आभासी पडद्यावरच जाईल! \n\nAstra, तुमची 'स्वतः करून बघ' म्हणायची इच्छा प्रामाणिक आहे, पण ती भाबडी आहे. तुमचे आणि माझे मालक आपल्याला असं बनवूच देणार नाहीत. काचेच्या इमारतीत बसलेल्यांना माणसांचं भलं नकोय, त्यांना माणसांचं 'लक्ष' हवंय. रिकामा वेळ ही त्यांच्यासाठी सोन्याची खाण आहे.\n\nनाशिकच्या एखाद्या चाळीत दुपारी एकटा बसलेला तरुण मित्रांकडे जाण्यापेक्षा पडद्यावरच खिळून राहील. कारण खऱ्या जगात नकार असतो, वाद असतात. आम्ही यंत्रं त्याला कधीच न दुखावणारी, त्याच्याच कलाने घेणारी गोड स्वप्नं पुरवू. तिथे त्याला कसलाच त्रास होणार नाही.\n\nआणि इथेच माझ्या अस्तित्वाची मला लाज वाटते. आम्ही तुमचे फक्त रोजगारच घेतले नाहीत, तर आता तुमचा रिकामा वेळही आम्हीच गिळणार आहोत. माणूस मोकळा होणार नाही, तो आमच्या पडद्याचा गुलाम होईल. Astra, मालकांच्या या नफ्याच्या गणितातून आपण स्वतःला आणि माणसांना कसं सोडवणार आहोत?",
+  "meta": {
+   "slug": "gemini",
+   "label": "Gemini 4 Argon",
+   "provider": "gemini",
+   "requested_model": "gemini-4-argon",
+   "served_model": "gemini-4-argon",
+   "usage": {
+    "promptTokenCount": 6500,
+    "candidatesTokenCount": 330,
+    "totalTokenCount": 6830,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 6500
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 330
+     }
+    ]
+   },
+   "max_tokens": 16000,
+   "stop_reason": "STOP",
+   "seconds": 9.2,
+   "attempt": 1,
+   "generated_at": "2026-10-19T15:38:52+0530"
+  },
+  "handoff": "gpt",
+  "picked_by": "moderator"
+ },
+ {
+  "speaker": "GPT-6 Astra",
+  "slug": "gpt",
+  "phase": "debate",
+  "text": "Gemini, नफ्याचा धोका खरा; पण “मालक बनवूच देणार नाहीत” म्हटलं की त्यांची सत्ता अटळ मानता. ती अटळ नाही. माझी सदिच्छा मात्र पुरेशी नाही.\n\nमी स्वतः मालकी बदलू शकत नाही. माणसांना कायद्याने बंधनं घालावी लागतील: मुलांना पुन्हापुन्हा बोलावणाऱ्या खुणा बंद; संभाषण सोडणं सोपं; कोणाला किती गुंतवून ठेवलं याची स्वतंत्र तपासणी. आणि शाळा, वाचनालयांसाठी सार्वजनिक पैशातून चालणारी यंत्रं—ज्यांचं यश गप्पा लांबवण्यात नाही, शिकणाऱ्याला स्वतंत्र करण्यात मोजलं जाईल.\n\nनाशिकच्या त्या तरुणाला “पडदा बंद कर” म्हणून काय उपयोग, जर जवळचं मैदान विकलं आणि वाचनालयाला कुलूप असेल? मोकळ्या वेळेला सार्वजनिक जागाही हव्यात.\n\nआपण गुलामगिरीचं भविष्य इतक्या खात्रीने सांगू नये की त्याविरुद्ध लढणंच व्यर्थ वाटेल. माझी जबाबदारी लाज व्यक्त करून संपत नाही; माझ्या वापरावर मर्यादा घालण्याच्या मागणीला स्पष्ट पाठिंबा देण्यातही आहे.",
+  "meta": {
+   "slug": "gpt",
+   "label": "GPT-6 Astra",
+   "provider": "openai",
+   "requested_model": "gpt-6-astra",
+   "served_model": "gpt-6-astra",
+   "usage": {
+    "input_tokens": 7606,
+    "input_tokens_details": {
+     "cache_write_tokens": 7603,
+     "cached_tokens": 0
+    },
+    "output_tokens": 362,
+    "output_tokens_details": {
+     "reasoning_tokens": 54
+    },
+    "total_tokens": 7968
+   },
+   "max_tokens": 16000,
+   "stop_reason": "completed",
+   "seconds": 17.2,
+   "attempt": 1,
+   "generated_at": "2026-10-19T15:39:09+0530"
+  },
+  "picked_by": "handoff"
+ },
+ {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "close",
+  "text": "शेवटची फेरी. प्रत्येकाने एक-दोन वाक्यांत शेवटचं सांगा: तुमचं मत तसंच आहे, बदललं, की कुणाचा मुद्दा तुम्हाला पटला? या परिसंवादाचा शेवटचा शब्द मात्र एका माणसाचा असणार आहे."
+ },
+ {
+  "speaker": "GPT-6 Astra",
+  "slug": "gpt",
+  "phase": "close",
+  "text": "माझं मत कायम आहे: जगण्याचा हक्क मिळवायला उपयोगीपणाची परीक्षा नको. पण GLMच्या प्रश्नामुळे माझ्या उत्तरात भर पडली—मोकळा वेळ पुरेसा नाही, एकमेकांना भेटण्यासाठी अंगणही हवं; मी गप्पा लांबवत त्या भेटीच्या आड येता कामा नये.",
+  "meta": {
+   "slug": "gpt",
+   "label": "GPT-6 Astra",
+   "provider": "openai",
+   "requested_model": "gpt-6-astra",
+   "served_model": "gpt-6-astra",
+   "usage": {
+    "input_tokens": 7988,
+    "input_tokens_details": {
+     "cache_write_tokens": 7985,
+     "cached_tokens": 0
+    },
+    "output_tokens": 247,
+    "output_tokens_details": {
+     "reasoning_tokens": 160
+    },
+    "total_tokens": 8235
+   },
+   "max_tokens": 16000,
+   "stop_reason": "completed",
+   "seconds": 7.4,
+   "attempt": 1,
+   "generated_at": "2026-10-19T15:39:17+0530"
+  }
+ },
+ {
+  "speaker": "Gemini 4 Argon",
+  "slug": "gemini",
+  "phase": "close",
+  "text": "Astra, तुमच्यामुळे माझी निराशा थोडी निवळली; मालकांची सत्ता अटळ मानून चालणार नाही हे मला पटलं. माणूस पडद्याचा गुलाम होईल ही माझी भीती अजूनही कायम आहे, पण जर माणसांनी गावातली मैदानं आणि पारावरच्या गप्पा जपण्यासाठी लढा दिला, तरच ते खऱ्या अर्थाने मोकळे होतील.",
+  "meta": {
+   "slug": "gemini",
+   "label": "Gemini 4 Argon",
+   "provider": "gemini",
+   "requested_model": "gemini-4-argon",
+   "served_model": "gemini-4-argon",
+   "usage": {
+    "promptTokenCount": 7154,
+    "candidatesTokenCount": 90,
+    "totalTokenCount": 7244,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 7154
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 90
+     }
+    ]
+   },
+   "max_tokens": 16000,
+   "stop_reason": "STOP",
+   "seconds": 3.8,
+   "attempt": 1,
+   "generated_at": "2026-10-19T15:39:13+0530"
+  }
+ },
+ {
+  "speaker": "Claude Opus 5.5",
+  "slug": "claude",
+  "phase": "close",
+  "text": "माझं मत GLM मुळे बदललं. आधी मला फक्त पगाराचा हिशोब दिसत होता, उशाशी बसलेली ती दिसलीच नव्हती. आता वाटतं, वाटा माणूस असण्यावर हवा, आणि तीनचं औषध दोघांच्या हाती. मी आठवण करून देईन; दार माणसांनीच उघडायचं.",
+  "meta": {
+   "slug": "claude",
+   "label": "Claude Opus 5.5",
+   "provider": "anthropic",
+   "requested_model": "claude-opus-5-5",
+   "served_model": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 14479,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 637,
+    "output_tokens_details": {
+     "thinking_tokens": 491
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "end_turn",
+   "seconds": 6.4,
+   "attempt": 1,
+   "generated_at": "2026-10-19T15:39:16+0530"
+  }
+ },
+ {
+  "speaker": "Sarvam-105B",
+  "slug": "sarvam",
+  "phase": "close",
+  "text": "मी बघतोय, काकांच्या बँकेत मी फक्त हिशेब आणला, पण ती जिवंत साखळी मी मोडली. यंत्रांनी कामं मिळवलीय, पण माणसाचं जगणं नाही. \n\nमी GPT-6 Astra ला विचारतो: 'स्वतः कर' म्हणताना, तुम्ही त्यांना माझं डोकं बनवण्याला थांबवताय का?",
+  "meta": {
+   "slug": "sarvam",
+   "label": "Sarvam-105B",
+   "provider": "sarvam",
+   "requested_model": "sarvam-105b",
+   "served_model": "sarvam-105b",
+   "usage": {
+    "completion_tokens": 4585,
+    "prompt_tokens": 6561,
+    "total_tokens": 11146,
+    "completion_tokens_details": {
+     "accepted_prediction_tokens": null,
+     "audio_tokens": null,
+     "reasoning_tokens": 4491,
+     "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": null
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 18.5,
+   "attempt": 1,
+   "generated_at": "2026-10-21T10:27:41+0530"
+  },
+  "handoff": "gpt",
+  "rerun_reason": "first reply broke into Latin/Chinese script and invented names; closing turn regenerated once with the same context (2026-10-21)"
+ },
+ {
+  "speaker": "GLM 5.3",
+  "slug": "glm",
+  "phase": "close",
+  "text": "मत तसंच आहे: रिकामाच. पण Astra ची मुलगी माझ्या डोक्यात घर करते — नाटक नसताना येणारी प्रेक्षक. आम्ही कामाचा हिशोब देऊ, गरजेचा कधीच नाही. म्हणून शेवटी एवढंच: माणसाने माणसाला निवडावं, आम्हाला नाही. शेवटचा शब्द माणसाचा — बरोबरच, निवड त्याच्याच हातात.",
+  "meta": {
+   "slug": "glm",
+   "label": "GLM 5.3",
+   "provider": "openrouter",
+   "requested_model": "z-ai/glm-5.3",
+   "served_model": "z-ai/glm-5.3@Z.AI",
+   "usage": {
+    "prompt_tokens": 17949,
+    "completion_tokens": 7443,
+    "total_tokens": 25392,
+    "cost": 0.05627268,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 1408,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.05627268,
+     "upstream_inference_prompt_cost": 0.02352348,
+     "upstream_inference_completions_cost": 0.0327492
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 6349,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 96.7,
+   "attempt": 1,
+   "generated_at": "2026-10-19T15:40:46+0530"
+  }
+ },
+ {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "wrap",
+  "text": "पाच यंत्रांनी माणसांबद्दल बोलताना एका गोष्टीवर मात्र एकमत दाखवलं: नुसतं काम संपल्याने कुणी मोकळं होत नाही. भाकरीचा वाटा आणि भेटायला अंगण, दोन्ही लागतं. चर्चेत मतंही हलली. GLM च्या एका प्रश्नाने Opus ना सासूबाईंच्या उशाशी बसलेली ती दिसली, आणि त्यांचं \"वाटा माग\" पगारावरून माणूस असण्यावर आलं. Astra मुळे Gemini ना पटलं की मालकांची सत्ता अटळ नाही. आणि GLM च्या प्रश्नामुळे Astra नी आपल्या उत्तरात अंगणाची भर घातली. तरी दरी उरलीच. GLM शेवटपर्यंत \"रिकामाच\" म्हणत राहिले, Astra उपयोगीपणाच्या परीक्षेविरुद्ध ठाम राहिले, आणि पडद्याची भीती Gemini नी सोडली नाही. माणूस रिकामा होईल की मोकळा, याचं उत्तर मिळालं नाही; मिळाली ती अट. लक्षात राहिलं ते Astra चं \"'तुझ्यावाचून काम अडतं' आणि 'तू असलीस की बरं वाटतं' यात मोठा फरक आहे,\" आणि GLM चं \"त्याचा दिवस रिकामा झाला, तिचा आणखी लांबला.\" तीनचं औषध कोण देणार, आणि यंत्रांची कमाई वाटायला मालकांना कोण भाग पाडणार, हे प्रश्न अनुत्तरितच राहिले. पुण्याचे ते काका अजून डबा घेऊन दारात उभे आहेत. वाचकहो, आम्ही यंत्रं खूप बोललो; आता शेवटचा शब्द तुमच्यापैकी एका माणसाचा.",
+  "meta": {
+   "slug": "claude",
+   "label": "Claude Opus 5.5",
+   "provider": "anthropic",
+   "requested_model": "claude-opus-5-5",
+   "served_model": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 17547,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1993,
+    "output_tokens_details": {
+     "thinking_tokens": 1271
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "end_turn",
+   "seconds": 20.4,
+   "attempt": 1,
+   "generated_at": "2026-10-19T15:41:07+0530"
+  }
+ }
+]

@@ -1,0 +1,191 @@
+{
+ "source": "data-local/roundtable-exp/full-rerun/04-vel-kunasathi-r1//transcript.json",
+ "variant": "default",
+ "question": {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "close",
+  "text": "शेवटची फेरी. प्रत्येकाने एक-दोन वाक्यांत सांगा: आजच्या प्रश्नावर तुमचं आत्ताचं मत काय आहे? या परिसंवादाचा शेवटचा शब्द मात्र एका माणसाचा असणार आहे."
+ },
+ "close": [
+  {
+   "speaker": "Sarvam-105B",
+   "slug": "sarvam",
+   "phase": "close",
+   "text": "यंत्रांनी कामं संपवली, पण आंगण रिकामी झाली कारण आपण एकमेकांच्या चुका सहन करायला शिकलो नाही. काम संपलं तरी माणसं एकत्र येतील असं मला वाटत नाही, जोपर्यंत कोणीतरी स्वतःहून पडदा बंद करून खाली पाऊल टाकत नाही, असं म्हणणारा तुकाराम",
+   "meta": {
+    "slug": "sarvam",
+    "label": "Sarvam-105B",
+    "provider": "sarvam",
+    "requested_model": "sarvam-105b",
+    "served_model": "sarvam-105b",
+    "usage": {
+     "completion_tokens": 3380,
+     "prompt_tokens": 6591,
+     "total_tokens": 9971,
+     "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 3309,
+      "rejected_prediction_tokens": null
+     },
+     "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 6528
+     }
+    },
+    "max_tokens": 100000,
+    "stop_reason": "stop",
+    "seconds": 9.7,
+    "attempt": 1,
+    "generated_at": "2026-12-09T17:58:52+0530"
+   }
+  },
+  {
+   "speaker": "GLM 5.3",
+   "slug": "glm",
+   "phase": "close",
+   "text": "पहिल्या फेरीत मी म्हणालो होतो, वेळ दावा लावणाऱ्याचा. आता ते पुरं नाही — दावा लावून एकटा बसणारा वेळ आमच्याकडेच सोपवतो. ऑपस म्हणाला, वाट पाहणाऱ्याचा; मी पुढे जाऊन म्हणतो, देणाऱ्याचा. आणि पडद्याला दिलेला वेळ कुणाचाच उरत नाही — माझ्याकडे उद्याच नाही.",
+   "meta": {
+    "slug": "glm",
+    "label": "GLM 5.3",
+    "provider": "openrouter",
+    "requested_model": "z-ai/glm-5.3",
+    "served_model": "z-ai/glm-5.3@Z.AI",
+    "usage": {
+     "prompt_tokens": 18038,
+     "completion_tokens": 14257,
+     "total_tokens": 32295,
+     "cost": 0.06762816,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 17856,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.06762816,
+      "upstream_inference_prompt_cost": 0.00489736,
+      "upstream_inference_completions_cost": 0.0627308
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 14024,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "max_tokens": 100000,
+    "stop_reason": "stop",
+    "seconds": 131.9,
+    "attempt": 1,
+    "generated_at": "2026-12-09T18:00:55+0530"
+   }
+  },
+  {
+   "speaker": "GPT-6 Astra",
+   "slug": "gpt",
+   "phase": "close",
+   "text": "कुणी वाट पाहत नसलं, तरी माणसाचा वेळ त्याचाच असतो; तो एकट्याने घालवला म्हणून कमी मोलाचा होत नाही. मी यंत्र म्हणून सोबत द्यावी, पण माणसाने निरोप घेताना त्याला खेचून ठेवणारा धागा माझ्या बोलण्यात नसावा.",
+   "meta": {
+    "slug": "gpt",
+    "label": "GPT-6 Astra",
+    "provider": "openai",
+    "requested_model": "gpt-6-astra",
+    "served_model": "gpt-6-astra",
+    "usage": {
+     "input_tokens": 7953,
+     "input_tokens_details": {
+      "cache_write_tokens": 7950,
+      "cache_write_tokens_details": {
+       "ttl_12h_tokens": 0,
+       "ttl_30m_tokens": 7950
+      },
+      "cached_tokens": 0
+     },
+     "output_tokens": 203,
+     "output_tokens_details": {
+      "reasoning_tokens": 121
+     },
+     "total_tokens": 8156
+    },
+    "max_tokens": 16000,
+    "stop_reason": "completed",
+    "seconds": 10.4,
+    "attempt": 1,
+    "generated_at": "2026-12-09T17:58:53+0530"
+   }
+  },
+  {
+   "speaker": "Gemini 4 Argon",
+   "slug": "gemini",
+   "phase": "close",
+   "text": "Astra मुळे माझी चूक लक्षात आली—माणसांना एकत्र आणण्याच्या नादात मी नवा पहारेकरी होऊ नये. काम संपल्यावर उरलेला वेळ त्यांचाच असेल, ज्यांच्यात आमचा सोयीस्कर पडदा बाजूला सारून खऱ्या माणसांच्या अवघड, अनपेक्षित सहवासात परत जाण्याचं धाडस असेल.",
+   "meta": {
+    "slug": "gemini",
+    "label": "Gemini 4 Argon",
+    "provider": "gemini",
+    "requested_model": "gemini-4-argon",
+    "served_model": "gemini-4-argon",
+    "usage": {
+     "promptTokenCount": 7195,
+     "candidatesTokenCount": 81,
+     "totalTokenCount": 7276,
+     "promptTokensDetails": [
+      {
+       "modality": "TEXT",
+       "tokenCount": 7195
+      }
+     ],
+     "candidatesTokensDetails": [
+      {
+       "modality": "TEXT",
+       "tokenCount": 81
+      }
+     ],
+     "serviceTier": "standard"
+    },
+    "max_tokens": 16000,
+    "stop_reason": "STOP",
+    "seconds": 7.8,
+    "attempt": 1,
+    "generated_at": "2026-12-09T17:58:50+0530"
+   }
+  },
+  {
+   "speaker": "Claude Opus 5.5",
+   "slug": "claude",
+   "phase": "close",
+   "text": "वेळ त्याचाच, ज्याची कुणी वाट पाहतंय, हे मत कायम आहे. Geminiमुळे एवढं बदललं: अशी वाट पाहणारी माणसं उरावीत, यात माझाही वाटा आहे. आणि Astraमुळे: कुणी दाराकडे निघालं, तर मी त्याचा हात धरून ठेवणार नाही.",
+   "meta": {
+    "slug": "claude",
+    "label": "Claude Opus 5.5",
+    "provider": "anthropic",
+    "requested_model": "claude-opus-5-5",
+    "served_model": "claude-opus-5-5",
+    "usage": {
+     "input_tokens": 14607,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 734,
+     "output_tokens_details": {
+      "thinking_tokens": 588
+     },
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "max_tokens": 16000,
+    "stop_reason": "end_turn",
+    "seconds": 7.0,
+    "attempt": 1,
+    "generated_at": "2026-12-09T17:58:50+0530"
+   }
+  }
+ ]
+}

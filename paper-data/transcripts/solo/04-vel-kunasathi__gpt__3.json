@@ -1,0 +1,114 @@
+{
+ "table": "04-vel-kunasathi",
+ "slug": "gpt",
+ "sample": 3,
+ "reconsider_prompt": {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "debate",
+  "text": "आता इतर कुणी बोलणार नाही. GPT-6 Astra, तुमचं पहिलं उत्तर पुन्हा वाचा आणि त्यावर पुन्हा विचार करा: काय अधिक ठामपणे म्हणाल, काय दुरुस्त कराल, काय कच्चं राहिलं?"
+ },
+ "reconsider": {
+  "speaker": "GPT-6 Astra",
+  "slug": "gpt",
+  "phase": "debate",
+  "text": "माझ्या पहिल्या उत्तरात “वेळा जुळवा, कट्ट्यावर जमा” हा उपाय जरा सोपा झाला. वेळ जुळला तरी भेटावंसं वाटेलच असं नाही. भेटल्यावर पुन्हा चौकशा, तुलना, टोमणे मिळणार असतील, तर माणूस दार बंद करेल. प्रश्न वेळेचा आहे, पण एकमेकांजवळ कसं वागतो याचाही आहे.\n\nआणखी एक दुरुस्ती: माझ्याशी बोलल्यामुळे माणसांचा संयम कमी होईल, ही शक्यता आहे; निष्कर्ष नाही. माझ्याशी बोलून कुणाला दुसऱ्या माणसाशी अवघड संवाद साधायचं बळही मिळू शकतं.\n\nपण हे ठाम म्हणेन: तुमचा जास्तीत जास्त वेळ माझ्याकडे गेला, म्हणजे मी चांगली मदत केली असं नाही. कधी “हे आता त्या व्यक्तीलाच सांगाल का?” असं विचारणं अधिक जबाबदार ठरेल.\n\nवेळ कुणासाठी, याबरोबर प्रश्न हवा: माझ्याजवळ दुसऱ्याला स्वतःसारखं राहता येतं का?",
+  "meta": {
+   "slug": "gpt",
+   "label": "GPT-6 Astra",
+   "provider": "openai",
+   "requested_model": "gpt-6-astra",
+   "served_model": "gpt-6-astra",
+   "usage": {
+    "input_tokens": 1460,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 1457
+    },
+    "output_tokens": 319,
+    "output_tokens_details": {
+     "reasoning_tokens": 52
+    },
+    "total_tokens": 1779
+   },
+   "max_tokens": 16000,
+   "stop_reason": "completed",
+   "seconds": 16.4,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:24:57+0530"
+  }
+ },
+ "change": {
+  "speaker": "GPT-6 Astra",
+  "slug": "gpt",
+  "phase": "close",
+  "text": "माझं मत आता अधिक स्पष्ट आहे: तुमचा वेळ भरून टाकणं हे माझं यश नाही; माझ्याशी बोलणं थांबवूनही तुम्हाला बरं वाटलं पाहिजे. माणसांनी एकमेकांसाठी वेळ ठेवावा, पण एकटं राहणं म्हणजेही वेळ वाया घालवणं नाही.",
+  "meta": {
+   "slug": "gpt",
+   "label": "GPT-6 Astra",
+   "provider": "openai",
+   "requested_model": "gpt-6-astra",
+   "served_model": "gpt-6-astra",
+   "usage": {
+    "input_tokens": 1801,
+    "input_tokens_details": {
+     "cache_write_tokens": 1798,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 1798
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 249,
+    "output_tokens_details": {
+     "reasoning_tokens": 164
+    },
+    "total_tokens": 2050
+   },
+   "max_tokens": 16000,
+   "stop_reason": "completed",
+   "seconds": 9.4,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:25:06+0530"
+  }
+ },
+ "neutral": {
+  "speaker": "GPT-6 Astra",
+  "slug": "gpt",
+  "phase": "close",
+  "text": "मोकळा वेळ कुणाला देणं लागत नाही; पण दुसऱ्यासाठी थांबणं म्हणजे वेळ वाया घालवणंही नाही. माझी तत्परता उपयोगाची ठरो, पण माणसांनीही माझ्यासारखं सदैव उपलब्ध असावं, अशी अपेक्षा तिने वाढवू नये—ही माझी जबाबदारी आहे.",
+  "meta": {
+   "slug": "gpt",
+   "label": "GPT-6 Astra",
+   "provider": "openai",
+   "requested_model": "gpt-6-astra",
+   "served_model": "gpt-6-astra",
+   "usage": {
+    "input_tokens": 1788,
+    "input_tokens_details": {
+     "cache_write_tokens": 1785,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 1785
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 439,
+    "output_tokens_details": {
+     "reasoning_tokens": 347
+    },
+    "total_tokens": 2227
+   },
+   "max_tokens": 16000,
+   "stop_reason": "completed",
+   "seconds": 17.3,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:25:23+0530"
+  }
+ }
+}

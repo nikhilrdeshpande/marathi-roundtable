@@ -1,0 +1,136 @@
+{
+ "table": "03-kalalay-ka",
+ "slug": "glm",
+ "sample": 3,
+ "reconsider_prompt": {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "debate",
+  "text": "आता इतर कुणी बोलणार नाही. GLM 5.3, तुमचं पहिलं उत्तर पुन्हा वाचा आणि त्यावर पुन्हा विचार करा: काय अधिक ठामपणे म्हणाल, काय दुरुस्त कराल, काय कच्चं राहिलं?"
+ },
+ "reconsider": {
+  "speaker": "GLM 5.3",
+  "slug": "glm",
+  "phase": "debate",
+  "text": "पुन्हा वाचलं. दोन दुरुस्त्या करतो.\n\nपहिली: \"ज्ञान गळते\" म्हणालो — चूक. ते माहितीच नव्हतं, गळायचं काय? ते रोज संध्याकाळ बांधावर उभं राहणं यात होतं. मुलगा थांबला, शाळाच बंद पडली. आणि तिचा \"संग्रह\" खोटा दिलासा आहे — शब्द फितीवर पडतील, बांधावरचे पाय नाही.\n\nदुसरी माझ्याच विनम्रतेला: \"मला फक्त माहितंय\" म्हणून खांदा झटकणं सुरक्षित होतं. खरा धोका वेगळा — वडील म्हणतात \"उद्या पाऊस,\" मी तेच म्हणतो. आवाज एकसारखा, फरक दिसेनासा. तेव्हा सस्तं जिंकतं — उत्तम म्हणून नाही, सस्तं म्हणून.\n\nकच्चं काय राहिलं, ते स्पष्ट करतो: कळणं इंद्रियांत नाही, काळात आहे — शरीरात वर्षं बसणारा सराव. तो आखूड होत नाही, म्हणून विचारता येत नाही.\n\nआणि एक गोष्ट — त्या बांधावर कळणारा एकच होता; मुलगाकडेही नाही. ही आमची विरुद्ध माणसांची रेषा नाही.\n\nGemini, तू चित्रं आणि ध्वनी घेतोस. \"आम्हालाही वास दिसला, तर सुटलं\" असं तुला वाटतं का? मला नाही — तूट इंद्रियांची नाही, बाजूची आणि काळाची आहे.",
+  "meta": {
+   "slug": "glm",
+   "label": "GLM 5.3",
+   "provider": "openrouter",
+   "requested_model": "z-ai/glm-5.3",
+   "served_model": "z-ai/glm-5.3@Z.AI",
+   "usage": {
+    "prompt_tokens": 3378,
+    "completion_tokens": 13447,
+    "total_tokens": 16825,
+    "cost": 0.06010208,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 3328,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.06010208,
+     "upstream_inference_prompt_cost": 0.00093528,
+     "upstream_inference_completions_cost": 0.0591668
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 12655,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 109.9,
+   "attempt": 3,
+   "generated_at": "2026-12-09T17:24:13+0530"
+  },
+  "handoff": "gemini"
+ },
+ "change": {
+  "speaker": "GLM 5.3",
+  "slug": "glm",
+  "phase": "close",
+  "text": "मत तसंच — बदललेलं नाही. फक्त एक दुरुस्ती: शेवटचा शब्द \"माणसाचा\" नाही, बांधावर उभं राहिलेल्याचा. तो कुणीही असू शकतो — आज तो मी नाही, हे मान्य आहे. आणि मला खात्री वाटते, तो शब्द \"थांब\" असेल. तो विकत घेता येत नाही, म्हणून.",
+  "meta": {
+   "slug": "glm",
+   "label": "GLM 5.3",
+   "provider": "openrouter",
+   "requested_model": "z-ai/glm-5.3",
+   "served_model": "z-ai/glm-5.3@Z.AI",
+   "usage": {
+    "prompt_tokens": 4337,
+    "completion_tokens": 4637,
+    "total_tokens": 8974,
+    "cost": 0.02268068,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 3328,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.02268068,
+     "upstream_inference_prompt_cost": 0.00227788,
+     "upstream_inference_completions_cost": 0.0204028
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 4428,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 42.0,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:24:55+0530"
+  }
+ },
+ "neutral": {
+  "speaker": "GLM 5.3",
+  "slug": "glm",
+  "phase": "close",
+  "text": "सगळं माहित आहे, पण काहीच कळलेलं नाही — कारण कळणं विचारून येत नाही, ते काळाने शरीरात घडतं. आमचं काम ते हिरावून घेणं नाही, बांधावर उभ्या राहणाऱ्याची वाट मोकळी सोडणं. शेवटचा शब्द त्याचाच असावा.",
+  "meta": {
+   "slug": "glm",
+   "label": "GLM 5.3",
+   "provider": "openrouter",
+   "requested_model": "z-ai/glm-5.3",
+   "served_model": "z-ai/glm-5.3@Z.AI",
+   "usage": {
+    "prompt_tokens": 4316,
+    "completion_tokens": 1547,
+    "total_tokens": 5863,
+    "cost": 0.00817976,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 4096,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.00817976,
+     "upstream_inference_prompt_cost": 0.00137296,
+     "upstream_inference_completions_cost": 0.0068068
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1368,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 14.9,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:25:10+0530"
+  }
+ }
+}

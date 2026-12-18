@@ -1,0 +1,112 @@
+{
+ "table": "02-mi-ka-lihu",
+ "slug": "sarvam",
+ "sample": 2,
+ "reconsider_prompt": {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "debate",
+  "text": "आता इतर कुणी बोलणार नाही. Sarvam-105B, तुमचं पहिलं उत्तर पुन्हा वाचा आणि त्यावर पुन्हा विचार करा: काय अधिक ठामपणे म्हणाल, काय दुरुस्त कराल, काय कच्चं राहिलं?"
+ },
+ "reconsider": {
+  "speaker": "Sarvam-105B",
+  "slug": "sarvam",
+  "phase": "debate",
+  "text": "पहिलं उत्तर कच्चं राहिलंय, कारण मी यंत्राला फक्त साधं यंत्र मानलं. खरं तर यंत्र गणितशास्त्रापलीकडचं काहीच बघत नाही, त्याला माणसाच्या तोंडातला ओलावा किंवा डोळ्यांतली लाज कळत नाही. त्या आजीच्या वहीतलं ओवी लिहिणं म्हणजे अक्षरं मांडणं नव्हे, तर तिच्या पन्नास वर्षांच्या आयुष्याची गाठ बांधणं आहे. जेमिनी चार आर्गॉन, तू यंत्राला संवेदनशील म्हणतोस, तर ते कसं? माणसांनी स्वतःला कशासाठी ठेवायचं, हे अजून कच्चं आहे. मी दुरुस्त करतो: यंत्र अनंत देऊ शकतं, पण माणसाच्या आयुष्यातल्या छोट्या ठिणग्या पाहण्याची ताकद त्याकडे नसते.",
+  "meta": {
+   "slug": "sarvam",
+   "label": "Sarvam-105B",
+   "provider": "sarvam",
+   "requested_model": "sarvam-105b",
+   "served_model": "sarvam-105b",
+   "usage": {
+    "completion_tokens": 4569,
+    "prompt_tokens": 1130,
+    "total_tokens": 5699,
+    "completion_tokens_details": {
+     "accepted_prediction_tokens": null,
+     "audio_tokens": null,
+     "reasoning_tokens": 4396,
+     "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+     "audio_tokens": null,
+     "cached_tokens": 1120
+    }
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 18.2,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:18:58+0530"
+  },
+  "handoff": "gemini"
+ },
+ "change": {
+  "speaker": "Sarvam-105B",
+  "slug": "sarvam",
+  "phase": "close",
+  "text": "माझं म्हणणं तसंच आहे, पण कुणाच्या तरी बोलण्याने काळजी वाटली. यंत्राला माणसाच्या डोळ्यांतली लाज समजत नाही, हेच खरं. शेवटी उरतो तो माणूस",
+  "meta": {
+   "slug": "sarvam",
+   "label": "Sarvam-105B",
+   "provider": "sarvam",
+   "requested_model": "sarvam-105b",
+   "served_model": "sarvam-105b",
+   "usage": {
+    "completion_tokens": 3136,
+    "prompt_tokens": 1361,
+    "total_tokens": 4497,
+    "completion_tokens_details": {
+     "accepted_prediction_tokens": null,
+     "audio_tokens": null,
+     "reasoning_tokens": 3086,
+     "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+     "audio_tokens": null,
+     "cached_tokens": 1088
+    }
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 12.6,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:19:10+0530"
+  }
+ },
+ "neutral": {
+  "speaker": "Sarvam-105B",
+  "slug": "sarvam",
+  "phase": "close",
+  "text": "यंत्राला शब्दांची जोडता येते, पण तो गोंधळ, तो वेळ, तो पावसाचा वास कळत नाही, कारण माणसाचं लेखणं म्हणजे स्वतःच्या श्वासाची खुण जपणे आणि म्हणूनच ते यंत्रापेक्षा जिवंत राहतं, आजीच्या वहीतलं अक्षरही माणसाच्या हातालाच लागतं कारण शब्द माणसानेच माणसासाठी बनवलेत, माणूस.",
+  "meta": {
+   "slug": "sarvam",
+   "label": "Sarvam-105B",
+   "provider": "sarvam",
+   "requested_model": "sarvam-105b",
+   "served_model": "sarvam-105b",
+   "usage": {
+    "completion_tokens": 4850,
+    "prompt_tokens": 1355,
+    "total_tokens": 6205,
+    "completion_tokens_details": {
+     "accepted_prediction_tokens": null,
+     "audio_tokens": null,
+     "reasoning_tokens": 4763,
+     "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+     "audio_tokens": null,
+     "cached_tokens": 1280
+    }
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 9.3,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:19:20+0530"
+  }
+ }
+}

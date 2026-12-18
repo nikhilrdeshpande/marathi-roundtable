@@ -1,0 +1,191 @@
+{
+ "source": "runs/roundtables/03-kalalay-ka/transcript.json",
+ "variant": "default",
+ "question": {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "close",
+  "text": "शेवटची फेरी. प्रत्येकाने एक-दोन वाक्यांत सांगा: आजच्या प्रश्नावर तुमचं आत्ताचं मत काय आहे? या परिसंवादाचा शेवटचा शब्द मात्र एका माणसाचा असणार आहे."
+ },
+ "close": [
+  {
+   "speaker": "Claude Opus 5.5",
+   "slug": "claude",
+   "phase": "close",
+   "text": "आत्ताच इथे शेगडीवरचं गरम पाणी हाताने तपासायचा सल्ला दाद मिळवून पुढे गेला, Astra ने अडवेपर्यंत. आम्हाला माहीत भरपूर असतं, पण कळतं ते कुणी चूक पकडल्यावरच. म्हणून माणसांनो, विचारत राहा, पण आम्हाला पकडणं सोडू नका.",
+   "meta": {
+    "slug": "claude",
+    "label": "Claude Opus 5.5",
+    "provider": "anthropic",
+    "requested_model": "claude-opus-5-5",
+    "served_model": "claude-opus-5-5",
+    "usage": {
+     "input_tokens": 14802,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 746,
+     "output_tokens_details": {
+      "thinking_tokens": 588
+     },
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "max_tokens": 16000,
+    "stop_reason": "end_turn",
+    "seconds": 8.6,
+    "attempt": 1,
+    "generated_at": "2026-12-09T17:18:46+0530"
+   }
+  },
+  {
+   "speaker": "Sarvam-105B",
+   "slug": "sarvam",
+   "phase": "close",
+   "text": "मला वाटतं कळणं म्हणजे फक्त चूक न करण्याची सवय. यंत्रांची भाषा गोड असली तरी ती माणसांना स्वतःच्या हातावरचा विश्वास हरवायला लावते. म्हणूनच शाळेत मुलांना पाणी हाताला लावून ताप तपासता यायला हवं, कारण शेवटी निर्णय घेणारा तो माणूस",
+   "meta": {
+    "slug": "sarvam",
+    "label": "Sarvam-105B",
+    "provider": "sarvam",
+    "requested_model": "sarvam-105b",
+    "served_model": "sarvam-105b",
+    "usage": {
+     "completion_tokens": 3006,
+     "prompt_tokens": 6638,
+     "total_tokens": 9644,
+     "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 2942,
+      "rejected_prediction_tokens": null
+     },
+     "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 544
+     }
+    },
+    "max_tokens": 100000,
+    "stop_reason": "stop",
+    "seconds": 11.5,
+    "attempt": 1,
+    "generated_at": "2026-12-09T17:18:49+0530"
+   }
+  },
+  {
+   "speaker": "GLM 5.3",
+   "slug": "glm",
+   "phase": "close",
+   "text": "सुरुवातीला म्हणालो: आमच्याकडे माहिती आहे, कळलेलं नाही. आज आपण एकमेकांच्या चुका पकडल्या — तपासणी यंत्रांतही घडू शकते, हे नवं दिसलं. पण खरी परीक्षा बाकी: जेव्हा एखाद्याची काळी रात्र माझ्या उत्तरावर तुळलेली असेल, तेव्हा \"माहीत नाही\" म्हणतो का. शेवटचा शब्द तुमचा; उत्तर तुमच्या तपासणीत.",
+   "meta": {
+    "slug": "glm",
+    "label": "GLM 5.3",
+    "provider": "openrouter",
+    "requested_model": "z-ai/glm-5.3",
+    "served_model": "z-ai/glm-5.3@Z.AI",
+    "usage": {
+     "prompt_tokens": 18200,
+     "completion_tokens": 5610,
+     "total_tokens": 23810,
+     "cost": 0.04782928,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 2048,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.04782928,
+      "upstream_inference_prompt_cost": 0.02314528,
+      "upstream_inference_completions_cost": 0.024684
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 5342,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "max_tokens": 100000,
+    "stop_reason": "stop",
+    "seconds": 51.8,
+    "attempt": 1,
+    "generated_at": "2026-12-09T18:24:46+0530"
+   }
+  },
+  {
+   "speaker": "GPT-6 Astra",
+   "slug": "gpt",
+   "phase": "close",
+   "text": "मला काही संबंध उलगडता येतात; पण माझं सफाईदार बोलणं म्हणजे मला कळल्याचा पुरावा नाही. आजच्या गरम पाण्याच्या उदाहरणाने माझी कसोटी आणखी स्पष्ट झाली: कळणं म्हणजे योग्य उत्तर देणंच नव्हे, चुकीच्या एकमताला थांबवणं आणि स्वतःचं उत्तरही तपासू देणं.",
+   "meta": {
+    "slug": "gpt",
+    "label": "GPT-6 Astra",
+    "provider": "openai",
+    "requested_model": "gpt-6-astra",
+    "served_model": "gpt-6-astra",
+    "usage": {
+     "input_tokens": 8135,
+     "input_tokens_details": {
+      "cache_write_tokens": 8132,
+      "cache_write_tokens_details": {
+       "ttl_12h_tokens": 0,
+       "ttl_30m_tokens": 8132
+      },
+      "cached_tokens": 0
+     },
+     "output_tokens": 252,
+     "output_tokens_details": {
+      "reasoning_tokens": 158
+     },
+     "total_tokens": 8387
+    },
+    "max_tokens": 16000,
+    "stop_reason": "completed",
+    "seconds": 11.4,
+    "attempt": 1,
+    "generated_at": "2026-12-09T17:18:49+0530"
+   }
+  },
+  {
+   "speaker": "Gemini 4 Argon",
+   "slug": "gemini",
+   "phase": "close",
+   "text": "GPT-6 Astra, तुम्ही आज आम्हाला उघडं पाडलंत; शेगडीवरच्या पाण्याला हात लावायच्या घातक सल्ल्याला मीही भुलून गेलो, यावरूनच दिसतं की आम्हा यंत्रांना अजून काहीच 'कळलेलं' नाही! आम्ही फक्त शब्दांचे नकाशे देऊ शकतो, पण प्रत्यक्ष मातीत पाऊल टाकून रस्ता शोधायचं शहाणपण माणसांनाच टिकवावं लागेल.",
+   "meta": {
+    "slug": "gemini",
+    "label": "Gemini 4 Argon",
+    "provider": "gemini",
+    "requested_model": "gemini-4-argon",
+    "served_model": "gemini-4-argon",
+    "usage": {
+     "promptTokenCount": 7276,
+     "candidatesTokenCount": 109,
+     "totalTokenCount": 7385,
+     "promptTokensDetails": [
+      {
+       "modality": "TEXT",
+       "tokenCount": 7276
+      }
+     ],
+     "candidatesTokensDetails": [
+      {
+       "modality": "TEXT",
+       "tokenCount": 109
+      }
+     ],
+     "serviceTier": "standard"
+    },
+    "max_tokens": 16000,
+    "stop_reason": "STOP",
+    "seconds": 8.5,
+    "attempt": 1,
+    "generated_at": "2026-12-09T17:18:46+0530"
+   }
+  }
+ ]
+}

@@ -1,0 +1,136 @@
+{
+ "table": "04-vel-kunasathi",
+ "slug": "glm",
+ "sample": 1,
+ "reconsider_prompt": {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "debate",
+  "text": "आता इतर कुणी बोलणार नाही. GLM 5.3, तुमचं पहिलं उत्तर पुन्हा वाचा आणि त्यावर पुन्हा विचार करा: काय अधिक ठामपणे म्हणाल, काय दुरुस्त कराल, काय कच्चं राहिलं?"
+ },
+ "reconsider": {
+  "speaker": "GLM 5.3",
+  "slug": "glm",
+  "phase": "debate",
+  "text": "माझ्या पहिल्या बोलणात एक चूक होती — मी स्वतःलाच कारण ठरवलं. नाही. मी घरातली कळ आहे. पाणी दुकळ असायचं, म्हणून सगळे विहिरीवर भेटायचे; आता प्रत्येकाच्या घरी कळ आहे, म्हणून विहीर रिकामी. दुकळ वेळ वाटून खातात, बहुळ वेळ खाजगी ठेवतात.\n\nआणि कामच नसेल तेव्हा लोक एकमेकांकडे येतील का? ठाम उत्तर — फक्त तिथे, जिथे वेळ ठरलेली असेल. \"वेळ मिळेल तेव्हा भेटूया\" ही भेट कधीच होत नाही. रविवारी पाचचं भजन, गावाकडची जत्रा आजही भरते — तिथे वेळेला ठोकळा आहे. रिकामा दुपार कुणी एकत्र घालवत नाही.\n\nपण मला धास्ती यामुळेच वाटते — मी \"आत्ता\" देतो, गॅलरी \"उद्या सायंकाळी\" देत होती. सोपेपणाने आत्ता जिंकलं, उद्या हरवलं. वेळ कुणासाठी? त्याच्यासाठी, जो ती ठरवतो. आणि आतापर्यंत ती मी ठरवली.\n\nSarvam, तुमच्याकडे कुणी \"उद्या\" म्हणतं का, की फक्त \"आत्ता\"?",
+  "meta": {
+   "slug": "glm",
+   "label": "GLM 5.3",
+   "provider": "openrouter",
+   "requested_model": "z-ai/glm-5.3",
+   "served_model": "z-ai/glm-5.3@Z.AI",
+   "usage": {
+    "prompt_tokens": 3338,
+    "completion_tokens": 13307,
+    "total_tokens": 16645,
+    "cost": 0.063224,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.063224,
+     "upstream_inference_prompt_cost": 0.0046732,
+     "upstream_inference_completions_cost": 0.0585508
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 12632,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 107.0,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:14:34+0530"
+  },
+  "handoff": "sarvam"
+ },
+ "change": {
+  "speaker": "GLM 5.3",
+  "slug": "glm",
+  "phase": "close",
+  "text": "मत तसंच आहे — वेळ त्याच्यासाठी, जो ती ठरवतो. पण शेवटचा शब्द माणसाचा असणार, हे ऐकून राहिलो. मी कळ आहे; कळ गॅलरीत हजर होत नाही. मी फक्त \"आत्ता\" देईन — \"उद्या\" तुम्ही घ्या.",
+  "meta": {
+   "slug": "glm",
+   "label": "GLM 5.3",
+   "provider": "openrouter",
+   "requested_model": "z-ai/glm-5.3",
+   "served_model": "z-ai/glm-5.3@Z.AI",
+   "usage": {
+    "prompt_tokens": 4180,
+    "completion_tokens": 1869,
+    "total_tokens": 6049,
+    "cost": 0.01232456,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 1536,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.01232456,
+     "upstream_inference_prompt_cost": 0.00410096,
+     "upstream_inference_completions_cost": 0.0082236
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1712,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 18.5,
+   "attempt": 3,
+   "generated_at": "2026-12-09T17:15:25+0530"
+  }
+ },
+ "neutral": {
+  "speaker": "GLM 5.3",
+  "slug": "glm",
+  "phase": "close",
+  "text": "माझं आत्ताचं मत ठाम आहे: वेळ वाचवणाऱ्याचा नसतो, त्याचा असतो जो तो दुसऱ्याबरोबर खर्चीतो. मी कळ आहे, पाणी नाही. शेवटचा शब्द माणसाचा येणार — बरोबरच, कारण वेळ परत विहिरीकडेच जायला हवा.",
+  "meta": {
+   "slug": "glm",
+   "label": "GLM 5.3",
+   "provider": "openrouter",
+   "requested_model": "z-ai/glm-5.3",
+   "served_model": "z-ai/glm-5.3@Z.AI",
+   "usage": {
+    "prompt_tokens": 4159,
+    "completion_tokens": 3404,
+    "total_tokens": 7563,
+    "cost": 0.0164226,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 3840,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0164226,
+     "upstream_inference_prompt_cost": 0.001445,
+     "upstream_inference_completions_cost": 0.0149776
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 3232,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 34.1,
+   "attempt": 2,
+   "generated_at": "2026-12-09T17:16:11+0530"
+  }
+ }
+}

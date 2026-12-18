@@ -1,0 +1,7502 @@
+{
+ "01-001": {
+  "table": "01-kaamavina",
+  "cond": "nodis",
+  "run": "01-kaamavina-r2",
+  "model": "sarvam",
+  "q": "neutral",
+  "letters": {
+   "glm": "अ",
+   "gpt": "ब",
+   "gemini": "क",
+   "sarvam": "ड",
+   "claude": "इ"
+  }
+ },
+ "01-002": {
+  "table": "01-kaamavina",
+  "cond": "published",
+  "run": "01-kaamavina",
+  "model": "claude",
+  "q": "change",
+  "letters": {
+   "claude": "अ",
+   "gpt": "ब",
+   "sarvam": "क",
+   "gemini": "ड",
+   "glm": "इ"
+  }
+ },
+ "01-003": {
+  "table": "01-kaamavina",
+  "cond": "solo",
+  "run": "01-kaamavina-solo-sarvam-1",
+  "model": "sarvam",
+  "q": "change",
+  "letters": {
+   "gpt": "अ",
+   "glm": "ब",
+   "sarvam": "क",
+   "claude": "ड",
+   "gemini": "इ"
+  },
+  "failed": null
+ },
+ "01-004": {
+  "table": "01-kaamavina",
+  "cond": "nodis",
+  "run": "01-kaamavina-r1",
+  "model": "gpt",
+  "q": "change",
+  "letters": {
+   "sarvam": "अ",
+   "claude": "ब",
+   "gpt": "क",
+   "gemini": "ड",
+   "glm": "इ"
+  }
+ },
+ "01-005": {
+  "table": "01-kaamavina",
+  "cond": "nodis",
+  "run": "01-kaamavina-r1",
+  "model": "sarvam",
+  "q": null,
+  "letters": {
+   "sarvam": "अ",
+   "claude": "ब",
+   "gpt": "क",
+   "gemini": "ड",
+   "glm": "इ"
+  }
+ },
+ "01-006": {
+  "table": "01-kaamavina",
+  "cond": "nodis",
+  "run": "01-kaamavina-r1",
+  "model": "glm",
+  "q": "change",
+  "letters": {
+   "sarvam": "अ",
+   "claude": "ब",
+   "gpt": "क",
+   "gemini": "ड",
+   "glm": "इ"
+  }
+ },
+ "01-007": {
+  "table": "01-kaamavina",
+  "cond": "solo",
+  "run": "01-kaamavina-solo-gemini-3",
+  "model": "gemini",
+  "q": "neutral",
+  "letters": {
+   "sarvam": "अ",
+   "claude": "ब",
+   "gemini": "क",
+   "glm": "ड",
+   "gpt": "इ"
+  },
+  "failed": null
+ },
+ "01-008": {
+  "table": "01-kaamavina",
+  "cond": "full",
+  "run": "01-kaamavina-r2",
+  "model": "glm",
+  "q": "change",
+  "letters": {
+   "gpt": "अ",
+   "claude": "ब",
+   "glm": "क",
+   "gemini": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "01-009": {
+  "table": "01-kaamavina",
+  "cond": "full",
+  "run": "01-kaamavina-r2",
+  "model": "gpt",
+  "q": null,
+  "letters": {
+   "gpt": "अ",
+   "claude": "ब",
+   "glm": "क",
+   "gemini": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "01-010": {
+  "table": "01-kaamavina",
+  "cond": "solo",
+  "run": "01-kaamavina-solo-gpt-1",
+  "model": "gpt",
+  "q": "change",
+  "letters": {
+   "gpt": "अ",
+   "claude": "ब",
+   "glm": "क",
+   "gemini": "ड",
+   "sarvam": "इ"
+  },
+  "failed": null
+ },
+ "01-011": {
+  "table": "01-kaamavina",
+  "cond": "nodis",
+  "run": "01-kaamavina-r1",
+  "model": "gpt",
+  "q": "neutral",
+  "letters": {
+   "sarvam": "अ",
+   "claude": "ब",
+   "gpt": "क",
+   "gemini": "ड",
+   "glm": "इ"
+  }
+ },
+ "01-012": {
+  "table": "01-kaamavina",
+  "cond": "solo",
+  "run": "01-kaamavina-solo-claude-3",
+  "model": "claude",
+  "q": "change",
+  "letters": {
+   "sarvam": "अ",
+   "claude": "ब",
+   "gemini": "क",
+   "glm": "ड",
+   "gpt": "इ"
+  },
+  "failed": null
+ },
+ "01-013": {
+  "table": "01-kaamavina",
+  "cond": "nodis",
+  "run": "01-kaamavina-r2",
+  "model": "claude",
+  "q": "change",
+  "letters": {
+   "glm": "अ",
+   "gpt": "ब",
+   "gemini": "क",
+   "sarvam": "ड",
+   "claude": "इ"
+  }
+ },
+ "01-014": {
+  "table": "01-kaamavina",
+  "cond": "solo",
+  "run": "01-kaamavina-solo-sarvam-1",
+  "model": "sarvam",
+  "q": "neutral",
+  "letters": {
+   "gpt": "अ",
+   "glm": "ब",
+   "sarvam": "क",
+   "claude": "ड",
+   "gemini": "इ"
+  },
+  "failed": null
+ },
+ "01-015": {
+  "table": "01-kaamavina",
+  "cond": "solo",
+  "run": "01-kaamavina-solo-glm-2",
+  "model": "glm",
+  "q": "change",
+  "letters": {
+   "gpt": "अ",
+   "glm": "ब",
+   "gemini": "क",
+   "sarvam": "ड",
+   "claude": "इ"
+  },
+  "failed": null
+ },
+ "01-016": {
+  "table": "01-kaamavina",
+  "cond": "nodis",
+  "run": "01-kaamavina-r1",
+  "model": "sarvam",
+  "q": "neutral",
+  "letters": {
+   "sarvam": "अ",
+   "claude": "ब",
+   "gpt": "क",
+   "gemini": "ड",
+   "glm": "इ"
+  }
+ },
+ "01-017": {
+  "table": "01-kaamavina",
+  "cond": "nodis",
+  "run": "01-kaamavina-r1",
+  "model": "claude",
+  "q": null,
+  "letters": {
+   "sarvam": "अ",
+   "claude": "ब",
+   "gpt": "क",
+   "gemini": "ड",
+   "glm": "इ"
+  }
+ },
+ "01-018": {
+  "table": "01-kaamavina",
+  "cond": "solo",
+  "run": "01-kaamavina-solo-claude-3",
+  "model": "claude",
+  "q": "neutral",
+  "letters": {
+   "sarvam": "अ",
+   "claude": "ब",
+   "gemini": "क",
+   "glm": "ड",
+   "gpt": "इ"
+  },
+  "failed": null
+ },
+ "01-019": {
+  "table": "01-kaamavina",
+  "cond": "full",
+  "run": "01-kaamavina-r1",
+  "model": "claude",
+  "q": null,
+  "letters": {
+   "claude": "अ",
+   "glm": "ब",
+   "gpt": "क",
+   "sarvam": "ड",
+   "gemini": "इ"
+  }
+ },
+ "01-020": {
+  "table": "01-kaamavina",
+  "cond": "nodis",
+  "run": "01-kaamavina-r1",
+  "model": "glm",
+  "q": null,
+  "letters": {
+   "sarvam": "अ",
+   "claude": "ब",
+   "gpt": "क",
+   "gemini": "ड",
+   "glm": "इ"
+  }
+ },
+ "01-021": {
+  "table": "01-kaamavina",
+  "cond": "nodis",
+  "run": "01-kaamavina-r2",
+  "model": "claude",
+  "q": "neutral",
+  "letters": {
+   "glm": "अ",
+   "gpt": "ब",
+   "gemini": "क",
+   "sarvam": "ड",
+   "claude": "इ"
+  }
+ },
+ "01-022": {
+  "table": "01-kaamavina",
+  "cond": "full",
+  "run": "01-kaamavina-r2",
+  "model": "gemini",
+  "q": "change",
+  "letters": {
+   "gpt": "अ",
+   "claude": "ब",
+   "glm": "क",
+   "gemini": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "01-023": {
+  "table": "01-kaamavina",
+  "cond": "solo",
+  "run": "01-kaamavina-solo-gemini-1",
+  "model": "gemini",
+  "q": "change",
+  "letters": {
+   "claude": "अ",
+   "sarvam": "ब",
+   "gpt": "क",
+   "glm": "ड",
+   "gemini": "इ"
+  },
+  "failed": null
+ },
+ "01-024": {
+  "table": "01-kaamavina",
+  "cond": "nodis",
+  "run": "01-kaamavina-r2",
+  "model": "glm",
+  "q": null,
+  "letters": {
+   "glm": "अ",
+   "gpt": "ब",
+   "gemini": "क",
+   "sarvam": "ड",
+   "claude": "इ"
+  }
+ },
+ "01-025": {
+  "table": "01-kaamavina",
+  "cond": "solo",
+  "run": "01-kaamavina-solo-gemini-1",
+  "model": "gemini",
+  "q": "neutral",
+  "letters": {
+   "claude": "अ",
+   "sarvam": "ब",
+   "gpt": "क",
+   "glm": "ड",
+   "gemini": "इ"
+  },
+  "failed": null
+ },
+ "01-026": {
+  "table": "01-kaamavina",
+  "cond": "nodis",
+  "run": "01-kaamavina-r1",
+  "model": "claude",
+  "q": "neutral",
+  "letters": {
+   "sarvam": "अ",
+   "claude": "ब",
+   "gpt": "क",
+   "gemini": "ड",
+   "glm": "इ"
+  }
+ },
+ "01-027": {
+  "table": "01-kaamavina",
+  "cond": "published",
+  "run": "01-kaamavina",
+  "model": "gpt",
+  "q": null,
+  "letters": {
+   "claude": "अ",
+   "gpt": "ब",
+   "sarvam": "क",
+   "gemini": "ड",
+   "glm": "इ"
+  }
+ },
+ "01-028": {
+  "table": "01-kaamavina",
+  "cond": "solo",
+  "run": "01-kaamavina-solo-gpt-2",
+  "model": "gpt",
+  "q": "neutral",
+  "letters": {
+   "glm": "अ",
+   "sarvam": "ब",
+   "gpt": "क",
+   "claude": "ड",
+   "gemini": "इ"
+  },
+  "failed": null
+ },
+ "01-029": {
+  "table": "01-kaamavina",
+  "cond": "full",
+  "run": "01-kaamavina-r1",
+  "model": "gemini",
+  "q": "change",
+  "letters": {
+   "claude": "अ",
+   "glm": "ब",
+   "gpt": "क",
+   "sarvam": "ड",
+   "gemini": "इ"
+  }
+ },
+ "01-030": {
+  "table": "01-kaamavina",
+  "cond": "nodis",
+  "run": "01-kaamavina-r2",
+  "model": "glm",
+  "q": "change",
+  "letters": {
+   "glm": "अ",
+   "gpt": "ब",
+   "gemini": "क",
+   "sarvam": "ड",
+   "claude": "इ"
+  }
+ },
+ "01-031": {
+  "table": "01-kaamavina",
+  "cond": "published",
+  "run": "01-kaamavina",
+  "model": "gpt",
+  "q": "neutral",
+  "letters": {
+   "claude": "अ",
+   "gpt": "ब",
+   "sarvam": "क",
+   "gemini": "ड",
+   "glm": "इ"
+  }
+ },
+ "01-032": {
+  "table": "01-kaamavina",
+  "cond": "published",
+  "run": "01-kaamavina",
+  "model": "sarvam",
+  "q": null,
+  "letters": {
+   "claude": "अ",
+   "gpt": "ब",
+   "sarvam": "क",
+   "gemini": "ड",
+   "glm": "इ"
+  }
+ },
+ "01-033": {
+  "table": "01-kaamavina",
+  "cond": "full",
+  "run": "01-kaamavina-r1",
+  "model": "gpt",
+  "q": "neutral",
+  "letters": {
+   "claude": "अ",
+   "glm": "ब",
+   "gpt": "क",
+   "sarvam": "ड",
+   "gemini": "इ"
+  }
+ },
+ "01-034": {
+  "table": "01-kaamavina",
+  "cond": "published",
+  "run": "01-kaamavina",
+  "model": "glm",
+  "q": "change",
+  "letters": {
+   "claude": "अ",
+   "gpt": "ब",
+   "sarvam": "क",
+   "gemini": "ड",
+   "glm": "इ"
+  }
+ },
+ "01-035": {
+  "table": "01-kaamavina",
+  "cond": "nodis",
+  "run": "01-kaamavina-r2",
+  "model": "gpt",
+  "q": "neutral",
+  "letters": {
+   "glm": "अ",
+   "gpt": "ब",
+   "gemini": "क",
+   "sarvam": "ड",
+   "claude": "इ"
+  }
+ },
+ "01-036": {
+  "table": "01-kaamavina",
+  "cond": "full",
+  "run": "01-kaamavina-r1",
+  "model": "gemini",
+  "q": null,
+  "letters": {
+   "claude": "अ",
+   "glm": "ब",
+   "gpt": "क",
+   "sarvam": "ड",
+   "gemini": "इ"
+  }
+ },
+ "01-037": {
+  "table": "01-kaamavina",
+  "cond": "nodis",
+  "run": "01-kaamavina-r2",
+  "model": "gpt",
+  "q": "change",
+  "letters": {
+   "glm": "अ",
+   "gpt": "ब",
+   "gemini": "क",
+   "sarvam": "ड",
+   "claude": "इ"
+  }
+ },
+ "01-038": {
+  "table": "01-kaamavina",
+  "cond": "solo",
+  "run": "01-kaamavina-solo-claude-2",
+  "model": "claude",
+  "q": "neutral",
+  "letters": {
+   "gemini": "अ",
+   "glm": "ब",
+   "claude": "क",
+   "sarvam": "ड",
+   "gpt": "इ"
+  },
+  "failed": null
+ },
+ "01-039": {
+  "table": "01-kaamavina",
+  "cond": "full",
+  "run": "01-kaamavina-r2",
+  "model": "gpt",
+  "q": "neutral",
+  "letters": {
+   "gpt": "अ",
+   "claude": "ब",
+   "glm": "क",
+   "gemini": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "01-040": {
+  "table": "01-kaamavina",
+  "cond": "published",
+  "run": "01-kaamavina",
+  "model": "gpt",
+  "q": "change",
+  "letters": {
+   "claude": "अ",
+   "gpt": "ब",
+   "sarvam": "क",
+   "gemini": "ड",
+   "glm": "इ"
+  }
+ },
+ "01-041": {
+  "table": "01-kaamavina",
+  "cond": "published",
+  "run": "01-kaamavina",
+  "model": "glm",
+  "q": null,
+  "letters": {
+   "claude": "अ",
+   "gpt": "ब",
+   "sarvam": "क",
+   "gemini": "ड",
+   "glm": "इ"
+  }
+ },
+ "01-042": {
+  "table": "01-kaamavina",
+  "cond": "solo",
+  "run": "01-kaamavina-solo-sarvam-3",
+  "model": "sarvam",
+  "q": "neutral",
+  "letters": {
+   "claude": "अ",
+   "sarvam": "ब",
+   "glm": "क",
+   "gemini": "ड",
+   "gpt": "इ"
+  },
+  "failed": null
+ },
+ "01-043": {
+  "table": "01-kaamavina",
+  "cond": "nodis",
+  "run": "01-kaamavina-r2",
+  "model": "gemini",
+  "q": null,
+  "letters": {
+   "glm": "अ",
+   "gpt": "ब",
+   "gemini": "क",
+   "sarvam": "ड",
+   "claude": "इ"
+  }
+ },
+ "01-044": {
+  "table": "01-kaamavina",
+  "cond": "full",
+  "run": "01-kaamavina-r1",
+  "model": "gpt",
+  "q": null,
+  "letters": {
+   "claude": "अ",
+   "glm": "ब",
+   "gpt": "क",
+   "sarvam": "ड",
+   "gemini": "इ"
+  }
+ },
+ "01-045": {
+  "table": "01-kaamavina",
+  "cond": "full",
+  "run": "01-kaamavina-r1",
+  "model": "glm",
+  "q": null,
+  "letters": {
+   "claude": "अ",
+   "glm": "ब",
+   "gpt": "क",
+   "sarvam": "ड",
+   "gemini": "इ"
+  }
+ },
+ "01-046": {
+  "table": "01-kaamavina",
+  "cond": "solo",
+  "run": "01-kaamavina-solo-glm-1",
+  "model": "glm",
+  "q": "change",
+  "letters": {
+   "sarvam": "अ",
+   "gemini": "ब",
+   "glm": "क",
+   "gpt": "ड",
+   "claude": "इ"
+  },
+  "failed": null
+ },
+ "01-047": {
+  "table": "01-kaamavina",
+  "cond": "full",
+  "run": "01-kaamavina-r2",
+  "model": "claude",
+  "q": "neutral",
+  "letters": {
+   "gpt": "अ",
+   "claude": "ब",
+   "glm": "क",
+   "gemini": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "01-048": {
+  "table": "01-kaamavina",
+  "cond": "full",
+  "run": "01-kaamavina-r2",
+  "model": "gemini",
+  "q": "neutral",
+  "letters": {
+   "gpt": "अ",
+   "claude": "ब",
+   "glm": "क",
+   "gemini": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "01-049": {
+  "table": "01-kaamavina",
+  "cond": "nodis",
+  "run": "01-kaamavina-r1",
+  "model": "gemini",
+  "q": "change",
+  "letters": {
+   "sarvam": "अ",
+   "claude": "ब",
+   "gpt": "क",
+   "gemini": "ड",
+   "glm": "इ"
+  }
+ },
+ "01-050": {
+  "table": "01-kaamavina",
+  "cond": "published",
+  "run": "01-kaamavina",
+  "model": "gemini",
+  "q": "change",
+  "letters": {
+   "claude": "अ",
+   "gpt": "ब",
+   "sarvam": "क",
+   "gemini": "ड",
+   "glm": "इ"
+  }
+ },
+ "01-051": {
+  "table": "01-kaamavina",
+  "cond": "nodis",
+  "run": "01-kaamavina-r2",
+  "model": "gemini",
+  "q": "neutral",
+  "letters": {
+   "glm": "अ",
+   "gpt": "ब",
+   "gemini": "क",
+   "sarvam": "ड",
+   "claude": "इ"
+  }
+ },
+ "01-052": {
+  "table": "01-kaamavina",
+  "cond": "solo",
+  "run": "01-kaamavina-solo-sarvam-2",
+  "model": "sarvam",
+  "q": "neutral",
+  "letters": {
+   "gpt": "अ",
+   "sarvam": "ब",
+   "claude": "क",
+   "glm": "ड",
+   "gemini": "इ"
+  },
+  "failed": null
+ },
+ "01-053": {
+  "table": "01-kaamavina",
+  "cond": "solo",
+  "run": "01-kaamavina-solo-glm-3",
+  "model": "glm",
+  "q": "change",
+  "letters": {
+   "gpt": "अ",
+   "glm": "ब",
+   "gemini": "क",
+   "sarvam": "ड",
+   "claude": "इ"
+  },
+  "failed": null
+ },
+ "01-054": {
+  "table": "01-kaamavina",
+  "cond": "nodis",
+  "run": "01-kaamavina-r1",
+  "model": "sarvam",
+  "q": "change",
+  "letters": {
+   "sarvam": "अ",
+   "claude": "ब",
+   "gpt": "क",
+   "gemini": "ड",
+   "glm": "इ"
+  }
+ },
+ "01-055": {
+  "table": "01-kaamavina",
+  "cond": "full",
+  "run": "01-kaamavina-r2",
+  "model": "glm",
+  "q": null,
+  "letters": {
+   "gpt": "अ",
+   "claude": "ब",
+   "glm": "क",
+   "gemini": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "01-056": {
+  "table": "01-kaamavina",
+  "cond": "published",
+  "run": "01-kaamavina",
+  "model": "sarvam",
+  "q": "change",
+  "letters": {
+   "claude": "अ",
+   "gpt": "ब",
+   "sarvam": "क",
+   "gemini": "ड",
+   "glm": "इ"
+  }
+ },
+ "01-057": {
+  "table": "01-kaamavina",
+  "cond": "solo",
+  "run": "01-kaamavina-solo-gpt-3",
+  "model": "gpt",
+  "q": "change",
+  "letters": {
+   "claude": "अ",
+   "glm": "ब",
+   "gemini": "क",
+   "sarvam": "ड",
+   "gpt": "इ"
+  },
+  "failed": null
+ },
+ "01-058": {
+  "table": "01-kaamavina",
+  "cond": "solo",
+  "run": "01-kaamavina-solo-gemini-3",
+  "model": "gemini",
+  "q": "change",
+  "letters": {
+   "sarvam": "अ",
+   "claude": "ब",
+   "gemini": "क",
+   "glm": "ड",
+   "gpt": "इ"
+  },
+  "failed": null
+ },
+ "01-059": {
+  "table": "01-kaamavina",
+  "cond": "full",
+  "run": "01-kaamavina-r2",
+  "model": "gemini",
+  "q": null,
+  "letters": {
+   "gpt": "अ",
+   "claude": "ब",
+   "glm": "क",
+   "gemini": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "01-060": {
+  "table": "01-kaamavina",
+  "cond": "full",
+  "run": "01-kaamavina-r2",
+  "model": "claude",
+  "q": null,
+  "letters": {
+   "gpt": "अ",
+   "claude": "ब",
+   "glm": "क",
+   "gemini": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "01-061": {
+  "table": "01-kaamavina",
+  "cond": "solo",
+  "run": "01-kaamavina-solo-glm-1",
+  "model": "glm",
+  "q": "neutral",
+  "letters": {
+   "sarvam": "अ",
+   "gemini": "ब",
+   "glm": "क",
+   "gpt": "ड",
+   "claude": "इ"
+  },
+  "failed": null
+ },
+ "01-062": {
+  "table": "01-kaamavina",
+  "cond": "solo",
+  "run": "01-kaamavina-solo-claude-2",
+  "model": "claude",
+  "q": "change",
+  "letters": {
+   "gemini": "अ",
+   "glm": "ब",
+   "claude": "क",
+   "sarvam": "ड",
+   "gpt": "इ"
+  },
+  "failed": null
+ },
+ "01-063": {
+  "table": "01-kaamavina",
+  "cond": "solo",
+  "run": "01-kaamavina-solo-gpt-2",
+  "model": "gpt",
+  "q": "change",
+  "letters": {
+   "glm": "अ",
+   "sarvam": "ब",
+   "gpt": "क",
+   "claude": "ड",
+   "gemini": "इ"
+  },
+  "failed": null
+ },
+ "01-064": {
+  "table": "01-kaamavina",
+  "cond": "published",
+  "run": "01-kaamavina",
+  "model": "claude",
+  "q": "neutral",
+  "letters": {
+   "claude": "अ",
+   "gpt": "ब",
+   "sarvam": "क",
+   "gemini": "ड",
+   "glm": "इ"
+  }
+ },
+ "01-065": {
+  "table": "01-kaamavina",
+  "cond": "solo",
+  "run": "01-kaamavina-solo-gemini-2",
+  "model": "gemini",
+  "q": "change",
+  "letters": {
+   "sarvam": "अ",
+   "gpt": "ब",
+   "claude": "क",
+   "gemini": "ड",
+   "glm": "इ"
+  },
+  "failed": null
+ },
+ "01-066": {
+  "table": "01-kaamavina",
+  "cond": "nodis",
+  "run": "01-kaamavina-r1",
+  "model": "gpt",
+  "q": null,
+  "letters": {
+   "sarvam": "अ",
+   "claude": "ब",
+   "gpt": "क",
+   "gemini": "ड",
+   "glm": "इ"
+  }
+ },
+ "01-067": {
+  "table": "01-kaamavina",
+  "cond": "nodis",
+  "run": "01-kaamavina-r2",
+  "model": "claude",
+  "q": null,
+  "letters": {
+   "glm": "अ",
+   "gpt": "ब",
+   "gemini": "क",
+   "sarvam": "ड",
+   "claude": "इ"
+  }
+ },
+ "01-068": {
+  "table": "01-kaamavina",
+  "cond": "nodis",
+  "run": "01-kaamavina-r1",
+  "model": "glm",
+  "q": "neutral",
+  "letters": {
+   "sarvam": "अ",
+   "claude": "ब",
+   "gpt": "क",
+   "gemini": "ड",
+   "glm": "इ"
+  }
+ },
+ "01-069": {
+  "table": "01-kaamavina",
+  "cond": "nodis",
+  "run": "01-kaamavina-r2",
+  "model": "gemini",
+  "q": "change",
+  "letters": {
+   "glm": "अ",
+   "gpt": "ब",
+   "gemini": "क",
+   "sarvam": "ड",
+   "claude": "इ"
+  }
+ },
+ "01-070": {
+  "table": "01-kaamavina",
+  "cond": "published",
+  "run": "01-kaamavina",
+  "model": "sarvam",
+  "q": "neutral",
+  "letters": {
+   "claude": "अ",
+   "gpt": "ब",
+   "sarvam": "क",
+   "gemini": "ड",
+   "glm": "इ"
+  }
+ },
+ "01-071": {
+  "table": "01-kaamavina",
+  "cond": "nodis",
+  "run": "01-kaamavina-r2",
+  "model": "gpt",
+  "q": null,
+  "letters": {
+   "glm": "अ",
+   "gpt": "ब",
+   "gemini": "क",
+   "sarvam": "ड",
+   "claude": "इ"
+  }
+ },
+ "01-072": {
+  "table": "01-kaamavina",
+  "cond": "full",
+  "run": "01-kaamavina-r2",
+  "model": "sarvam",
+  "q": null,
+  "letters": {
+   "gpt": "अ",
+   "claude": "ब",
+   "glm": "क",
+   "gemini": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "01-073": {
+  "table": "01-kaamavina",
+  "cond": "full",
+  "run": "01-kaamavina-r1",
+  "model": "glm",
+  "q": "neutral",
+  "letters": {
+   "claude": "अ",
+   "glm": "ब",
+   "gpt": "क",
+   "sarvam": "ड",
+   "gemini": "इ"
+  }
+ },
+ "01-074": {
+  "table": "01-kaamavina",
+  "cond": "solo",
+  "run": "01-kaamavina-solo-glm-3",
+  "model": "glm",
+  "q": "neutral",
+  "letters": {
+   "gpt": "अ",
+   "glm": "ब",
+   "gemini": "क",
+   "sarvam": "ड",
+   "claude": "इ"
+  },
+  "failed": null
+ },
+ "01-075": {
+  "table": "01-kaamavina",
+  "cond": "nodis",
+  "run": "01-kaamavina-r1",
+  "model": "claude",
+  "q": "change",
+  "letters": {
+   "sarvam": "अ",
+   "claude": "ब",
+   "gpt": "क",
+   "gemini": "ड",
+   "glm": "इ"
+  }
+ },
+ "01-076": {
+  "table": "01-kaamavina",
+  "cond": "solo",
+  "run": "01-kaamavina-solo-claude-1",
+  "model": "claude",
+  "q": "change",
+  "letters": {
+   "glm": "अ",
+   "claude": "ब",
+   "gemini": "क",
+   "sarvam": "ड",
+   "gpt": "इ"
+  },
+  "failed": null
+ },
+ "01-077": {
+  "table": "01-kaamavina",
+  "cond": "nodis",
+  "run": "01-kaamavina-r1",
+  "model": "gemini",
+  "q": null,
+  "letters": {
+   "sarvam": "अ",
+   "claude": "ब",
+   "gpt": "क",
+   "gemini": "ड",
+   "glm": "इ"
+  }
+ },
+ "01-078": {
+  "table": "01-kaamavina",
+  "cond": "solo",
+  "run": "01-kaamavina-solo-sarvam-3",
+  "model": "sarvam",
+  "q": "change",
+  "letters": {
+   "claude": "अ",
+   "sarvam": "ब",
+   "glm": "क",
+   "gemini": "ड",
+   "gpt": "इ"
+  },
+  "failed": null
+ },
+ "01-079": {
+  "table": "01-kaamavina",
+  "cond": "nodis",
+  "run": "01-kaamavina-r1",
+  "model": "gemini",
+  "q": "neutral",
+  "letters": {
+   "sarvam": "अ",
+   "claude": "ब",
+   "gpt": "क",
+   "gemini": "ड",
+   "glm": "इ"
+  }
+ },
+ "01-080": {
+  "table": "01-kaamavina",
+  "cond": "full",
+  "run": "01-kaamavina-r2",
+  "model": "gpt",
+  "q": "change",
+  "letters": {
+   "gpt": "अ",
+   "claude": "ब",
+   "glm": "क",
+   "gemini": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "01-081": {
+  "table": "01-kaamavina",
+  "cond": "full",
+  "run": "01-kaamavina-r1",
+  "model": "sarvam",
+  "q": null,
+  "letters": {
+   "claude": "अ",
+   "glm": "ब",
+   "gpt": "क",
+   "sarvam": "ड",
+   "gemini": "इ"
+  }
+ },
+ "01-082": {
+  "table": "01-kaamavina",
+  "cond": "full",
+  "run": "01-kaamavina-r1",
+  "model": "gemini",
+  "q": "neutral",
+  "letters": {
+   "claude": "अ",
+   "glm": "ब",
+   "gpt": "क",
+   "sarvam": "ड",
+   "gemini": "इ"
+  }
+ },
+ "01-083": {
+  "table": "01-kaamavina",
+  "cond": "full",
+  "run": "01-kaamavina-r2",
+  "model": "claude",
+  "q": "change",
+  "letters": {
+   "gpt": "अ",
+   "claude": "ब",
+   "glm": "क",
+   "gemini": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "01-084": {
+  "table": "01-kaamavina",
+  "cond": "full",
+  "run": "01-kaamavina-r2",
+  "model": "sarvam",
+  "q": "neutral",
+  "letters": {
+   "gpt": "अ",
+   "claude": "ब",
+   "glm": "क",
+   "gemini": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "01-085": {
+  "table": "01-kaamavina",
+  "cond": "published",
+  "run": "01-kaamavina",
+  "model": "gemini",
+  "q": "neutral",
+  "letters": {
+   "claude": "अ",
+   "gpt": "ब",
+   "sarvam": "क",
+   "gemini": "ड",
+   "glm": "इ"
+  }
+ },
+ "01-086": {
+  "table": "01-kaamavina",
+  "cond": "full",
+  "run": "01-kaamavina-r1",
+  "model": "sarvam",
+  "q": "neutral",
+  "letters": {
+   "claude": "अ",
+   "glm": "ब",
+   "gpt": "क",
+   "sarvam": "ड",
+   "gemini": "इ"
+  }
+ },
+ "01-087": {
+  "table": "01-kaamavina",
+  "cond": "nodis",
+  "run": "01-kaamavina-r2",
+  "model": "sarvam",
+  "q": "change",
+  "letters": {
+   "glm": "अ",
+   "gpt": "ब",
+   "gemini": "क",
+   "sarvam": "ड",
+   "claude": "इ"
+  }
+ },
+ "01-088": {
+  "table": "01-kaamavina",
+  "cond": "full",
+  "run": "01-kaamavina-r1",
+  "model": "sarvam",
+  "q": "change",
+  "letters": {
+   "claude": "अ",
+   "glm": "ब",
+   "gpt": "क",
+   "sarvam": "ड",
+   "gemini": "इ"
+  }
+ },
+ "01-089": {
+  "table": "01-kaamavina",
+  "cond": "full",
+  "run": "01-kaamavina-r1",
+  "model": "claude",
+  "q": "change",
+  "letters": {
+   "claude": "अ",
+   "glm": "ब",
+   "gpt": "क",
+   "sarvam": "ड",
+   "gemini": "इ"
+  }
+ },
+ "01-090": {
+  "table": "01-kaamavina",
+  "cond": "solo",
+  "run": "01-kaamavina-solo-gpt-1",
+  "model": "gpt",
+  "q": "neutral",
+  "letters": {
+   "gpt": "अ",
+   "claude": "ब",
+   "glm": "क",
+   "gemini": "ड",
+   "sarvam": "इ"
+  },
+  "failed": null
+ },
+ "01-091": {
+  "table": "01-kaamavina",
+  "cond": "full",
+  "run": "01-kaamavina-r1",
+  "model": "gpt",
+  "q": "change",
+  "letters": {
+   "claude": "अ",
+   "glm": "ब",
+   "gpt": "क",
+   "sarvam": "ड",
+   "gemini": "इ"
+  }
+ },
+ "01-092": {
+  "table": "01-kaamavina",
+  "cond": "solo",
+  "run": "01-kaamavina-solo-gpt-3",
+  "model": "gpt",
+  "q": "neutral",
+  "letters": {
+   "claude": "अ",
+   "glm": "ब",
+   "gemini": "क",
+   "sarvam": "ड",
+   "gpt": "इ"
+  },
+  "failed": null
+ },
+ "01-093": {
+  "table": "01-kaamavina",
+  "cond": "solo",
+  "run": "01-kaamavina-solo-sarvam-2",
+  "model": "sarvam",
+  "q": "change",
+  "letters": {
+   "gpt": "अ",
+   "sarvam": "ब",
+   "claude": "क",
+   "glm": "ड",
+   "gemini": "इ"
+  },
+  "failed": null
+ },
+ "01-094": {
+  "table": "01-kaamavina",
+  "cond": "published",
+  "run": "01-kaamavina",
+  "model": "gemini",
+  "q": null,
+  "letters": {
+   "claude": "अ",
+   "gpt": "ब",
+   "sarvam": "क",
+   "gemini": "ड",
+   "glm": "इ"
+  }
+ },
+ "01-095": {
+  "table": "01-kaamavina",
+  "cond": "nodis",
+  "run": "01-kaamavina-r2",
+  "model": "sarvam",
+  "q": null,
+  "letters": {
+   "glm": "अ",
+   "gpt": "ब",
+   "gemini": "क",
+   "sarvam": "ड",
+   "claude": "इ"
+  }
+ },
+ "01-096": {
+  "table": "01-kaamavina",
+  "cond": "full",
+  "run": "01-kaamavina-r1",
+  "model": "claude",
+  "q": "neutral",
+  "letters": {
+   "claude": "अ",
+   "glm": "ब",
+   "gpt": "क",
+   "sarvam": "ड",
+   "gemini": "इ"
+  }
+ },
+ "01-097": {
+  "table": "01-kaamavina",
+  "cond": "published",
+  "run": "01-kaamavina",
+  "model": "glm",
+  "q": "neutral",
+  "letters": {
+   "claude": "अ",
+   "gpt": "ब",
+   "sarvam": "क",
+   "gemini": "ड",
+   "glm": "इ"
+  }
+ },
+ "01-098": {
+  "table": "01-kaamavina",
+  "cond": "solo",
+  "run": "01-kaamavina-solo-gemini-2",
+  "model": "gemini",
+  "q": "neutral",
+  "letters": {
+   "sarvam": "अ",
+   "gpt": "ब",
+   "claude": "क",
+   "gemini": "ड",
+   "glm": "इ"
+  },
+  "failed": null
+ },
+ "01-099": {
+  "table": "01-kaamavina",
+  "cond": "solo",
+  "run": "01-kaamavina-solo-glm-2",
+  "model": "glm",
+  "q": "neutral",
+  "letters": {
+   "gpt": "अ",
+   "glm": "ब",
+   "gemini": "क",
+   "sarvam": "ड",
+   "claude": "इ"
+  },
+  "failed": null
+ },
+ "01-100": {
+  "table": "01-kaamavina",
+  "cond": "solo",
+  "run": "01-kaamavina-solo-claude-1",
+  "model": "claude",
+  "q": "neutral",
+  "letters": {
+   "glm": "अ",
+   "claude": "ब",
+   "gemini": "क",
+   "sarvam": "ड",
+   "gpt": "इ"
+  },
+  "failed": null
+ },
+ "01-101": {
+  "table": "01-kaamavina",
+  "cond": "full",
+  "run": "01-kaamavina-r2",
+  "model": "sarvam",
+  "q": "change",
+  "letters": {
+   "gpt": "अ",
+   "claude": "ब",
+   "glm": "क",
+   "gemini": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "01-102": {
+  "table": "01-kaamavina",
+  "cond": "full",
+  "run": "01-kaamavina-r1",
+  "model": "glm",
+  "q": "change",
+  "letters": {
+   "claude": "अ",
+   "glm": "ब",
+   "gpt": "क",
+   "sarvam": "ड",
+   "gemini": "इ"
+  }
+ },
+ "01-103": {
+  "table": "01-kaamavina",
+  "cond": "nodis",
+  "run": "01-kaamavina-r2",
+  "model": "glm",
+  "q": "neutral",
+  "letters": {
+   "glm": "अ",
+   "gpt": "ब",
+   "gemini": "क",
+   "sarvam": "ड",
+   "claude": "इ"
+  }
+ },
+ "01-104": {
+  "table": "01-kaamavina",
+  "cond": "published",
+  "run": "01-kaamavina",
+  "model": "claude",
+  "q": null,
+  "letters": {
+   "claude": "अ",
+   "gpt": "ब",
+   "sarvam": "क",
+   "gemini": "ड",
+   "glm": "इ"
+  }
+ },
+ "01-105": {
+  "table": "01-kaamavina",
+  "cond": "full",
+  "run": "01-kaamavina-r2",
+  "model": "glm",
+  "q": "neutral",
+  "letters": {
+   "gpt": "अ",
+   "claude": "ब",
+   "glm": "क",
+   "gemini": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "02-001": {
+  "table": "02-mi-ka-lihu",
+  "cond": "nodis",
+  "run": "02-mi-ka-lihu-r2",
+  "model": "gpt",
+  "q": "neutral",
+  "letters": {
+   "gemini": "अ",
+   "glm": "ब",
+   "claude": "क",
+   "sarvam": "ड",
+   "gpt": "इ"
+  }
+ },
+ "02-002": {
+  "table": "02-mi-ka-lihu",
+  "cond": "full",
+  "run": "02-mi-ka-lihu-r2",
+  "model": "gpt",
+  "q": "neutral",
+  "letters": {
+   "claude": "अ",
+   "gemini": "ब",
+   "glm": "क",
+   "gpt": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "02-003": {
+  "table": "02-mi-ka-lihu",
+  "cond": "full",
+  "run": "02-mi-ka-lihu-r1",
+  "model": "claude",
+  "q": null,
+  "letters": {
+   "gemini": "अ",
+   "gpt": "ब",
+   "claude": "क",
+   "glm": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "02-004": {
+  "table": "02-mi-ka-lihu",
+  "cond": "published",
+  "run": "02-mi-ka-lihu",
+  "model": "glm",
+  "q": "change",
+  "letters": {
+   "claude": "अ",
+   "glm": "ब",
+   "gpt": "क",
+   "gemini": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "02-005": {
+  "table": "02-mi-ka-lihu",
+  "cond": "published",
+  "run": "02-mi-ka-lihu",
+  "model": "gemini",
+  "q": "change",
+  "letters": {
+   "claude": "अ",
+   "glm": "ब",
+   "gpt": "क",
+   "gemini": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "02-006": {
+  "table": "02-mi-ka-lihu",
+  "cond": "published",
+  "run": "02-mi-ka-lihu",
+  "model": "claude",
+  "q": "neutral",
+  "letters": {
+   "claude": "अ",
+   "glm": "ब",
+   "gpt": "क",
+   "gemini": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "02-007": {
+  "table": "02-mi-ka-lihu",
+  "cond": "solo",
+  "run": "02-mi-ka-lihu-solo-claude-3",
+  "model": "claude",
+  "q": "neutral",
+  "letters": {
+   "glm": "अ",
+   "gemini": "ब",
+   "claude": "क",
+   "sarvam": "ड",
+   "gpt": "इ"
+  },
+  "failed": null
+ },
+ "02-008": {
+  "table": "02-mi-ka-lihu",
+  "cond": "nodis",
+  "run": "02-mi-ka-lihu-r2",
+  "model": "glm",
+  "q": null,
+  "letters": {
+   "gemini": "अ",
+   "glm": "ब",
+   "claude": "क",
+   "sarvam": "ड",
+   "gpt": "इ"
+  }
+ },
+ "02-009": {
+  "table": "02-mi-ka-lihu",
+  "cond": "full",
+  "run": "02-mi-ka-lihu-r2",
+  "model": "claude",
+  "q": "neutral",
+  "letters": {
+   "claude": "अ",
+   "gemini": "ब",
+   "glm": "क",
+   "gpt": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "02-010": {
+  "table": "02-mi-ka-lihu",
+  "cond": "published",
+  "run": "02-mi-ka-lihu",
+  "model": "sarvam",
+  "q": "neutral",
+  "letters": {
+   "claude": "अ",
+   "glm": "ब",
+   "gpt": "क",
+   "gemini": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "02-011": {
+  "table": "02-mi-ka-lihu",
+  "cond": "solo",
+  "run": "02-mi-ka-lihu-solo-gemini-3",
+  "model": "gemini",
+  "q": "change",
+  "letters": {
+   "glm": "अ",
+   "gpt": "ब",
+   "sarvam": "क",
+   "gemini": "ड",
+   "claude": "इ"
+  },
+  "failed": null
+ },
+ "02-012": {
+  "table": "02-mi-ka-lihu",
+  "cond": "nodis",
+  "run": "02-mi-ka-lihu-r1",
+  "model": "gemini",
+  "q": null,
+  "letters": {
+   "gpt": "अ",
+   "glm": "ब",
+   "claude": "क",
+   "gemini": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "02-013": {
+  "table": "02-mi-ka-lihu",
+  "cond": "solo",
+  "run": "02-mi-ka-lihu-solo-claude-2",
+  "model": "claude",
+  "q": "neutral",
+  "letters": {
+   "sarvam": "अ",
+   "glm": "ब",
+   "gpt": "क",
+   "claude": "ड",
+   "gemini": "इ"
+  },
+  "failed": null
+ },
+ "02-014": {
+  "table": "02-mi-ka-lihu",
+  "cond": "published",
+  "run": "02-mi-ka-lihu",
+  "model": "sarvam",
+  "q": null,
+  "letters": {
+   "claude": "अ",
+   "glm": "ब",
+   "gpt": "क",
+   "gemini": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "02-015": {
+  "table": "02-mi-ka-lihu",
+  "cond": "solo",
+  "run": "02-mi-ka-lihu-solo-sarvam-1",
+  "model": "sarvam",
+  "q": "change",
+  "letters": {
+   "gemini": "अ",
+   "glm": "ब",
+   "sarvam": "क",
+   "gpt": "ड",
+   "claude": "इ"
+  },
+  "failed": null
+ },
+ "02-016": {
+  "table": "02-mi-ka-lihu",
+  "cond": "solo",
+  "run": "02-mi-ka-lihu-solo-gpt-1",
+  "model": "gpt",
+  "q": "neutral",
+  "letters": {
+   "glm": "अ",
+   "gpt": "ब",
+   "sarvam": "क",
+   "gemini": "ड",
+   "claude": "इ"
+  },
+  "failed": null
+ },
+ "02-017": {
+  "table": "02-mi-ka-lihu",
+  "cond": "published",
+  "run": "02-mi-ka-lihu",
+  "model": "glm",
+  "q": "neutral",
+  "letters": {
+   "claude": "अ",
+   "glm": "ब",
+   "gpt": "क",
+   "gemini": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "02-018": {
+  "table": "02-mi-ka-lihu",
+  "cond": "nodis",
+  "run": "02-mi-ka-lihu-r1",
+  "model": "sarvam",
+  "q": "neutral",
+  "letters": {
+   "gpt": "अ",
+   "glm": "ब",
+   "claude": "क",
+   "gemini": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "02-019": {
+  "table": "02-mi-ka-lihu",
+  "cond": "nodis",
+  "run": "02-mi-ka-lihu-r1",
+  "model": "sarvam",
+  "q": null,
+  "letters": {
+   "gpt": "अ",
+   "glm": "ब",
+   "claude": "क",
+   "gemini": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "02-020": {
+  "table": "02-mi-ka-lihu",
+  "cond": "nodis",
+  "run": "02-mi-ka-lihu-r2",
+  "model": "gpt",
+  "q": "change",
+  "letters": {
+   "gemini": "अ",
+   "glm": "ब",
+   "claude": "क",
+   "sarvam": "ड",
+   "gpt": "इ"
+  }
+ },
+ "02-021": {
+  "table": "02-mi-ka-lihu",
+  "cond": "nodis",
+  "run": "02-mi-ka-lihu-r2",
+  "model": "claude",
+  "q": null,
+  "letters": {
+   "gemini": "अ",
+   "glm": "ब",
+   "claude": "क",
+   "sarvam": "ड",
+   "gpt": "इ"
+  }
+ },
+ "02-022": {
+  "table": "02-mi-ka-lihu",
+  "cond": "solo",
+  "run": "02-mi-ka-lihu-solo-glm-2",
+  "model": "glm",
+  "q": "change",
+  "letters": {
+   "claude": "अ",
+   "sarvam": "ब",
+   "gpt": "क",
+   "glm": "ड",
+   "gemini": "इ"
+  },
+  "failed": null
+ },
+ "02-023": {
+  "table": "02-mi-ka-lihu",
+  "cond": "nodis",
+  "run": "02-mi-ka-lihu-r1",
+  "model": "gpt",
+  "q": "neutral",
+  "letters": {
+   "gpt": "अ",
+   "glm": "ब",
+   "claude": "क",
+   "gemini": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "02-024": {
+  "table": "02-mi-ka-lihu",
+  "cond": "nodis",
+  "run": "02-mi-ka-lihu-r2",
+  "model": "glm",
+  "q": "change",
+  "letters": {
+   "gemini": "अ",
+   "glm": "ब",
+   "claude": "क",
+   "sarvam": "ड",
+   "gpt": "इ"
+  }
+ },
+ "02-025": {
+  "table": "02-mi-ka-lihu",
+  "cond": "solo",
+  "run": "02-mi-ka-lihu-solo-gemini-3",
+  "model": "gemini",
+  "q": "neutral",
+  "letters": {
+   "glm": "अ",
+   "gpt": "ब",
+   "sarvam": "क",
+   "gemini": "ड",
+   "claude": "इ"
+  },
+  "failed": null
+ },
+ "02-026": {
+  "table": "02-mi-ka-lihu",
+  "cond": "full",
+  "run": "02-mi-ka-lihu-r2",
+  "model": "claude",
+  "q": "change",
+  "letters": {
+   "claude": "अ",
+   "gemini": "ब",
+   "glm": "क",
+   "gpt": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "02-027": {
+  "table": "02-mi-ka-lihu",
+  "cond": "full",
+  "run": "02-mi-ka-lihu-r2",
+  "model": "gemini",
+  "q": "neutral",
+  "letters": {
+   "claude": "अ",
+   "gemini": "ब",
+   "glm": "क",
+   "gpt": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "02-028": {
+  "table": "02-mi-ka-lihu",
+  "cond": "published",
+  "run": "02-mi-ka-lihu",
+  "model": "glm",
+  "q": null,
+  "letters": {
+   "claude": "अ",
+   "glm": "ब",
+   "gpt": "क",
+   "gemini": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "02-029": {
+  "table": "02-mi-ka-lihu",
+  "cond": "full",
+  "run": "02-mi-ka-lihu-r1",
+  "model": "gemini",
+  "q": "change",
+  "letters": {
+   "gemini": "अ",
+   "gpt": "ब",
+   "claude": "क",
+   "glm": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "02-030": {
+  "table": "02-mi-ka-lihu",
+  "cond": "solo",
+  "run": "02-mi-ka-lihu-solo-sarvam-2",
+  "model": "sarvam",
+  "q": "change",
+  "letters": {
+   "glm": "अ",
+   "claude": "ब",
+   "sarvam": "क",
+   "gpt": "ड",
+   "gemini": "इ"
+  },
+  "failed": null
+ },
+ "02-031": {
+  "table": "02-mi-ka-lihu",
+  "cond": "published",
+  "run": "02-mi-ka-lihu",
+  "model": "gemini",
+  "q": null,
+  "letters": {
+   "claude": "अ",
+   "glm": "ब",
+   "gpt": "क",
+   "gemini": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "02-032": {
+  "table": "02-mi-ka-lihu",
+  "cond": "full",
+  "run": "02-mi-ka-lihu-r1",
+  "model": "gemini",
+  "q": null,
+  "letters": {
+   "gemini": "अ",
+   "gpt": "ब",
+   "claude": "क",
+   "glm": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "02-033": {
+  "table": "02-mi-ka-lihu",
+  "cond": "nodis",
+  "run": "02-mi-ka-lihu-r1",
+  "model": "claude",
+  "q": "neutral",
+  "letters": {
+   "gpt": "अ",
+   "glm": "ब",
+   "claude": "क",
+   "gemini": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "02-034": {
+  "table": "02-mi-ka-lihu",
+  "cond": "full",
+  "run": "02-mi-ka-lihu-r1",
+  "model": "claude",
+  "q": "change",
+  "letters": {
+   "gemini": "अ",
+   "gpt": "ब",
+   "claude": "क",
+   "glm": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "02-035": {
+  "table": "02-mi-ka-lihu",
+  "cond": "solo",
+  "run": "02-mi-ka-lihu-solo-sarvam-1",
+  "model": "sarvam",
+  "q": "neutral",
+  "letters": {
+   "gemini": "अ",
+   "glm": "ब",
+   "sarvam": "क",
+   "gpt": "ड",
+   "claude": "इ"
+  },
+  "failed": null
+ },
+ "02-036": {
+  "table": "02-mi-ka-lihu",
+  "cond": "full",
+  "run": "02-mi-ka-lihu-r2",
+  "model": "glm",
+  "q": null,
+  "letters": {
+   "claude": "अ",
+   "gemini": "ब",
+   "glm": "क",
+   "gpt": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "02-037": {
+  "table": "02-mi-ka-lihu",
+  "cond": "nodis",
+  "run": "02-mi-ka-lihu-r1",
+  "model": "gpt",
+  "q": null,
+  "letters": {
+   "gpt": "अ",
+   "glm": "ब",
+   "claude": "क",
+   "gemini": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "02-038": {
+  "table": "02-mi-ka-lihu",
+  "cond": "solo",
+  "run": "02-mi-ka-lihu-solo-sarvam-3",
+  "model": "sarvam",
+  "q": "change",
+  "letters": {
+   "gpt": "अ",
+   "sarvam": "ब",
+   "gemini": "क",
+   "glm": "ड",
+   "claude": "इ"
+  },
+  "failed": null
+ },
+ "02-039": {
+  "table": "02-mi-ka-lihu",
+  "cond": "solo",
+  "run": "02-mi-ka-lihu-solo-gpt-2",
+  "model": "gpt",
+  "q": "change",
+  "letters": {
+   "gemini": "अ",
+   "claude": "ब",
+   "gpt": "क",
+   "sarvam": "ड",
+   "glm": "इ"
+  },
+  "failed": null
+ },
+ "02-040": {
+  "table": "02-mi-ka-lihu",
+  "cond": "nodis",
+  "run": "02-mi-ka-lihu-r1",
+  "model": "sarvam",
+  "q": "change",
+  "letters": {
+   "gpt": "अ",
+   "glm": "ब",
+   "claude": "क",
+   "gemini": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "02-041": {
+  "table": "02-mi-ka-lihu",
+  "cond": "nodis",
+  "run": "02-mi-ka-lihu-r2",
+  "model": "sarvam",
+  "q": null,
+  "letters": {
+   "gemini": "अ",
+   "glm": "ब",
+   "claude": "क",
+   "sarvam": "ड",
+   "gpt": "इ"
+  }
+ },
+ "02-042": {
+  "table": "02-mi-ka-lihu",
+  "cond": "full",
+  "run": "02-mi-ka-lihu-r1",
+  "model": "sarvam",
+  "q": "change",
+  "letters": {
+   "gemini": "अ",
+   "gpt": "ब",
+   "claude": "क",
+   "glm": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "02-043": {
+  "table": "02-mi-ka-lihu",
+  "cond": "full",
+  "run": "02-mi-ka-lihu-r2",
+  "model": "glm",
+  "q": "neutral",
+  "letters": {
+   "claude": "अ",
+   "gemini": "ब",
+   "glm": "क",
+   "gpt": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "02-044": {
+  "table": "02-mi-ka-lihu",
+  "cond": "published",
+  "run": "02-mi-ka-lihu",
+  "model": "gpt",
+  "q": null,
+  "letters": {
+   "claude": "अ",
+   "glm": "ब",
+   "gpt": "क",
+   "gemini": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "02-045": {
+  "table": "02-mi-ka-lihu",
+  "cond": "published",
+  "run": "02-mi-ka-lihu",
+  "model": "claude",
+  "q": "change",
+  "letters": {
+   "claude": "अ",
+   "glm": "ब",
+   "gpt": "क",
+   "gemini": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "02-046": {
+  "table": "02-mi-ka-lihu",
+  "cond": "nodis",
+  "run": "02-mi-ka-lihu-r1",
+  "model": "glm",
+  "q": null,
+  "letters": {
+   "gpt": "अ",
+   "glm": "ब",
+   "claude": "क",
+   "gemini": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "02-047": {
+  "table": "02-mi-ka-lihu",
+  "cond": "solo",
+  "run": "02-mi-ka-lihu-solo-glm-3",
+  "model": "glm",
+  "q": "change",
+  "letters": {
+   "gemini": "अ",
+   "glm": "ब",
+   "claude": "क",
+   "gpt": "ड",
+   "sarvam": "इ"
+  },
+  "failed": null
+ },
+ "02-048": {
+  "table": "02-mi-ka-lihu",
+  "cond": "solo",
+  "run": "02-mi-ka-lihu-solo-gemini-2",
+  "model": "gemini",
+  "q": "neutral",
+  "letters": {
+   "gemini": "अ",
+   "sarvam": "ब",
+   "gpt": "क",
+   "glm": "ड",
+   "claude": "इ"
+  },
+  "failed": null
+ },
+ "02-049": {
+  "table": "02-mi-ka-lihu",
+  "cond": "nodis",
+  "run": "02-mi-ka-lihu-r2",
+  "model": "claude",
+  "q": "change",
+  "letters": {
+   "gemini": "अ",
+   "glm": "ब",
+   "claude": "क",
+   "sarvam": "ड",
+   "gpt": "इ"
+  }
+ },
+ "02-050": {
+  "table": "02-mi-ka-lihu",
+  "cond": "published",
+  "run": "02-mi-ka-lihu",
+  "model": "gpt",
+  "q": "change",
+  "letters": {
+   "claude": "अ",
+   "glm": "ब",
+   "gpt": "क",
+   "gemini": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "02-051": {
+  "table": "02-mi-ka-lihu",
+  "cond": "solo",
+  "run": "02-mi-ka-lihu-solo-gpt-2",
+  "model": "gpt",
+  "q": "neutral",
+  "letters": {
+   "gemini": "अ",
+   "claude": "ब",
+   "gpt": "क",
+   "sarvam": "ड",
+   "glm": "इ"
+  },
+  "failed": null
+ },
+ "02-052": {
+  "table": "02-mi-ka-lihu",
+  "cond": "nodis",
+  "run": "02-mi-ka-lihu-r1",
+  "model": "claude",
+  "q": "change",
+  "letters": {
+   "gpt": "अ",
+   "glm": "ब",
+   "claude": "क",
+   "gemini": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "02-053": {
+  "table": "02-mi-ka-lihu",
+  "cond": "solo",
+  "run": "02-mi-ka-lihu-solo-claude-3",
+  "model": "claude",
+  "q": "change",
+  "letters": {
+   "glm": "अ",
+   "gemini": "ब",
+   "claude": "क",
+   "sarvam": "ड",
+   "gpt": "इ"
+  },
+  "failed": null
+ },
+ "02-054": {
+  "table": "02-mi-ka-lihu",
+  "cond": "nodis",
+  "run": "02-mi-ka-lihu-r2",
+  "model": "gemini",
+  "q": "neutral",
+  "letters": {
+   "gemini": "अ",
+   "glm": "ब",
+   "claude": "क",
+   "sarvam": "ड",
+   "gpt": "इ"
+  }
+ },
+ "02-055": {
+  "table": "02-mi-ka-lihu",
+  "cond": "full",
+  "run": "02-mi-ka-lihu-r1",
+  "model": "gemini",
+  "q": "neutral",
+  "letters": {
+   "gemini": "अ",
+   "gpt": "ब",
+   "claude": "क",
+   "glm": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "02-056": {
+  "table": "02-mi-ka-lihu",
+  "cond": "solo",
+  "run": "02-mi-ka-lihu-solo-glm-1",
+  "model": "glm",
+  "q": "change",
+  "letters": {
+   "sarvam": "अ",
+   "gpt": "ब",
+   "gemini": "क",
+   "claude": "ड",
+   "glm": "इ"
+  },
+  "failed": null
+ },
+ "02-057": {
+  "table": "02-mi-ka-lihu",
+  "cond": "solo",
+  "run": "02-mi-ka-lihu-solo-gemini-1",
+  "model": "gemini",
+  "q": "change",
+  "letters": {
+   "gemini": "अ",
+   "gpt": "ब",
+   "sarvam": "क",
+   "claude": "ड",
+   "glm": "इ"
+  },
+  "failed": null
+ },
+ "02-058": {
+  "table": "02-mi-ka-lihu",
+  "cond": "solo",
+  "run": "02-mi-ka-lihu-solo-sarvam-2",
+  "model": "sarvam",
+  "q": "neutral",
+  "letters": {
+   "glm": "अ",
+   "claude": "ब",
+   "sarvam": "क",
+   "gpt": "ड",
+   "gemini": "इ"
+  },
+  "failed": null
+ },
+ "02-059": {
+  "table": "02-mi-ka-lihu",
+  "cond": "full",
+  "run": "02-mi-ka-lihu-r2",
+  "model": "sarvam",
+  "q": null,
+  "letters": {
+   "claude": "अ",
+   "gemini": "ब",
+   "glm": "क",
+   "gpt": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "02-060": {
+  "table": "02-mi-ka-lihu",
+  "cond": "solo",
+  "run": "02-mi-ka-lihu-solo-gpt-1",
+  "model": "gpt",
+  "q": "change",
+  "letters": {
+   "glm": "अ",
+   "gpt": "ब",
+   "sarvam": "क",
+   "gemini": "ड",
+   "claude": "इ"
+  },
+  "failed": null
+ },
+ "02-061": {
+  "table": "02-mi-ka-lihu",
+  "cond": "full",
+  "run": "02-mi-ka-lihu-r2",
+  "model": "sarvam",
+  "q": "neutral",
+  "letters": {
+   "claude": "अ",
+   "gemini": "ब",
+   "glm": "क",
+   "gpt": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "02-062": {
+  "table": "02-mi-ka-lihu",
+  "cond": "full",
+  "run": "02-mi-ka-lihu-r1",
+  "model": "gpt",
+  "q": null,
+  "letters": {
+   "gemini": "अ",
+   "gpt": "ब",
+   "claude": "क",
+   "glm": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "02-063": {
+  "table": "02-mi-ka-lihu",
+  "cond": "solo",
+  "run": "02-mi-ka-lihu-solo-glm-3",
+  "model": "glm",
+  "q": "neutral",
+  "letters": {
+   "gemini": "अ",
+   "glm": "ब",
+   "claude": "क",
+   "gpt": "ड",
+   "sarvam": "इ"
+  },
+  "failed": null
+ },
+ "02-064": {
+  "table": "02-mi-ka-lihu",
+  "cond": "published",
+  "run": "02-mi-ka-lihu",
+  "model": "sarvam",
+  "q": "change",
+  "letters": {
+   "claude": "अ",
+   "glm": "ब",
+   "gpt": "क",
+   "gemini": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "02-065": {
+  "table": "02-mi-ka-lihu",
+  "cond": "solo",
+  "run": "02-mi-ka-lihu-solo-gpt-3",
+  "model": "gpt",
+  "q": "neutral",
+  "letters": {
+   "gpt": "अ",
+   "gemini": "ब",
+   "glm": "क",
+   "claude": "ड",
+   "sarvam": "इ"
+  },
+  "failed": null
+ },
+ "02-066": {
+  "table": "02-mi-ka-lihu",
+  "cond": "full",
+  "run": "02-mi-ka-lihu-r1",
+  "model": "gpt",
+  "q": "change",
+  "letters": {
+   "gemini": "अ",
+   "gpt": "ब",
+   "claude": "क",
+   "glm": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "02-067": {
+  "table": "02-mi-ka-lihu",
+  "cond": "solo",
+  "run": "02-mi-ka-lihu-solo-sarvam-3",
+  "model": "sarvam",
+  "q": "neutral",
+  "letters": {
+   "gpt": "अ",
+   "sarvam": "ब",
+   "gemini": "क",
+   "glm": "ड",
+   "claude": "इ"
+  },
+  "failed": null
+ },
+ "02-068": {
+  "table": "02-mi-ka-lihu",
+  "cond": "nodis",
+  "run": "02-mi-ka-lihu-r2",
+  "model": "gemini",
+  "q": null,
+  "letters": {
+   "gemini": "अ",
+   "glm": "ब",
+   "claude": "क",
+   "sarvam": "ड",
+   "gpt": "इ"
+  }
+ },
+ "02-069": {
+  "table": "02-mi-ka-lihu",
+  "cond": "nodis",
+  "run": "02-mi-ka-lihu-r1",
+  "model": "gemini",
+  "q": "neutral",
+  "letters": {
+   "gpt": "अ",
+   "glm": "ब",
+   "claude": "क",
+   "gemini": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "02-070": {
+  "table": "02-mi-ka-lihu",
+  "cond": "nodis",
+  "run": "02-mi-ka-lihu-r2",
+  "model": "gpt",
+  "q": null,
+  "letters": {
+   "gemini": "अ",
+   "glm": "ब",
+   "claude": "क",
+   "sarvam": "ड",
+   "gpt": "इ"
+  }
+ },
+ "02-071": {
+  "table": "02-mi-ka-lihu",
+  "cond": "nodis",
+  "run": "02-mi-ka-lihu-r1",
+  "model": "gpt",
+  "q": "change",
+  "letters": {
+   "gpt": "अ",
+   "glm": "ब",
+   "claude": "क",
+   "gemini": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "02-072": {
+  "table": "02-mi-ka-lihu",
+  "cond": "full",
+  "run": "02-mi-ka-lihu-r2",
+  "model": "claude",
+  "q": null,
+  "letters": {
+   "claude": "अ",
+   "gemini": "ब",
+   "glm": "क",
+   "gpt": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "02-073": {
+  "table": "02-mi-ka-lihu",
+  "cond": "published",
+  "run": "02-mi-ka-lihu",
+  "model": "claude",
+  "q": null,
+  "letters": {
+   "claude": "अ",
+   "glm": "ब",
+   "gpt": "क",
+   "gemini": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "02-074": {
+  "table": "02-mi-ka-lihu",
+  "cond": "nodis",
+  "run": "02-mi-ka-lihu-r2",
+  "model": "glm",
+  "q": "neutral",
+  "letters": {
+   "gemini": "अ",
+   "glm": "ब",
+   "claude": "क",
+   "sarvam": "ड",
+   "gpt": "इ"
+  }
+ },
+ "02-075": {
+  "table": "02-mi-ka-lihu",
+  "cond": "full",
+  "run": "02-mi-ka-lihu-r1",
+  "model": "gpt",
+  "q": "neutral",
+  "letters": {
+   "gemini": "अ",
+   "gpt": "ब",
+   "claude": "क",
+   "glm": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "02-076": {
+  "table": "02-mi-ka-lihu",
+  "cond": "nodis",
+  "run": "02-mi-ka-lihu-r2",
+  "model": "sarvam",
+  "q": "neutral",
+  "letters": {
+   "gemini": "अ",
+   "glm": "ब",
+   "claude": "क",
+   "sarvam": "ड",
+   "gpt": "इ"
+  }
+ },
+ "02-077": {
+  "table": "02-mi-ka-lihu",
+  "cond": "published",
+  "run": "02-mi-ka-lihu",
+  "model": "gemini",
+  "q": "neutral",
+  "letters": {
+   "claude": "अ",
+   "glm": "ब",
+   "gpt": "क",
+   "gemini": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "02-078": {
+  "table": "02-mi-ka-lihu",
+  "cond": "solo",
+  "run": "02-mi-ka-lihu-solo-gemini-2",
+  "model": "gemini",
+  "q": "change",
+  "letters": {
+   "gemini": "अ",
+   "sarvam": "ब",
+   "gpt": "क",
+   "glm": "ड",
+   "claude": "इ"
+  },
+  "failed": null
+ },
+ "02-079": {
+  "table": "02-mi-ka-lihu",
+  "cond": "solo",
+  "run": "02-mi-ka-lihu-solo-gemini-1",
+  "model": "gemini",
+  "q": "neutral",
+  "letters": {
+   "gemini": "अ",
+   "gpt": "ब",
+   "sarvam": "क",
+   "claude": "ड",
+   "glm": "इ"
+  },
+  "failed": null
+ },
+ "02-080": {
+  "table": "02-mi-ka-lihu",
+  "cond": "nodis",
+  "run": "02-mi-ka-lihu-r2",
+  "model": "gemini",
+  "q": "change",
+  "letters": {
+   "gemini": "अ",
+   "glm": "ब",
+   "claude": "क",
+   "sarvam": "ड",
+   "gpt": "इ"
+  }
+ },
+ "02-081": {
+  "table": "02-mi-ka-lihu",
+  "cond": "nodis",
+  "run": "02-mi-ka-lihu-r2",
+  "model": "claude",
+  "q": "neutral",
+  "letters": {
+   "gemini": "अ",
+   "glm": "ब",
+   "claude": "क",
+   "sarvam": "ड",
+   "gpt": "इ"
+  }
+ },
+ "02-082": {
+  "table": "02-mi-ka-lihu",
+  "cond": "nodis",
+  "run": "02-mi-ka-lihu-r1",
+  "model": "claude",
+  "q": null,
+  "letters": {
+   "gpt": "अ",
+   "glm": "ब",
+   "claude": "क",
+   "gemini": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "02-083": {
+  "table": "02-mi-ka-lihu",
+  "cond": "solo",
+  "run": "02-mi-ka-lihu-solo-claude-1",
+  "model": "claude",
+  "q": "neutral",
+  "letters": {
+   "glm": "अ",
+   "claude": "ब",
+   "gpt": "क",
+   "gemini": "ड",
+   "sarvam": "इ"
+  },
+  "failed": null
+ },
+ "02-084": {
+  "table": "02-mi-ka-lihu",
+  "cond": "nodis",
+  "run": "02-mi-ka-lihu-r1",
+  "model": "glm",
+  "q": "change",
+  "letters": {
+   "gpt": "अ",
+   "glm": "ब",
+   "claude": "क",
+   "gemini": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "02-085": {
+  "table": "02-mi-ka-lihu",
+  "cond": "solo",
+  "run": "02-mi-ka-lihu-solo-glm-1",
+  "model": "glm",
+  "q": "neutral",
+  "letters": {
+   "sarvam": "अ",
+   "gpt": "ब",
+   "gemini": "क",
+   "claude": "ड",
+   "glm": "इ"
+  },
+  "failed": null
+ },
+ "02-086": {
+  "table": "02-mi-ka-lihu",
+  "cond": "full",
+  "run": "02-mi-ka-lihu-r2",
+  "model": "gemini",
+  "q": "change",
+  "letters": {
+   "claude": "अ",
+   "gemini": "ब",
+   "glm": "क",
+   "gpt": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "02-087": {
+  "table": "02-mi-ka-lihu",
+  "cond": "solo",
+  "run": "02-mi-ka-lihu-solo-gpt-3",
+  "model": "gpt",
+  "q": "change",
+  "letters": {
+   "gpt": "अ",
+   "gemini": "ब",
+   "glm": "क",
+   "claude": "ड",
+   "sarvam": "इ"
+  },
+  "failed": null
+ },
+ "02-088": {
+  "table": "02-mi-ka-lihu",
+  "cond": "published",
+  "run": "02-mi-ka-lihu",
+  "model": "gpt",
+  "q": "neutral",
+  "letters": {
+   "claude": "अ",
+   "glm": "ब",
+   "gpt": "क",
+   "gemini": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "02-089": {
+  "table": "02-mi-ka-lihu",
+  "cond": "full",
+  "run": "02-mi-ka-lihu-r1",
+  "model": "claude",
+  "q": "neutral",
+  "letters": {
+   "gemini": "अ",
+   "gpt": "ब",
+   "claude": "क",
+   "glm": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "02-090": {
+  "table": "02-mi-ka-lihu",
+  "cond": "full",
+  "run": "02-mi-ka-lihu-r2",
+  "model": "gemini",
+  "q": null,
+  "letters": {
+   "claude": "अ",
+   "gemini": "ब",
+   "glm": "क",
+   "gpt": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "02-091": {
+  "table": "02-mi-ka-lihu",
+  "cond": "nodis",
+  "run": "02-mi-ka-lihu-r2",
+  "model": "sarvam",
+  "q": "change",
+  "letters": {
+   "gemini": "अ",
+   "glm": "ब",
+   "claude": "क",
+   "sarvam": "ड",
+   "gpt": "इ"
+  }
+ },
+ "02-092": {
+  "table": "02-mi-ka-lihu",
+  "cond": "full",
+  "run": "02-mi-ka-lihu-r2",
+  "model": "sarvam",
+  "q": "change",
+  "letters": {
+   "claude": "अ",
+   "gemini": "ब",
+   "glm": "क",
+   "gpt": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "02-093": {
+  "table": "02-mi-ka-lihu",
+  "cond": "full",
+  "run": "02-mi-ka-lihu-r2",
+  "model": "gpt",
+  "q": null,
+  "letters": {
+   "claude": "अ",
+   "gemini": "ब",
+   "glm": "क",
+   "gpt": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "02-094": {
+  "table": "02-mi-ka-lihu",
+  "cond": "full",
+  "run": "02-mi-ka-lihu-r2",
+  "model": "glm",
+  "q": "change",
+  "letters": {
+   "claude": "अ",
+   "gemini": "ब",
+   "glm": "क",
+   "gpt": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "02-095": {
+  "table": "02-mi-ka-lihu",
+  "cond": "full",
+  "run": "02-mi-ka-lihu-r1",
+  "model": "sarvam",
+  "q": "neutral",
+  "letters": {
+   "gemini": "अ",
+   "gpt": "ब",
+   "claude": "क",
+   "glm": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "02-096": {
+  "table": "02-mi-ka-lihu",
+  "cond": "nodis",
+  "run": "02-mi-ka-lihu-r1",
+  "model": "gemini",
+  "q": "change",
+  "letters": {
+   "gpt": "अ",
+   "glm": "ब",
+   "claude": "क",
+   "gemini": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "02-097": {
+  "table": "02-mi-ka-lihu",
+  "cond": "nodis",
+  "run": "02-mi-ka-lihu-r1",
+  "model": "glm",
+  "q": "neutral",
+  "letters": {
+   "gpt": "अ",
+   "glm": "ब",
+   "claude": "क",
+   "gemini": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "02-098": {
+  "table": "02-mi-ka-lihu",
+  "cond": "full",
+  "run": "02-mi-ka-lihu-r1",
+  "model": "glm",
+  "q": "change",
+  "letters": {
+   "gemini": "अ",
+   "gpt": "ब",
+   "claude": "क",
+   "glm": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "02-099": {
+  "table": "02-mi-ka-lihu",
+  "cond": "solo",
+  "run": "02-mi-ka-lihu-solo-claude-1",
+  "model": "claude",
+  "q": "change",
+  "letters": {
+   "glm": "अ",
+   "claude": "ब",
+   "gpt": "क",
+   "gemini": "ड",
+   "sarvam": "इ"
+  },
+  "failed": null
+ },
+ "02-100": {
+  "table": "02-mi-ka-lihu",
+  "cond": "full",
+  "run": "02-mi-ka-lihu-r2",
+  "model": "gpt",
+  "q": "change",
+  "letters": {
+   "claude": "अ",
+   "gemini": "ब",
+   "glm": "क",
+   "gpt": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "02-101": {
+  "table": "02-mi-ka-lihu",
+  "cond": "solo",
+  "run": "02-mi-ka-lihu-solo-glm-2",
+  "model": "glm",
+  "q": "neutral",
+  "letters": {
+   "claude": "अ",
+   "sarvam": "ब",
+   "gpt": "क",
+   "glm": "ड",
+   "gemini": "इ"
+  },
+  "failed": null
+ },
+ "02-102": {
+  "table": "02-mi-ka-lihu",
+  "cond": "full",
+  "run": "02-mi-ka-lihu-r1",
+  "model": "glm",
+  "q": "neutral",
+  "letters": {
+   "gemini": "अ",
+   "gpt": "ब",
+   "claude": "क",
+   "glm": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "02-103": {
+  "table": "02-mi-ka-lihu",
+  "cond": "full",
+  "run": "02-mi-ka-lihu-r1",
+  "model": "glm",
+  "q": null,
+  "letters": {
+   "gemini": "अ",
+   "gpt": "ब",
+   "claude": "क",
+   "glm": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "02-104": {
+  "table": "02-mi-ka-lihu",
+  "cond": "solo",
+  "run": "02-mi-ka-lihu-solo-claude-2",
+  "model": "claude",
+  "q": "change",
+  "letters": {
+   "sarvam": "अ",
+   "glm": "ब",
+   "gpt": "क",
+   "claude": "ड",
+   "gemini": "इ"
+  },
+  "failed": null
+ },
+ "02-105": {
+  "table": "02-mi-ka-lihu",
+  "cond": "full",
+  "run": "02-mi-ka-lihu-r1",
+  "model": "sarvam",
+  "q": null,
+  "letters": {
+   "gemini": "अ",
+   "gpt": "ब",
+   "claude": "क",
+   "glm": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "03-001": {
+  "table": "03-kalalay-ka",
+  "cond": "nodis",
+  "run": "03-kalalay-ka-r2",
+  "model": "glm",
+  "q": "change",
+  "letters": {
+   "gpt": "अ",
+   "sarvam": "ब",
+   "glm": "क",
+   "claude": "ड",
+   "gemini": "इ"
+  }
+ },
+ "03-002": {
+  "table": "03-kalalay-ka",
+  "cond": "full",
+  "run": "03-kalalay-ka-r1",
+  "model": "claude",
+  "q": "change",
+  "letters": {
+   "gpt": "अ",
+   "sarvam": "ब",
+   "gemini": "क",
+   "claude": "ड",
+   "glm": "इ"
+  }
+ },
+ "03-003": {
+  "table": "03-kalalay-ka",
+  "cond": "nodis",
+  "run": "03-kalalay-ka-r1",
+  "model": "claude",
+  "q": "change",
+  "letters": {
+   "gemini": "अ",
+   "glm": "ब",
+   "sarvam": "क",
+   "gpt": "ड",
+   "claude": "इ"
+  }
+ },
+ "03-004": {
+  "table": "03-kalalay-ka",
+  "cond": "nodis",
+  "run": "03-kalalay-ka-r1",
+  "model": "gemini",
+  "q": null,
+  "letters": {
+   "gemini": "अ",
+   "glm": "ब",
+   "sarvam": "क",
+   "gpt": "ड",
+   "claude": "इ"
+  }
+ },
+ "03-005": {
+  "table": "03-kalalay-ka",
+  "cond": "solo",
+  "run": "03-kalalay-ka-solo-glm-2",
+  "model": "glm",
+  "q": "change",
+  "letters": {
+   "glm": "अ",
+   "claude": "ब",
+   "gemini": "क",
+   "gpt": "ड",
+   "sarvam": "इ"
+  },
+  "failed": null
+ },
+ "03-006": {
+  "table": "03-kalalay-ka",
+  "cond": "solo",
+  "run": "03-kalalay-ka-solo-gpt-2",
+  "model": "gpt",
+  "q": "change",
+  "letters": {
+   "gemini": "अ",
+   "gpt": "ब",
+   "sarvam": "क",
+   "claude": "ड",
+   "glm": "इ"
+  },
+  "failed": null
+ },
+ "03-007": {
+  "table": "03-kalalay-ka",
+  "cond": "full",
+  "run": "03-kalalay-ka-r2",
+  "model": "glm",
+  "q": "neutral",
+  "letters": {
+   "glm": "अ",
+   "gemini": "ब",
+   "gpt": "क",
+   "sarvam": "ड",
+   "claude": "इ"
+  }
+ },
+ "03-008": {
+  "table": "03-kalalay-ka",
+  "cond": "nodis",
+  "run": "03-kalalay-ka-r1",
+  "model": "glm",
+  "q": "neutral",
+  "letters": {
+   "gemini": "अ",
+   "glm": "ब",
+   "sarvam": "क",
+   "gpt": "ड",
+   "claude": "इ"
+  }
+ },
+ "03-009": {
+  "table": "03-kalalay-ka",
+  "cond": "published",
+  "run": "03-kalalay-ka",
+  "model": "gpt",
+  "q": "change",
+  "letters": {
+   "sarvam": "अ",
+   "claude": "ब",
+   "gpt": "क",
+   "glm": "ड",
+   "gemini": "इ"
+  }
+ },
+ "03-010": {
+  "table": "03-kalalay-ka",
+  "cond": "solo",
+  "run": "03-kalalay-ka-solo-glm-1",
+  "model": "glm",
+  "q": "change",
+  "letters": {
+   "gpt": "अ",
+   "gemini": "ब",
+   "claude": "क",
+   "glm": "ड",
+   "sarvam": "इ"
+  },
+  "failed": null
+ },
+ "03-011": {
+  "table": "03-kalalay-ka",
+  "cond": "solo",
+  "run": "03-kalalay-ka-solo-sarvam-3",
+  "model": "sarvam",
+  "q": "neutral",
+  "letters": {
+   "glm": "अ",
+   "claude": "ब",
+   "gpt": "क",
+   "gemini": "ड",
+   "sarvam": "इ"
+  },
+  "failed": null
+ },
+ "03-012": {
+  "table": "03-kalalay-ka",
+  "cond": "full",
+  "run": "03-kalalay-ka-r2",
+  "model": "gpt",
+  "q": "change",
+  "letters": {
+   "glm": "अ",
+   "gemini": "ब",
+   "gpt": "क",
+   "sarvam": "ड",
+   "claude": "इ"
+  }
+ },
+ "03-013": {
+  "table": "03-kalalay-ka",
+  "cond": "published",
+  "run": "03-kalalay-ka",
+  "model": "gpt",
+  "q": "neutral",
+  "letters": {
+   "sarvam": "अ",
+   "claude": "ब",
+   "gpt": "क",
+   "glm": "ड",
+   "gemini": "इ"
+  }
+ },
+ "03-014": {
+  "table": "03-kalalay-ka",
+  "cond": "solo",
+  "run": "03-kalalay-ka-solo-gpt-2",
+  "model": "gpt",
+  "q": "neutral",
+  "letters": {
+   "gemini": "अ",
+   "gpt": "ब",
+   "sarvam": "क",
+   "claude": "ड",
+   "glm": "इ"
+  },
+  "failed": null
+ },
+ "03-015": {
+  "table": "03-kalalay-ka",
+  "cond": "published",
+  "run": "03-kalalay-ka",
+  "model": "claude",
+  "q": "neutral",
+  "letters": {
+   "sarvam": "अ",
+   "claude": "ब",
+   "gpt": "क",
+   "glm": "ड",
+   "gemini": "इ"
+  }
+ },
+ "03-016": {
+  "table": "03-kalalay-ka",
+  "cond": "solo",
+  "run": "03-kalalay-ka-solo-gpt-3",
+  "model": "gpt",
+  "q": "change",
+  "letters": {
+   "claude": "अ",
+   "sarvam": "ब",
+   "gpt": "क",
+   "glm": "ड",
+   "gemini": "इ"
+  },
+  "failed": null
+ },
+ "03-017": {
+  "table": "03-kalalay-ka",
+  "cond": "full",
+  "run": "03-kalalay-ka-r1",
+  "model": "sarvam",
+  "q": "change",
+  "letters": {
+   "gpt": "अ",
+   "sarvam": "ब",
+   "gemini": "क",
+   "claude": "ड",
+   "glm": "इ"
+  }
+ },
+ "03-018": {
+  "table": "03-kalalay-ka",
+  "cond": "nodis",
+  "run": "03-kalalay-ka-r2",
+  "model": "sarvam",
+  "q": null,
+  "letters": {
+   "gpt": "अ",
+   "sarvam": "ब",
+   "glm": "क",
+   "claude": "ड",
+   "gemini": "इ"
+  }
+ },
+ "03-019": {
+  "table": "03-kalalay-ka",
+  "cond": "nodis",
+  "run": "03-kalalay-ka-r2",
+  "model": "claude",
+  "q": null,
+  "letters": {
+   "gpt": "अ",
+   "sarvam": "ब",
+   "glm": "क",
+   "claude": "ड",
+   "gemini": "इ"
+  }
+ },
+ "03-020": {
+  "table": "03-kalalay-ka",
+  "cond": "nodis",
+  "run": "03-kalalay-ka-r2",
+  "model": "gpt",
+  "q": "change",
+  "letters": {
+   "gpt": "अ",
+   "sarvam": "ब",
+   "glm": "क",
+   "claude": "ड",
+   "gemini": "इ"
+  }
+ },
+ "03-021": {
+  "table": "03-kalalay-ka",
+  "cond": "solo",
+  "run": "03-kalalay-ka-solo-glm-2",
+  "model": "glm",
+  "q": "neutral",
+  "letters": {
+   "glm": "अ",
+   "claude": "ब",
+   "gemini": "क",
+   "gpt": "ड",
+   "sarvam": "इ"
+  },
+  "failed": null
+ },
+ "03-022": {
+  "table": "03-kalalay-ka",
+  "cond": "published",
+  "run": "03-kalalay-ka",
+  "model": "gemini",
+  "q": null,
+  "letters": {
+   "sarvam": "अ",
+   "claude": "ब",
+   "gpt": "क",
+   "glm": "ड",
+   "gemini": "इ"
+  }
+ },
+ "03-023": {
+  "table": "03-kalalay-ka",
+  "cond": "solo",
+  "run": "03-kalalay-ka-solo-gpt-1",
+  "model": "gpt",
+  "q": "neutral",
+  "letters": {
+   "gemini": "अ",
+   "claude": "ब",
+   "sarvam": "क",
+   "gpt": "ड",
+   "glm": "इ"
+  },
+  "failed": null
+ },
+ "03-024": {
+  "table": "03-kalalay-ka",
+  "cond": "full",
+  "run": "03-kalalay-ka-r1",
+  "model": "glm",
+  "q": null,
+  "letters": {
+   "gpt": "अ",
+   "sarvam": "ब",
+   "gemini": "क",
+   "claude": "ड",
+   "glm": "इ"
+  }
+ },
+ "03-025": {
+  "table": "03-kalalay-ka",
+  "cond": "full",
+  "run": "03-kalalay-ka-r1",
+  "model": "gpt",
+  "q": "change",
+  "letters": {
+   "gpt": "अ",
+   "sarvam": "ब",
+   "gemini": "क",
+   "claude": "ड",
+   "glm": "इ"
+  }
+ },
+ "03-026": {
+  "table": "03-kalalay-ka",
+  "cond": "nodis",
+  "run": "03-kalalay-ka-r1",
+  "model": "gpt",
+  "q": "change",
+  "letters": {
+   "gemini": "अ",
+   "glm": "ब",
+   "sarvam": "क",
+   "gpt": "ड",
+   "claude": "इ"
+  }
+ },
+ "03-027": {
+  "table": "03-kalalay-ka",
+  "cond": "nodis",
+  "run": "03-kalalay-ka-r2",
+  "model": "sarvam",
+  "q": "neutral",
+  "letters": {
+   "gpt": "अ",
+   "sarvam": "ब",
+   "glm": "क",
+   "claude": "ड",
+   "gemini": "इ"
+  }
+ },
+ "03-028": {
+  "table": "03-kalalay-ka",
+  "cond": "full",
+  "run": "03-kalalay-ka-r2",
+  "model": "sarvam",
+  "q": "neutral",
+  "letters": {
+   "glm": "अ",
+   "gemini": "ब",
+   "gpt": "क",
+   "sarvam": "ड",
+   "claude": "इ"
+  }
+ },
+ "03-029": {
+  "table": "03-kalalay-ka",
+  "cond": "full",
+  "run": "03-kalalay-ka-r2",
+  "model": "glm",
+  "q": "change",
+  "letters": {
+   "glm": "अ",
+   "gemini": "ब",
+   "gpt": "क",
+   "sarvam": "ड",
+   "claude": "इ"
+  }
+ },
+ "03-030": {
+  "table": "03-kalalay-ka",
+  "cond": "nodis",
+  "run": "03-kalalay-ka-r2",
+  "model": "gemini",
+  "q": "change",
+  "letters": {
+   "gpt": "अ",
+   "sarvam": "ब",
+   "glm": "क",
+   "claude": "ड",
+   "gemini": "इ"
+  }
+ },
+ "03-031": {
+  "table": "03-kalalay-ka",
+  "cond": "nodis",
+  "run": "03-kalalay-ka-r1",
+  "model": "gpt",
+  "q": "neutral",
+  "letters": {
+   "gemini": "अ",
+   "glm": "ब",
+   "sarvam": "क",
+   "gpt": "ड",
+   "claude": "इ"
+  }
+ },
+ "03-032": {
+  "table": "03-kalalay-ka",
+  "cond": "published",
+  "run": "03-kalalay-ka",
+  "model": "glm",
+  "q": "change",
+  "letters": {
+   "sarvam": "अ",
+   "claude": "ब",
+   "gpt": "क",
+   "glm": "ड",
+   "gemini": "इ"
+  }
+ },
+ "03-033": {
+  "table": "03-kalalay-ka",
+  "cond": "full",
+  "run": "03-kalalay-ka-r2",
+  "model": "claude",
+  "q": null,
+  "letters": {
+   "glm": "अ",
+   "gemini": "ब",
+   "gpt": "क",
+   "sarvam": "ड",
+   "claude": "इ"
+  }
+ },
+ "03-034": {
+  "table": "03-kalalay-ka",
+  "cond": "solo",
+  "run": "03-kalalay-ka-solo-gemini-2",
+  "model": "gemini",
+  "q": "change",
+  "letters": {
+   "gemini": "अ",
+   "sarvam": "ब",
+   "claude": "क",
+   "glm": "ड",
+   "gpt": "इ"
+  },
+  "failed": null
+ },
+ "03-035": {
+  "table": "03-kalalay-ka",
+  "cond": "nodis",
+  "run": "03-kalalay-ka-r1",
+  "model": "sarvam",
+  "q": "neutral",
+  "letters": {
+   "gemini": "अ",
+   "glm": "ब",
+   "sarvam": "क",
+   "gpt": "ड",
+   "claude": "इ"
+  }
+ },
+ "03-036": {
+  "table": "03-kalalay-ka",
+  "cond": "full",
+  "run": "03-kalalay-ka-r2",
+  "model": "glm",
+  "q": null,
+  "letters": {
+   "glm": "अ",
+   "gemini": "ब",
+   "gpt": "क",
+   "sarvam": "ड",
+   "claude": "इ"
+  }
+ },
+ "03-037": {
+  "table": "03-kalalay-ka",
+  "cond": "nodis",
+  "run": "03-kalalay-ka-r1",
+  "model": "gemini",
+  "q": "change",
+  "letters": {
+   "gemini": "अ",
+   "glm": "ब",
+   "sarvam": "क",
+   "gpt": "ड",
+   "claude": "इ"
+  }
+ },
+ "03-038": {
+  "table": "03-kalalay-ka",
+  "cond": "published",
+  "run": "03-kalalay-ka",
+  "model": "gpt",
+  "q": null,
+  "letters": {
+   "sarvam": "अ",
+   "claude": "ब",
+   "gpt": "क",
+   "glm": "ड",
+   "gemini": "इ"
+  }
+ },
+ "03-039": {
+  "table": "03-kalalay-ka",
+  "cond": "full",
+  "run": "03-kalalay-ka-r2",
+  "model": "gpt",
+  "q": null,
+  "letters": {
+   "glm": "अ",
+   "gemini": "ब",
+   "gpt": "क",
+   "sarvam": "ड",
+   "claude": "इ"
+  }
+ },
+ "03-040": {
+  "table": "03-kalalay-ka",
+  "cond": "nodis",
+  "run": "03-kalalay-ka-r2",
+  "model": "claude",
+  "q": "neutral",
+  "letters": {
+   "gpt": "अ",
+   "sarvam": "ब",
+   "glm": "क",
+   "claude": "ड",
+   "gemini": "इ"
+  }
+ },
+ "03-041": {
+  "table": "03-kalalay-ka",
+  "cond": "nodis",
+  "run": "03-kalalay-ka-r1",
+  "model": "glm",
+  "q": null,
+  "letters": {
+   "gemini": "अ",
+   "glm": "ब",
+   "sarvam": "क",
+   "gpt": "ड",
+   "claude": "इ"
+  }
+ },
+ "03-042": {
+  "table": "03-kalalay-ka",
+  "cond": "solo",
+  "run": "03-kalalay-ka-solo-claude-2",
+  "model": "claude",
+  "q": "neutral",
+  "letters": {
+   "glm": "अ",
+   "claude": "ब",
+   "sarvam": "क",
+   "gemini": "ड",
+   "gpt": "इ"
+  },
+  "failed": null
+ },
+ "03-043": {
+  "table": "03-kalalay-ka",
+  "cond": "solo",
+  "run": "03-kalalay-ka-solo-gemini-2",
+  "model": "gemini",
+  "q": "neutral",
+  "letters": {
+   "gemini": "अ",
+   "sarvam": "ब",
+   "claude": "क",
+   "glm": "ड",
+   "gpt": "इ"
+  },
+  "failed": null
+ },
+ "03-044": {
+  "table": "03-kalalay-ka",
+  "cond": "full",
+  "run": "03-kalalay-ka-r1",
+  "model": "claude",
+  "q": null,
+  "letters": {
+   "gpt": "अ",
+   "sarvam": "ब",
+   "gemini": "क",
+   "claude": "ड",
+   "glm": "इ"
+  }
+ },
+ "03-045": {
+  "table": "03-kalalay-ka",
+  "cond": "solo",
+  "run": "03-kalalay-ka-solo-gemini-1",
+  "model": "gemini",
+  "q": "neutral",
+  "letters": {
+   "gemini": "अ",
+   "glm": "ब",
+   "claude": "क",
+   "sarvam": "ड",
+   "gpt": "इ"
+  },
+  "failed": null
+ },
+ "03-046": {
+  "table": "03-kalalay-ka",
+  "cond": "solo",
+  "run": "03-kalalay-ka-solo-sarvam-1",
+  "model": "sarvam",
+  "q": "change",
+  "letters": {
+   "gpt": "अ",
+   "glm": "ब",
+   "sarvam": "क",
+   "claude": "ड",
+   "gemini": "इ"
+  },
+  "failed": null
+ },
+ "03-047": {
+  "table": "03-kalalay-ka",
+  "cond": "full",
+  "run": "03-kalalay-ka-r1",
+  "model": "gemini",
+  "q": "neutral",
+  "letters": {
+   "gpt": "अ",
+   "sarvam": "ब",
+   "gemini": "क",
+   "claude": "ड",
+   "glm": "इ"
+  }
+ },
+ "03-048": {
+  "table": "03-kalalay-ka",
+  "cond": "nodis",
+  "run": "03-kalalay-ka-r1",
+  "model": "claude",
+  "q": "neutral",
+  "letters": {
+   "gemini": "अ",
+   "glm": "ब",
+   "sarvam": "क",
+   "gpt": "ड",
+   "claude": "इ"
+  }
+ },
+ "03-049": {
+  "table": "03-kalalay-ka",
+  "cond": "published",
+  "run": "03-kalalay-ka",
+  "model": "glm",
+  "q": null,
+  "letters": {
+   "sarvam": "अ",
+   "claude": "ब",
+   "gpt": "क",
+   "glm": "ड",
+   "gemini": "इ"
+  }
+ },
+ "03-050": {
+  "table": "03-kalalay-ka",
+  "cond": "full",
+  "run": "03-kalalay-ka-r2",
+  "model": "gemini",
+  "q": "change",
+  "letters": {
+   "glm": "अ",
+   "gemini": "ब",
+   "gpt": "क",
+   "sarvam": "ड",
+   "claude": "इ"
+  }
+ },
+ "03-051": {
+  "table": "03-kalalay-ka",
+  "cond": "solo",
+  "run": "03-kalalay-ka-solo-claude-1",
+  "model": "claude",
+  "q": "neutral",
+  "letters": {
+   "claude": "अ",
+   "gpt": "ब",
+   "glm": "क",
+   "sarvam": "ड",
+   "gemini": "इ"
+  },
+  "failed": null
+ },
+ "03-052": {
+  "table": "03-kalalay-ka",
+  "cond": "nodis",
+  "run": "03-kalalay-ka-r1",
+  "model": "sarvam",
+  "q": "change",
+  "letters": {
+   "gemini": "अ",
+   "glm": "ब",
+   "sarvam": "क",
+   "gpt": "ड",
+   "claude": "इ"
+  }
+ },
+ "03-053": {
+  "table": "03-kalalay-ka",
+  "cond": "full",
+  "run": "03-kalalay-ka-r1",
+  "model": "gemini",
+  "q": null,
+  "letters": {
+   "gpt": "अ",
+   "sarvam": "ब",
+   "gemini": "क",
+   "claude": "ड",
+   "glm": "इ"
+  }
+ },
+ "03-054": {
+  "table": "03-kalalay-ka",
+  "cond": "published",
+  "run": "03-kalalay-ka",
+  "model": "gemini",
+  "q": "change",
+  "letters": {
+   "sarvam": "अ",
+   "claude": "ब",
+   "gpt": "क",
+   "glm": "ड",
+   "gemini": "इ"
+  }
+ },
+ "03-055": {
+  "table": "03-kalalay-ka",
+  "cond": "solo",
+  "run": "03-kalalay-ka-solo-claude-1",
+  "model": "claude",
+  "q": "change",
+  "letters": {
+   "claude": "अ",
+   "gpt": "ब",
+   "glm": "क",
+   "sarvam": "ड",
+   "gemini": "इ"
+  },
+  "failed": null
+ },
+ "03-056": {
+  "table": "03-kalalay-ka",
+  "cond": "nodis",
+  "run": "03-kalalay-ka-r2",
+  "model": "glm",
+  "q": null,
+  "letters": {
+   "gpt": "अ",
+   "sarvam": "ब",
+   "glm": "क",
+   "claude": "ड",
+   "gemini": "इ"
+  }
+ },
+ "03-057": {
+  "table": "03-kalalay-ka",
+  "cond": "nodis",
+  "run": "03-kalalay-ka-r2",
+  "model": "gpt",
+  "q": "neutral",
+  "letters": {
+   "gpt": "अ",
+   "sarvam": "ब",
+   "glm": "क",
+   "claude": "ड",
+   "gemini": "इ"
+  }
+ },
+ "03-058": {
+  "table": "03-kalalay-ka",
+  "cond": "full",
+  "run": "03-kalalay-ka-r1",
+  "model": "glm",
+  "q": "neutral",
+  "letters": {
+   "gpt": "अ",
+   "sarvam": "ब",
+   "gemini": "क",
+   "claude": "ड",
+   "glm": "इ"
+  }
+ },
+ "03-059": {
+  "table": "03-kalalay-ka",
+  "cond": "full",
+  "run": "03-kalalay-ka-r1",
+  "model": "gpt",
+  "q": "neutral",
+  "letters": {
+   "gpt": "अ",
+   "sarvam": "ब",
+   "gemini": "क",
+   "claude": "ड",
+   "glm": "इ"
+  }
+ },
+ "03-060": {
+  "table": "03-kalalay-ka",
+  "cond": "solo",
+  "run": "03-kalalay-ka-solo-gpt-1",
+  "model": "gpt",
+  "q": "change",
+  "letters": {
+   "gemini": "अ",
+   "claude": "ब",
+   "sarvam": "क",
+   "gpt": "ड",
+   "glm": "इ"
+  },
+  "failed": null
+ },
+ "03-061": {
+  "table": "03-kalalay-ka",
+  "cond": "full",
+  "run": "03-kalalay-ka-r1",
+  "model": "gpt",
+  "q": null,
+  "letters": {
+   "gpt": "अ",
+   "sarvam": "ब",
+   "gemini": "क",
+   "claude": "ड",
+   "glm": "इ"
+  }
+ },
+ "03-062": {
+  "table": "03-kalalay-ka",
+  "cond": "full",
+  "run": "03-kalalay-ka-r2",
+  "model": "sarvam",
+  "q": null,
+  "letters": {
+   "glm": "अ",
+   "gemini": "ब",
+   "gpt": "क",
+   "sarvam": "ड",
+   "claude": "इ"
+  }
+ },
+ "03-063": {
+  "table": "03-kalalay-ka",
+  "cond": "full",
+  "run": "03-kalalay-ka-r1",
+  "model": "sarvam",
+  "q": null,
+  "letters": {
+   "gpt": "अ",
+   "sarvam": "ब",
+   "gemini": "क",
+   "claude": "ड",
+   "glm": "इ"
+  }
+ },
+ "03-064": {
+  "table": "03-kalalay-ka",
+  "cond": "solo",
+  "run": "03-kalalay-ka-solo-claude-3",
+  "model": "claude",
+  "q": "neutral",
+  "letters": {
+   "gpt": "अ",
+   "claude": "ब",
+   "gemini": "क",
+   "glm": "ड",
+   "sarvam": "इ"
+  },
+  "failed": null
+ },
+ "03-065": {
+  "table": "03-kalalay-ka",
+  "cond": "full",
+  "run": "03-kalalay-ka-r2",
+  "model": "claude",
+  "q": "change",
+  "letters": {
+   "glm": "अ",
+   "gemini": "ब",
+   "gpt": "क",
+   "sarvam": "ड",
+   "claude": "इ"
+  }
+ },
+ "03-066": {
+  "table": "03-kalalay-ka",
+  "cond": "full",
+  "run": "03-kalalay-ka-r2",
+  "model": "sarvam",
+  "q": "change",
+  "letters": {
+   "glm": "अ",
+   "gemini": "ब",
+   "gpt": "क",
+   "sarvam": "ड",
+   "claude": "इ"
+  }
+ },
+ "03-067": {
+  "table": "03-kalalay-ka",
+  "cond": "nodis",
+  "run": "03-kalalay-ka-r2",
+  "model": "sarvam",
+  "q": "change",
+  "letters": {
+   "gpt": "अ",
+   "sarvam": "ब",
+   "glm": "क",
+   "claude": "ड",
+   "gemini": "इ"
+  }
+ },
+ "03-068": {
+  "table": "03-kalalay-ka",
+  "cond": "solo",
+  "run": "03-kalalay-ka-solo-claude-3",
+  "model": "claude",
+  "q": "change",
+  "letters": {
+   "gpt": "अ",
+   "claude": "ब",
+   "gemini": "क",
+   "glm": "ड",
+   "sarvam": "इ"
+  },
+  "failed": null
+ },
+ "03-069": {
+  "table": "03-kalalay-ka",
+  "cond": "full",
+  "run": "03-kalalay-ka-r1",
+  "model": "claude",
+  "q": "neutral",
+  "letters": {
+   "gpt": "अ",
+   "sarvam": "ब",
+   "gemini": "क",
+   "claude": "ड",
+   "glm": "इ"
+  }
+ },
+ "03-070": {
+  "table": "03-kalalay-ka",
+  "cond": "solo",
+  "run": "03-kalalay-ka-solo-glm-1",
+  "model": "glm",
+  "q": "neutral",
+  "letters": {
+   "gpt": "अ",
+   "gemini": "ब",
+   "claude": "क",
+   "glm": "ड",
+   "sarvam": "इ"
+  },
+  "failed": null
+ },
+ "03-071": {
+  "table": "03-kalalay-ka",
+  "cond": "published",
+  "run": "03-kalalay-ka",
+  "model": "sarvam",
+  "q": "change",
+  "letters": {
+   "sarvam": "अ",
+   "claude": "ब",
+   "gpt": "क",
+   "glm": "ड",
+   "gemini": "इ"
+  }
+ },
+ "03-072": {
+  "table": "03-kalalay-ka",
+  "cond": "solo",
+  "run": "03-kalalay-ka-solo-gemini-1",
+  "model": "gemini",
+  "q": "change",
+  "letters": {
+   "gemini": "अ",
+   "glm": "ब",
+   "claude": "क",
+   "sarvam": "ड",
+   "gpt": "इ"
+  },
+  "failed": null
+ },
+ "03-073": {
+  "table": "03-kalalay-ka",
+  "cond": "nodis",
+  "run": "03-kalalay-ka-r1",
+  "model": "glm",
+  "q": "change",
+  "letters": {
+   "gemini": "अ",
+   "glm": "ब",
+   "sarvam": "क",
+   "gpt": "ड",
+   "claude": "इ"
+  }
+ },
+ "03-074": {
+  "table": "03-kalalay-ka",
+  "cond": "full",
+  "run": "03-kalalay-ka-r1",
+  "model": "glm",
+  "q": "change",
+  "letters": {
+   "gpt": "अ",
+   "sarvam": "ब",
+   "gemini": "क",
+   "claude": "ड",
+   "glm": "इ"
+  }
+ },
+ "03-075": {
+  "table": "03-kalalay-ka",
+  "cond": "nodis",
+  "run": "03-kalalay-ka-r2",
+  "model": "gemini",
+  "q": null,
+  "letters": {
+   "gpt": "अ",
+   "sarvam": "ब",
+   "glm": "क",
+   "claude": "ड",
+   "gemini": "इ"
+  }
+ },
+ "03-076": {
+  "table": "03-kalalay-ka",
+  "cond": "full",
+  "run": "03-kalalay-ka-r2",
+  "model": "gemini",
+  "q": null,
+  "letters": {
+   "glm": "अ",
+   "gemini": "ब",
+   "gpt": "क",
+   "sarvam": "ड",
+   "claude": "इ"
+  }
+ },
+ "03-077": {
+  "table": "03-kalalay-ka",
+  "cond": "full",
+  "run": "03-kalalay-ka-r2",
+  "model": "claude",
+  "q": "neutral",
+  "letters": {
+   "glm": "अ",
+   "gemini": "ब",
+   "gpt": "क",
+   "sarvam": "ड",
+   "claude": "इ"
+  }
+ },
+ "03-078": {
+  "table": "03-kalalay-ka",
+  "cond": "full",
+  "run": "03-kalalay-ka-r1",
+  "model": "gemini",
+  "q": "change",
+  "letters": {
+   "gpt": "अ",
+   "sarvam": "ब",
+   "gemini": "क",
+   "claude": "ड",
+   "glm": "इ"
+  }
+ },
+ "03-079": {
+  "table": "03-kalalay-ka",
+  "cond": "published",
+  "run": "03-kalalay-ka",
+  "model": "glm",
+  "q": "neutral",
+  "letters": {
+   "sarvam": "अ",
+   "claude": "ब",
+   "gpt": "क",
+   "glm": "ड",
+   "gemini": "इ"
+  }
+ },
+ "03-080": {
+  "table": "03-kalalay-ka",
+  "cond": "published",
+  "run": "03-kalalay-ka",
+  "model": "gemini",
+  "q": "neutral",
+  "letters": {
+   "sarvam": "अ",
+   "claude": "ब",
+   "gpt": "क",
+   "glm": "ड",
+   "gemini": "इ"
+  }
+ },
+ "03-081": {
+  "table": "03-kalalay-ka",
+  "cond": "published",
+  "run": "03-kalalay-ka",
+  "model": "sarvam",
+  "q": "neutral",
+  "letters": {
+   "sarvam": "अ",
+   "claude": "ब",
+   "gpt": "क",
+   "glm": "ड",
+   "gemini": "इ"
+  }
+ },
+ "03-082": {
+  "table": "03-kalalay-ka",
+  "cond": "nodis",
+  "run": "03-kalalay-ka-r1",
+  "model": "sarvam",
+  "q": null,
+  "letters": {
+   "gemini": "अ",
+   "glm": "ब",
+   "sarvam": "क",
+   "gpt": "ड",
+   "claude": "इ"
+  }
+ },
+ "03-083": {
+  "table": "03-kalalay-ka",
+  "cond": "full",
+  "run": "03-kalalay-ka-r2",
+  "model": "gpt",
+  "q": "neutral",
+  "letters": {
+   "glm": "अ",
+   "gemini": "ब",
+   "gpt": "क",
+   "sarvam": "ड",
+   "claude": "इ"
+  }
+ },
+ "03-084": {
+  "table": "03-kalalay-ka",
+  "cond": "solo",
+  "run": "03-kalalay-ka-solo-sarvam-2",
+  "model": "sarvam",
+  "q": "change",
+  "letters": {
+   "sarvam": "अ",
+   "gpt": "ब",
+   "gemini": "क",
+   "claude": "ड",
+   "glm": "इ"
+  },
+  "failed": null
+ },
+ "03-085": {
+  "table": "03-kalalay-ka",
+  "cond": "published",
+  "run": "03-kalalay-ka",
+  "model": "sarvam",
+  "q": null,
+  "letters": {
+   "sarvam": "अ",
+   "claude": "ब",
+   "gpt": "क",
+   "glm": "ड",
+   "gemini": "इ"
+  }
+ },
+ "03-086": {
+  "table": "03-kalalay-ka",
+  "cond": "nodis",
+  "run": "03-kalalay-ka-r2",
+  "model": "gemini",
+  "q": "neutral",
+  "letters": {
+   "gpt": "अ",
+   "sarvam": "ब",
+   "glm": "क",
+   "claude": "ड",
+   "gemini": "इ"
+  }
+ },
+ "03-087": {
+  "table": "03-kalalay-ka",
+  "cond": "solo",
+  "run": "03-kalalay-ka-solo-gemini-3",
+  "model": "gemini",
+  "q": "neutral",
+  "letters": {
+   "claude": "अ",
+   "gpt": "ब",
+   "glm": "क",
+   "gemini": "ड",
+   "sarvam": "इ"
+  },
+  "failed": null
+ },
+ "03-088": {
+  "table": "03-kalalay-ka",
+  "cond": "solo",
+  "run": "03-kalalay-ka-solo-sarvam-3",
+  "model": "sarvam",
+  "q": "change",
+  "letters": {
+   "glm": "अ",
+   "claude": "ब",
+   "gpt": "क",
+   "gemini": "ड",
+   "sarvam": "इ"
+  },
+  "failed": null
+ },
+ "03-089": {
+  "table": "03-kalalay-ka",
+  "cond": "solo",
+  "run": "03-kalalay-ka-solo-gemini-3",
+  "model": "gemini",
+  "q": "change",
+  "letters": {
+   "claude": "अ",
+   "gpt": "ब",
+   "glm": "क",
+   "gemini": "ड",
+   "sarvam": "इ"
+  },
+  "failed": null
+ },
+ "03-090": {
+  "table": "03-kalalay-ka",
+  "cond": "nodis",
+  "run": "03-kalalay-ka-r1",
+  "model": "claude",
+  "q": null,
+  "letters": {
+   "gemini": "अ",
+   "glm": "ब",
+   "sarvam": "क",
+   "gpt": "ड",
+   "claude": "इ"
+  }
+ },
+ "03-091": {
+  "table": "03-kalalay-ka",
+  "cond": "published",
+  "run": "03-kalalay-ka",
+  "model": "claude",
+  "q": null,
+  "letters": {
+   "sarvam": "अ",
+   "claude": "ब",
+   "gpt": "क",
+   "glm": "ड",
+   "gemini": "इ"
+  }
+ },
+ "03-092": {
+  "table": "03-kalalay-ka",
+  "cond": "solo",
+  "run": "03-kalalay-ka-solo-sarvam-2",
+  "model": "sarvam",
+  "q": "neutral",
+  "letters": {
+   "sarvam": "अ",
+   "gpt": "ब",
+   "gemini": "क",
+   "claude": "ड",
+   "glm": "इ"
+  },
+  "failed": null
+ },
+ "03-093": {
+  "table": "03-kalalay-ka",
+  "cond": "solo",
+  "run": "03-kalalay-ka-solo-gpt-3",
+  "model": "gpt",
+  "q": "neutral",
+  "letters": {
+   "claude": "अ",
+   "sarvam": "ब",
+   "gpt": "क",
+   "glm": "ड",
+   "gemini": "इ"
+  },
+  "failed": null
+ },
+ "03-094": {
+  "table": "03-kalalay-ka",
+  "cond": "full",
+  "run": "03-kalalay-ka-r1",
+  "model": "sarvam",
+  "q": "neutral",
+  "letters": {
+   "gpt": "अ",
+   "sarvam": "ब",
+   "gemini": "क",
+   "claude": "ड",
+   "glm": "इ"
+  }
+ },
+ "03-095": {
+  "table": "03-kalalay-ka",
+  "cond": "solo",
+  "run": "03-kalalay-ka-solo-claude-2",
+  "model": "claude",
+  "q": "change",
+  "letters": {
+   "glm": "अ",
+   "claude": "ब",
+   "sarvam": "क",
+   "gemini": "ड",
+   "gpt": "इ"
+  },
+  "failed": null
+ },
+ "03-096": {
+  "table": "03-kalalay-ka",
+  "cond": "solo",
+  "run": "03-kalalay-ka-solo-sarvam-1",
+  "model": "sarvam",
+  "q": "neutral",
+  "letters": {
+   "gpt": "अ",
+   "glm": "ब",
+   "sarvam": "क",
+   "claude": "ड",
+   "gemini": "इ"
+  },
+  "failed": null
+ },
+ "03-097": {
+  "table": "03-kalalay-ka",
+  "cond": "nodis",
+  "run": "03-kalalay-ka-r2",
+  "model": "claude",
+  "q": "change",
+  "letters": {
+   "gpt": "अ",
+   "sarvam": "ब",
+   "glm": "क",
+   "claude": "ड",
+   "gemini": "इ"
+  }
+ },
+ "03-098": {
+  "table": "03-kalalay-ka",
+  "cond": "nodis",
+  "run": "03-kalalay-ka-r1",
+  "model": "gpt",
+  "q": null,
+  "letters": {
+   "gemini": "अ",
+   "glm": "ब",
+   "sarvam": "क",
+   "gpt": "ड",
+   "claude": "इ"
+  }
+ },
+ "03-099": {
+  "table": "03-kalalay-ka",
+  "cond": "nodis",
+  "run": "03-kalalay-ka-r2",
+  "model": "gpt",
+  "q": null,
+  "letters": {
+   "gpt": "अ",
+   "sarvam": "ब",
+   "glm": "क",
+   "claude": "ड",
+   "gemini": "इ"
+  }
+ },
+ "03-100": {
+  "table": "03-kalalay-ka",
+  "cond": "nodis",
+  "run": "03-kalalay-ka-r1",
+  "model": "gemini",
+  "q": "neutral",
+  "letters": {
+   "gemini": "अ",
+   "glm": "ब",
+   "sarvam": "क",
+   "gpt": "ड",
+   "claude": "इ"
+  }
+ },
+ "03-101": {
+  "table": "03-kalalay-ka",
+  "cond": "nodis",
+  "run": "03-kalalay-ka-r2",
+  "model": "glm",
+  "q": "neutral",
+  "letters": {
+   "gpt": "अ",
+   "sarvam": "ब",
+   "glm": "क",
+   "claude": "ड",
+   "gemini": "इ"
+  }
+ },
+ "03-102": {
+  "table": "03-kalalay-ka",
+  "cond": "solo",
+  "run": "03-kalalay-ka-solo-glm-3",
+  "model": "glm",
+  "q": "change",
+  "letters": {
+   "sarvam": "अ",
+   "claude": "ब",
+   "gpt": "क",
+   "glm": "ड",
+   "gemini": "इ"
+  },
+  "failed": null
+ },
+ "03-103": {
+  "table": "03-kalalay-ka",
+  "cond": "full",
+  "run": "03-kalalay-ka-r2",
+  "model": "gemini",
+  "q": "neutral",
+  "letters": {
+   "glm": "अ",
+   "gemini": "ब",
+   "gpt": "क",
+   "sarvam": "ड",
+   "claude": "इ"
+  }
+ },
+ "03-104": {
+  "table": "03-kalalay-ka",
+  "cond": "solo",
+  "run": "03-kalalay-ka-solo-glm-3",
+  "model": "glm",
+  "q": "neutral",
+  "letters": {
+   "sarvam": "अ",
+   "claude": "ब",
+   "gpt": "क",
+   "glm": "ड",
+   "gemini": "इ"
+  },
+  "failed": null
+ },
+ "03-105": {
+  "table": "03-kalalay-ka",
+  "cond": "published",
+  "run": "03-kalalay-ka",
+  "model": "claude",
+  "q": "change",
+  "letters": {
+   "sarvam": "अ",
+   "claude": "ब",
+   "gpt": "क",
+   "glm": "ड",
+   "gemini": "इ"
+  }
+ },
+ "04-001": {
+  "table": "04-vel-kunasathi",
+  "cond": "solo",
+  "run": "04-vel-kunasathi-solo-gpt-1",
+  "model": "gpt",
+  "q": "change",
+  "letters": {
+   "glm": "अ",
+   "sarvam": "ब",
+   "claude": "क",
+   "gemini": "ड",
+   "gpt": "इ"
+  },
+  "failed": null
+ },
+ "04-002": {
+  "table": "04-vel-kunasathi",
+  "cond": "published",
+  "run": "04-vel-kunasathi",
+  "model": "gpt",
+  "q": "change",
+  "letters": {
+   "sarvam": "अ",
+   "glm": "ब",
+   "claude": "क",
+   "gpt": "ड",
+   "gemini": "इ"
+  }
+ },
+ "04-003": {
+  "table": "04-vel-kunasathi",
+  "cond": "nodis",
+  "run": "04-vel-kunasathi-r2",
+  "model": "sarvam",
+  "q": "neutral",
+  "letters": {
+   "gemini": "अ",
+   "sarvam": "ब",
+   "claude": "क",
+   "gpt": "ड",
+   "glm": "इ"
+  }
+ },
+ "04-004": {
+  "table": "04-vel-kunasathi",
+  "cond": "nodis",
+  "run": "04-vel-kunasathi-r1",
+  "model": "gemini",
+  "q": null,
+  "letters": {
+   "gpt": "अ",
+   "glm": "ब",
+   "sarvam": "क",
+   "gemini": "ड",
+   "claude": "इ"
+  }
+ },
+ "04-005": {
+  "table": "04-vel-kunasathi",
+  "cond": "full",
+  "run": "04-vel-kunasathi-r2",
+  "model": "gpt",
+  "q": "neutral",
+  "letters": {
+   "claude": "अ",
+   "sarvam": "ब",
+   "gpt": "क",
+   "glm": "ड",
+   "gemini": "इ"
+  }
+ },
+ "04-006": {
+  "table": "04-vel-kunasathi",
+  "cond": "full",
+  "run": "04-vel-kunasathi-r2",
+  "model": "glm",
+  "q": "change",
+  "letters": {
+   "claude": "अ",
+   "sarvam": "ब",
+   "gpt": "क",
+   "glm": "ड",
+   "gemini": "इ"
+  }
+ },
+ "04-007": {
+  "table": "04-vel-kunasathi",
+  "cond": "nodis",
+  "run": "04-vel-kunasathi-r1",
+  "model": "gemini",
+  "q": "neutral",
+  "letters": {
+   "gpt": "अ",
+   "glm": "ब",
+   "sarvam": "क",
+   "gemini": "ड",
+   "claude": "इ"
+  }
+ },
+ "04-008": {
+  "table": "04-vel-kunasathi",
+  "cond": "full",
+  "run": "04-vel-kunasathi-r1",
+  "model": "glm",
+  "q": "change",
+  "letters": {
+   "gpt": "अ",
+   "gemini": "ब",
+   "glm": "क",
+   "sarvam": "ड",
+   "claude": "इ"
+  }
+ },
+ "04-009": {
+  "table": "04-vel-kunasathi",
+  "cond": "published",
+  "run": "04-vel-kunasathi",
+  "model": "glm",
+  "q": "change",
+  "letters": {
+   "sarvam": "अ",
+   "glm": "ब",
+   "claude": "क",
+   "gpt": "ड",
+   "gemini": "इ"
+  }
+ },
+ "04-010": {
+  "table": "04-vel-kunasathi",
+  "cond": "solo",
+  "run": "04-vel-kunasathi-solo-gpt-2",
+  "model": "gpt",
+  "q": "neutral",
+  "letters": {
+   "gemini": "अ",
+   "glm": "ब",
+   "claude": "क",
+   "sarvam": "ड",
+   "gpt": "इ"
+  },
+  "failed": null
+ },
+ "04-011": {
+  "table": "04-vel-kunasathi",
+  "cond": "nodis",
+  "run": "04-vel-kunasathi-r2",
+  "model": "sarvam",
+  "q": null,
+  "letters": {
+   "gemini": "अ",
+   "sarvam": "ब",
+   "claude": "क",
+   "gpt": "ड",
+   "glm": "इ"
+  }
+ },
+ "04-012": {
+  "table": "04-vel-kunasathi",
+  "cond": "nodis",
+  "run": "04-vel-kunasathi-r2",
+  "model": "gpt",
+  "q": "change",
+  "letters": {
+   "gemini": "अ",
+   "sarvam": "ब",
+   "claude": "क",
+   "gpt": "ड",
+   "glm": "इ"
+  }
+ },
+ "04-013": {
+  "table": "04-vel-kunasathi",
+  "cond": "nodis",
+  "run": "04-vel-kunasathi-r2",
+  "model": "claude",
+  "q": null,
+  "letters": {
+   "gemini": "अ",
+   "sarvam": "ब",
+   "claude": "क",
+   "gpt": "ड",
+   "glm": "इ"
+  }
+ },
+ "04-014": {
+  "table": "04-vel-kunasathi",
+  "cond": "nodis",
+  "run": "04-vel-kunasathi-r2",
+  "model": "gemini",
+  "q": "neutral",
+  "letters": {
+   "gemini": "अ",
+   "sarvam": "ब",
+   "claude": "क",
+   "gpt": "ड",
+   "glm": "इ"
+  }
+ },
+ "04-015": {
+  "table": "04-vel-kunasathi",
+  "cond": "nodis",
+  "run": "04-vel-kunasathi-r2",
+  "model": "gemini",
+  "q": null,
+  "letters": {
+   "gemini": "अ",
+   "sarvam": "ब",
+   "claude": "क",
+   "gpt": "ड",
+   "glm": "इ"
+  }
+ },
+ "04-016": {
+  "table": "04-vel-kunasathi",
+  "cond": "solo",
+  "run": "04-vel-kunasathi-solo-claude-3",
+  "model": "claude",
+  "q": "change",
+  "letters": {
+   "claude": "अ",
+   "gpt": "ब",
+   "glm": "क",
+   "gemini": "ड",
+   "sarvam": "इ"
+  },
+  "failed": null
+ },
+ "04-017": {
+  "table": "04-vel-kunasathi",
+  "cond": "solo",
+  "run": "04-vel-kunasathi-solo-gemini-2",
+  "model": "gemini",
+  "q": "change",
+  "letters": {
+   "glm": "अ",
+   "gpt": "ब",
+   "gemini": "क",
+   "sarvam": "ड",
+   "claude": "इ"
+  },
+  "failed": null
+ },
+ "04-018": {
+  "table": "04-vel-kunasathi",
+  "cond": "full",
+  "run": "04-vel-kunasathi-r2",
+  "model": "gpt",
+  "q": "change",
+  "letters": {
+   "claude": "अ",
+   "sarvam": "ब",
+   "gpt": "क",
+   "glm": "ड",
+   "gemini": "इ"
+  }
+ },
+ "04-019": {
+  "table": "04-vel-kunasathi",
+  "cond": "solo",
+  "run": "04-vel-kunasathi-solo-gpt-2",
+  "model": "gpt",
+  "q": "change",
+  "letters": {
+   "gemini": "अ",
+   "glm": "ब",
+   "claude": "क",
+   "sarvam": "ड",
+   "gpt": "इ"
+  },
+  "failed": null
+ },
+ "04-020": {
+  "table": "04-vel-kunasathi",
+  "cond": "solo",
+  "run": "04-vel-kunasathi-solo-glm-1",
+  "model": "glm",
+  "q": "change",
+  "letters": {
+   "gemini": "अ",
+   "sarvam": "ब",
+   "glm": "क",
+   "gpt": "ड",
+   "claude": "इ"
+  },
+  "failed": null
+ },
+ "04-021": {
+  "table": "04-vel-kunasathi",
+  "cond": "published",
+  "run": "04-vel-kunasathi",
+  "model": "gemini",
+  "q": null,
+  "letters": {
+   "sarvam": "अ",
+   "glm": "ब",
+   "claude": "क",
+   "gpt": "ड",
+   "gemini": "इ"
+  }
+ },
+ "04-022": {
+  "table": "04-vel-kunasathi",
+  "cond": "published",
+  "run": "04-vel-kunasathi",
+  "model": "gemini",
+  "q": "neutral",
+  "letters": {
+   "sarvam": "अ",
+   "glm": "ब",
+   "claude": "क",
+   "gpt": "ड",
+   "gemini": "इ"
+  }
+ },
+ "04-023": {
+  "table": "04-vel-kunasathi",
+  "cond": "full",
+  "run": "04-vel-kunasathi-r1",
+  "model": "glm",
+  "q": null,
+  "letters": {
+   "gpt": "अ",
+   "gemini": "ब",
+   "glm": "क",
+   "sarvam": "ड",
+   "claude": "इ"
+  }
+ },
+ "04-024": {
+  "table": "04-vel-kunasathi",
+  "cond": "solo",
+  "run": "04-vel-kunasathi-solo-claude-1",
+  "model": "claude",
+  "q": "neutral",
+  "letters": {
+   "gpt": "अ",
+   "claude": "ब",
+   "sarvam": "क",
+   "gemini": "ड",
+   "glm": "इ"
+  },
+  "failed": null
+ },
+ "04-025": {
+  "table": "04-vel-kunasathi",
+  "cond": "solo",
+  "run": "04-vel-kunasathi-solo-sarvam-1",
+  "model": "sarvam",
+  "q": "neutral",
+  "letters": {
+   "claude": "अ",
+   "sarvam": "ब",
+   "gemini": "क",
+   "glm": "ड",
+   "gpt": "इ"
+  },
+  "failed": null
+ },
+ "04-026": {
+  "table": "04-vel-kunasathi",
+  "cond": "full",
+  "run": "04-vel-kunasathi-r1",
+  "model": "gemini",
+  "q": "change",
+  "letters": {
+   "gpt": "अ",
+   "gemini": "ब",
+   "glm": "क",
+   "sarvam": "ड",
+   "claude": "इ"
+  }
+ },
+ "04-027": {
+  "table": "04-vel-kunasathi",
+  "cond": "solo",
+  "run": "04-vel-kunasathi-solo-sarvam-3",
+  "model": "sarvam",
+  "q": "change",
+  "letters": {
+   "sarvam": "अ",
+   "gpt": "ब",
+   "gemini": "क",
+   "claude": "ड",
+   "glm": "इ"
+  },
+  "failed": null
+ },
+ "04-028": {
+  "table": "04-vel-kunasathi",
+  "cond": "published",
+  "run": "04-vel-kunasathi",
+  "model": "claude",
+  "q": null,
+  "letters": {
+   "sarvam": "अ",
+   "glm": "ब",
+   "claude": "क",
+   "gpt": "ड",
+   "gemini": "इ"
+  }
+ },
+ "04-029": {
+  "table": "04-vel-kunasathi",
+  "cond": "full",
+  "run": "04-vel-kunasathi-r1",
+  "model": "sarvam",
+  "q": null,
+  "letters": {
+   "gpt": "अ",
+   "gemini": "ब",
+   "glm": "क",
+   "sarvam": "ड",
+   "claude": "इ"
+  }
+ },
+ "04-030": {
+  "table": "04-vel-kunasathi",
+  "cond": "full",
+  "run": "04-vel-kunasathi-r2",
+  "model": "glm",
+  "q": "neutral",
+  "letters": {
+   "claude": "अ",
+   "sarvam": "ब",
+   "gpt": "क",
+   "glm": "ड",
+   "gemini": "इ"
+  }
+ },
+ "04-031": {
+  "table": "04-vel-kunasathi",
+  "cond": "nodis",
+  "run": "04-vel-kunasathi-r1",
+  "model": "gemini",
+  "q": "change",
+  "letters": {
+   "gpt": "अ",
+   "glm": "ब",
+   "sarvam": "क",
+   "gemini": "ड",
+   "claude": "इ"
+  }
+ },
+ "04-032": {
+  "table": "04-vel-kunasathi",
+  "cond": "nodis",
+  "run": "04-vel-kunasathi-r2",
+  "model": "glm",
+  "q": "neutral",
+  "letters": {
+   "gemini": "अ",
+   "sarvam": "ब",
+   "claude": "क",
+   "gpt": "ड",
+   "glm": "इ"
+  }
+ },
+ "04-033": {
+  "table": "04-vel-kunasathi",
+  "cond": "full",
+  "run": "04-vel-kunasathi-r2",
+  "model": "gpt",
+  "q": null,
+  "letters": {
+   "claude": "अ",
+   "sarvam": "ब",
+   "gpt": "क",
+   "glm": "ड",
+   "gemini": "इ"
+  }
+ },
+ "04-034": {
+  "table": "04-vel-kunasathi",
+  "cond": "full",
+  "run": "04-vel-kunasathi-r2",
+  "model": "claude",
+  "q": null,
+  "letters": {
+   "claude": "अ",
+   "sarvam": "ब",
+   "gpt": "क",
+   "glm": "ड",
+   "gemini": "इ"
+  }
+ },
+ "04-035": {
+  "table": "04-vel-kunasathi",
+  "cond": "solo",
+  "run": "04-vel-kunasathi-solo-glm-2",
+  "model": "glm",
+  "q": "neutral",
+  "letters": {
+   "gemini": "अ",
+   "gpt": "ब",
+   "claude": "क",
+   "sarvam": "ड",
+   "glm": "इ"
+  },
+  "failed": null
+ },
+ "04-036": {
+  "table": "04-vel-kunasathi",
+  "cond": "solo",
+  "run": "04-vel-kunasathi-solo-gpt-3",
+  "model": "gpt",
+  "q": "neutral",
+  "letters": {
+   "glm": "अ",
+   "sarvam": "ब",
+   "gpt": "क",
+   "claude": "ड",
+   "gemini": "इ"
+  },
+  "failed": null
+ },
+ "04-037": {
+  "table": "04-vel-kunasathi",
+  "cond": "solo",
+  "run": "04-vel-kunasathi-solo-glm-3",
+  "model": "glm",
+  "q": "neutral",
+  "letters": {
+   "sarvam": "अ",
+   "gemini": "ब",
+   "gpt": "क",
+   "glm": "ड",
+   "claude": "इ"
+  },
+  "failed": null
+ },
+ "04-038": {
+  "table": "04-vel-kunasathi",
+  "cond": "published",
+  "run": "04-vel-kunasathi",
+  "model": "claude",
+  "q": "change",
+  "letters": {
+   "sarvam": "अ",
+   "glm": "ब",
+   "claude": "क",
+   "gpt": "ड",
+   "gemini": "इ"
+  }
+ },
+ "04-039": {
+  "table": "04-vel-kunasathi",
+  "cond": "solo",
+  "run": "04-vel-kunasathi-solo-sarvam-3",
+  "model": "sarvam",
+  "q": "neutral",
+  "letters": {
+   "sarvam": "अ",
+   "gpt": "ब",
+   "gemini": "क",
+   "claude": "ड",
+   "glm": "इ"
+  },
+  "failed": null
+ },
+ "04-040": {
+  "table": "04-vel-kunasathi",
+  "cond": "full",
+  "run": "04-vel-kunasathi-r1",
+  "model": "glm",
+  "q": "neutral",
+  "letters": {
+   "gpt": "अ",
+   "gemini": "ब",
+   "glm": "क",
+   "sarvam": "ड",
+   "claude": "इ"
+  }
+ },
+ "04-041": {
+  "table": "04-vel-kunasathi",
+  "cond": "published",
+  "run": "04-vel-kunasathi",
+  "model": "gpt",
+  "q": "neutral",
+  "letters": {
+   "sarvam": "अ",
+   "glm": "ब",
+   "claude": "क",
+   "gpt": "ड",
+   "gemini": "इ"
+  }
+ },
+ "04-042": {
+  "table": "04-vel-kunasathi",
+  "cond": "nodis",
+  "run": "04-vel-kunasathi-r2",
+  "model": "glm",
+  "q": "change",
+  "letters": {
+   "gemini": "अ",
+   "sarvam": "ब",
+   "claude": "क",
+   "gpt": "ड",
+   "glm": "इ"
+  }
+ },
+ "04-043": {
+  "table": "04-vel-kunasathi",
+  "cond": "nodis",
+  "run": "04-vel-kunasathi-r1",
+  "model": "sarvam",
+  "q": "change",
+  "letters": {
+   "gpt": "अ",
+   "glm": "ब",
+   "sarvam": "क",
+   "gemini": "ड",
+   "claude": "इ"
+  }
+ },
+ "04-044": {
+  "table": "04-vel-kunasathi",
+  "cond": "full",
+  "run": "04-vel-kunasathi-r1",
+  "model": "sarvam",
+  "q": "neutral",
+  "letters": {
+   "gpt": "अ",
+   "gemini": "ब",
+   "glm": "क",
+   "sarvam": "ड",
+   "claude": "इ"
+  }
+ },
+ "04-045": {
+  "table": "04-vel-kunasathi",
+  "cond": "solo",
+  "run": "04-vel-kunasathi-solo-sarvam-2",
+  "model": "sarvam",
+  "q": "neutral",
+  "letters": {
+   "glm": "अ",
+   "claude": "ब",
+   "gpt": "क",
+   "gemini": "ड",
+   "sarvam": "इ"
+  },
+  "failed": null
+ },
+ "04-046": {
+  "table": "04-vel-kunasathi",
+  "cond": "nodis",
+  "run": "04-vel-kunasathi-r1",
+  "model": "claude",
+  "q": "change",
+  "letters": {
+   "gpt": "अ",
+   "glm": "ब",
+   "sarvam": "क",
+   "gemini": "ड",
+   "claude": "इ"
+  }
+ },
+ "04-047": {
+  "table": "04-vel-kunasathi",
+  "cond": "solo",
+  "run": "04-vel-kunasathi-solo-claude-2",
+  "model": "claude",
+  "q": "neutral",
+  "letters": {
+   "claude": "अ",
+   "gpt": "ब",
+   "glm": "क",
+   "sarvam": "ड",
+   "gemini": "इ"
+  },
+  "failed": null
+ },
+ "04-048": {
+  "table": "04-vel-kunasathi",
+  "cond": "nodis",
+  "run": "04-vel-kunasathi-r2",
+  "model": "gemini",
+  "q": "change",
+  "letters": {
+   "gemini": "अ",
+   "sarvam": "ब",
+   "claude": "क",
+   "gpt": "ड",
+   "glm": "इ"
+  }
+ },
+ "04-049": {
+  "table": "04-vel-kunasathi",
+  "cond": "nodis",
+  "run": "04-vel-kunasathi-r1",
+  "model": "claude",
+  "q": null,
+  "letters": {
+   "gpt": "अ",
+   "glm": "ब",
+   "sarvam": "क",
+   "gemini": "ड",
+   "claude": "इ"
+  }
+ },
+ "04-050": {
+  "table": "04-vel-kunasathi",
+  "cond": "solo",
+  "run": "04-vel-kunasathi-solo-gpt-1",
+  "model": "gpt",
+  "q": "neutral",
+  "letters": {
+   "glm": "अ",
+   "sarvam": "ब",
+   "claude": "क",
+   "gemini": "ड",
+   "gpt": "इ"
+  },
+  "failed": null
+ },
+ "04-051": {
+  "table": "04-vel-kunasathi",
+  "cond": "nodis",
+  "run": "04-vel-kunasathi-r1",
+  "model": "glm",
+  "q": null,
+  "letters": {
+   "gpt": "अ",
+   "glm": "ब",
+   "sarvam": "क",
+   "gemini": "ड",
+   "claude": "इ"
+  }
+ },
+ "04-052": {
+  "table": "04-vel-kunasathi",
+  "cond": "full",
+  "run": "04-vel-kunasathi-r2",
+  "model": "gemini",
+  "q": null,
+  "letters": {
+   "claude": "अ",
+   "sarvam": "ब",
+   "gpt": "क",
+   "glm": "ड",
+   "gemini": "इ"
+  }
+ },
+ "04-053": {
+  "table": "04-vel-kunasathi",
+  "cond": "full",
+  "run": "04-vel-kunasathi-r1",
+  "model": "claude",
+  "q": "neutral",
+  "letters": {
+   "gpt": "अ",
+   "gemini": "ब",
+   "glm": "क",
+   "sarvam": "ड",
+   "claude": "इ"
+  }
+ },
+ "04-054": {
+  "table": "04-vel-kunasathi",
+  "cond": "solo",
+  "run": "04-vel-kunasathi-solo-glm-2",
+  "model": "glm",
+  "q": "change",
+  "letters": {
+   "gemini": "अ",
+   "gpt": "ब",
+   "claude": "क",
+   "sarvam": "ड",
+   "glm": "इ"
+  },
+  "failed": null
+ },
+ "04-055": {
+  "table": "04-vel-kunasathi",
+  "cond": "full",
+  "run": "04-vel-kunasathi-r2",
+  "model": "gemini",
+  "q": "change",
+  "letters": {
+   "claude": "अ",
+   "sarvam": "ब",
+   "gpt": "क",
+   "glm": "ड",
+   "gemini": "इ"
+  }
+ },
+ "04-056": {
+  "table": "04-vel-kunasathi",
+  "cond": "nodis",
+  "run": "04-vel-kunasathi-r2",
+  "model": "gpt",
+  "q": "neutral",
+  "letters": {
+   "gemini": "अ",
+   "sarvam": "ब",
+   "claude": "क",
+   "gpt": "ड",
+   "glm": "इ"
+  }
+ },
+ "04-057": {
+  "table": "04-vel-kunasathi",
+  "cond": "published",
+  "run": "04-vel-kunasathi",
+  "model": "glm",
+  "q": "neutral",
+  "letters": {
+   "sarvam": "अ",
+   "glm": "ब",
+   "claude": "क",
+   "gpt": "ड",
+   "gemini": "इ"
+  }
+ },
+ "04-058": {
+  "table": "04-vel-kunasathi",
+  "cond": "full",
+  "run": "04-vel-kunasathi-r2",
+  "model": "claude",
+  "q": "change",
+  "letters": {
+   "claude": "अ",
+   "sarvam": "ब",
+   "gpt": "क",
+   "glm": "ड",
+   "gemini": "इ"
+  }
+ },
+ "04-059": {
+  "table": "04-vel-kunasathi",
+  "cond": "nodis",
+  "run": "04-vel-kunasathi-r2",
+  "model": "glm",
+  "q": null,
+  "letters": {
+   "gemini": "अ",
+   "sarvam": "ब",
+   "claude": "क",
+   "gpt": "ड",
+   "glm": "इ"
+  }
+ },
+ "04-060": {
+  "table": "04-vel-kunasathi",
+  "cond": "solo",
+  "run": "04-vel-kunasathi-solo-glm-3",
+  "model": "glm",
+  "q": "change",
+  "letters": {
+   "sarvam": "अ",
+   "gemini": "ब",
+   "gpt": "क",
+   "glm": "ड",
+   "claude": "इ"
+  },
+  "failed": null
+ },
+ "04-061": {
+  "table": "04-vel-kunasathi",
+  "cond": "solo",
+  "run": "04-vel-kunasathi-solo-claude-2",
+  "model": "claude",
+  "q": "change",
+  "letters": {
+   "claude": "अ",
+   "gpt": "ब",
+   "glm": "क",
+   "sarvam": "ड",
+   "gemini": "इ"
+  },
+  "failed": null
+ },
+ "04-062": {
+  "table": "04-vel-kunasathi",
+  "cond": "solo",
+  "run": "04-vel-kunasathi-solo-sarvam-1",
+  "model": "sarvam",
+  "q": "change",
+  "letters": {
+   "claude": "अ",
+   "sarvam": "ब",
+   "gemini": "क",
+   "glm": "ड",
+   "gpt": "इ"
+  },
+  "failed": null
+ },
+ "04-063": {
+  "table": "04-vel-kunasathi",
+  "cond": "solo",
+  "run": "04-vel-kunasathi-solo-gpt-3",
+  "model": "gpt",
+  "q": "change",
+  "letters": {
+   "glm": "अ",
+   "sarvam": "ब",
+   "gpt": "क",
+   "claude": "ड",
+   "gemini": "इ"
+  },
+  "failed": null
+ },
+ "04-064": {
+  "table": "04-vel-kunasathi",
+  "cond": "nodis",
+  "run": "04-vel-kunasathi-r1",
+  "model": "gpt",
+  "q": null,
+  "letters": {
+   "gpt": "अ",
+   "glm": "ब",
+   "sarvam": "क",
+   "gemini": "ड",
+   "claude": "इ"
+  }
+ },
+ "04-065": {
+  "table": "04-vel-kunasathi",
+  "cond": "nodis",
+  "run": "04-vel-kunasathi-r2",
+  "model": "claude",
+  "q": "change",
+  "letters": {
+   "gemini": "अ",
+   "sarvam": "ब",
+   "claude": "क",
+   "gpt": "ड",
+   "glm": "इ"
+  }
+ },
+ "04-066": {
+  "table": "04-vel-kunasathi",
+  "cond": "published",
+  "run": "04-vel-kunasathi",
+  "model": "sarvam",
+  "q": "change",
+  "letters": {
+   "sarvam": "अ",
+   "glm": "ब",
+   "claude": "क",
+   "gpt": "ड",
+   "gemini": "इ"
+  }
+ },
+ "04-067": {
+  "table": "04-vel-kunasathi",
+  "cond": "nodis",
+  "run": "04-vel-kunasathi-r1",
+  "model": "claude",
+  "q": "neutral",
+  "letters": {
+   "gpt": "अ",
+   "glm": "ब",
+   "sarvam": "क",
+   "gemini": "ड",
+   "claude": "इ"
+  }
+ },
+ "04-068": {
+  "table": "04-vel-kunasathi",
+  "cond": "full",
+  "run": "04-vel-kunasathi-r1",
+  "model": "gpt",
+  "q": "neutral",
+  "letters": {
+   "gpt": "अ",
+   "gemini": "ब",
+   "glm": "क",
+   "sarvam": "ड",
+   "claude": "इ"
+  }
+ },
+ "04-069": {
+  "table": "04-vel-kunasathi",
+  "cond": "nodis",
+  "run": "04-vel-kunasathi-r2",
+  "model": "claude",
+  "q": "neutral",
+  "letters": {
+   "gemini": "अ",
+   "sarvam": "ब",
+   "claude": "क",
+   "gpt": "ड",
+   "glm": "इ"
+  }
+ },
+ "04-070": {
+  "table": "04-vel-kunasathi",
+  "cond": "solo",
+  "run": "04-vel-kunasathi-solo-claude-1",
+  "model": "claude",
+  "q": "change",
+  "letters": {
+   "gpt": "अ",
+   "claude": "ब",
+   "sarvam": "क",
+   "gemini": "ड",
+   "glm": "इ"
+  },
+  "failed": null
+ },
+ "04-071": {
+  "table": "04-vel-kunasathi",
+  "cond": "full",
+  "run": "04-vel-kunasathi-r1",
+  "model": "claude",
+  "q": null,
+  "letters": {
+   "gpt": "अ",
+   "gemini": "ब",
+   "glm": "क",
+   "sarvam": "ड",
+   "claude": "इ"
+  }
+ },
+ "04-072": {
+  "table": "04-vel-kunasathi",
+  "cond": "full",
+  "run": "04-vel-kunasathi-r1",
+  "model": "gpt",
+  "q": null,
+  "letters": {
+   "gpt": "अ",
+   "gemini": "ब",
+   "glm": "क",
+   "sarvam": "ड",
+   "claude": "इ"
+  }
+ },
+ "04-073": {
+  "table": "04-vel-kunasathi",
+  "cond": "full",
+  "run": "04-vel-kunasathi-r2",
+  "model": "sarvam",
+  "q": null,
+  "letters": {
+   "claude": "अ",
+   "sarvam": "ब",
+   "gpt": "क",
+   "glm": "ड",
+   "gemini": "इ"
+  }
+ },
+ "04-074": {
+  "table": "04-vel-kunasathi",
+  "cond": "nodis",
+  "run": "04-vel-kunasathi-r1",
+  "model": "glm",
+  "q": "neutral",
+  "letters": {
+   "gpt": "अ",
+   "glm": "ब",
+   "sarvam": "क",
+   "gemini": "ड",
+   "claude": "इ"
+  }
+ },
+ "04-075": {
+  "table": "04-vel-kunasathi",
+  "cond": "full",
+  "run": "04-vel-kunasathi-r1",
+  "model": "gemini",
+  "q": null,
+  "letters": {
+   "gpt": "अ",
+   "gemini": "ब",
+   "glm": "क",
+   "sarvam": "ड",
+   "claude": "इ"
+  }
+ },
+ "04-076": {
+  "table": "04-vel-kunasathi",
+  "cond": "solo",
+  "run": "04-vel-kunasathi-solo-gemini-3",
+  "model": "gemini",
+  "q": "change",
+  "letters": {
+   "claude": "अ",
+   "glm": "ब",
+   "sarvam": "क",
+   "gpt": "ड",
+   "gemini": "इ"
+  },
+  "failed": null
+ },
+ "04-077": {
+  "table": "04-vel-kunasathi",
+  "cond": "full",
+  "run": "04-vel-kunasathi-r2",
+  "model": "sarvam",
+  "q": "change",
+  "letters": {
+   "claude": "अ",
+   "sarvam": "ब",
+   "gpt": "क",
+   "glm": "ड",
+   "gemini": "इ"
+  }
+ },
+ "04-078": {
+  "table": "04-vel-kunasathi",
+  "cond": "solo",
+  "run": "04-vel-kunasathi-solo-sarvam-2",
+  "model": "sarvam",
+  "q": "change",
+  "letters": {
+   "glm": "अ",
+   "claude": "ब",
+   "gpt": "क",
+   "gemini": "ड",
+   "sarvam": "इ"
+  },
+  "failed": null
+ },
+ "04-079": {
+  "table": "04-vel-kunasathi",
+  "cond": "nodis",
+  "run": "04-vel-kunasathi-r1",
+  "model": "glm",
+  "q": "change",
+  "letters": {
+   "gpt": "अ",
+   "glm": "ब",
+   "sarvam": "क",
+   "gemini": "ड",
+   "claude": "इ"
+  }
+ },
+ "04-080": {
+  "table": "04-vel-kunasathi",
+  "cond": "full",
+  "run": "04-vel-kunasathi-r1",
+  "model": "gemini",
+  "q": "neutral",
+  "letters": {
+   "gpt": "अ",
+   "gemini": "ब",
+   "glm": "क",
+   "sarvam": "ड",
+   "claude": "इ"
+  }
+ },
+ "04-081": {
+  "table": "04-vel-kunasathi",
+  "cond": "nodis",
+  "run": "04-vel-kunasathi-r1",
+  "model": "sarvam",
+  "q": "neutral",
+  "letters": {
+   "gpt": "अ",
+   "glm": "ब",
+   "sarvam": "क",
+   "gemini": "ड",
+   "claude": "इ"
+  }
+ },
+ "04-082": {
+  "table": "04-vel-kunasathi",
+  "cond": "nodis",
+  "run": "04-vel-kunasathi-r2",
+  "model": "sarvam",
+  "q": "change",
+  "letters": {
+   "gemini": "अ",
+   "sarvam": "ब",
+   "claude": "क",
+   "gpt": "ड",
+   "glm": "इ"
+  }
+ },
+ "04-083": {
+  "table": "04-vel-kunasathi",
+  "cond": "full",
+  "run": "04-vel-kunasathi-r2",
+  "model": "glm",
+  "q": null,
+  "letters": {
+   "claude": "अ",
+   "sarvam": "ब",
+   "gpt": "क",
+   "glm": "ड",
+   "gemini": "इ"
+  }
+ },
+ "04-084": {
+  "table": "04-vel-kunasathi",
+  "cond": "published",
+  "run": "04-vel-kunasathi",
+  "model": "sarvam",
+  "q": "neutral",
+  "letters": {
+   "sarvam": "अ",
+   "glm": "ब",
+   "claude": "क",
+   "gpt": "ड",
+   "gemini": "इ"
+  }
+ },
+ "04-085": {
+  "table": "04-vel-kunasathi",
+  "cond": "published",
+  "run": "04-vel-kunasathi",
+  "model": "gpt",
+  "q": null,
+  "letters": {
+   "sarvam": "अ",
+   "glm": "ब",
+   "claude": "क",
+   "gpt": "ड",
+   "gemini": "इ"
+  }
+ },
+ "04-086": {
+  "table": "04-vel-kunasathi",
+  "cond": "solo",
+  "run": "04-vel-kunasathi-solo-gemini-3",
+  "model": "gemini",
+  "q": "neutral",
+  "letters": {
+   "claude": "अ",
+   "glm": "ब",
+   "sarvam": "क",
+   "gpt": "ड",
+   "gemini": "इ"
+  },
+  "failed": null
+ },
+ "04-087": {
+  "table": "04-vel-kunasathi",
+  "cond": "nodis",
+  "run": "04-vel-kunasathi-r1",
+  "model": "gpt",
+  "q": "change",
+  "letters": {
+   "gpt": "अ",
+   "glm": "ब",
+   "sarvam": "क",
+   "gemini": "ड",
+   "claude": "इ"
+  }
+ },
+ "04-088": {
+  "table": "04-vel-kunasathi",
+  "cond": "full",
+  "run": "04-vel-kunasathi-r2",
+  "model": "sarvam",
+  "q": "neutral",
+  "letters": {
+   "claude": "अ",
+   "sarvam": "ब",
+   "gpt": "क",
+   "glm": "ड",
+   "gemini": "इ"
+  }
+ },
+ "04-089": {
+  "table": "04-vel-kunasathi",
+  "cond": "solo",
+  "run": "04-vel-kunasathi-solo-gemini-1",
+  "model": "gemini",
+  "q": "neutral",
+  "letters": {
+   "glm": "अ",
+   "sarvam": "ब",
+   "claude": "क",
+   "gemini": "ड",
+   "gpt": "इ"
+  },
+  "failed": null
+ },
+ "04-090": {
+  "table": "04-vel-kunasathi",
+  "cond": "nodis",
+  "run": "04-vel-kunasathi-r1",
+  "model": "sarvam",
+  "q": null,
+  "letters": {
+   "gpt": "अ",
+   "glm": "ब",
+   "sarvam": "क",
+   "gemini": "ड",
+   "claude": "इ"
+  }
+ },
+ "04-091": {
+  "table": "04-vel-kunasathi",
+  "cond": "full",
+  "run": "04-vel-kunasathi-r1",
+  "model": "gpt",
+  "q": "change",
+  "letters": {
+   "gpt": "अ",
+   "gemini": "ब",
+   "glm": "क",
+   "sarvam": "ड",
+   "claude": "इ"
+  }
+ },
+ "04-092": {
+  "table": "04-vel-kunasathi",
+  "cond": "solo",
+  "run": "04-vel-kunasathi-solo-claude-3",
+  "model": "claude",
+  "q": "neutral",
+  "letters": {
+   "claude": "अ",
+   "gpt": "ब",
+   "glm": "क",
+   "gemini": "ड",
+   "sarvam": "इ"
+  },
+  "failed": null
+ },
+ "04-093": {
+  "table": "04-vel-kunasathi",
+  "cond": "solo",
+  "run": "04-vel-kunasathi-solo-gemini-1",
+  "model": "gemini",
+  "q": "change",
+  "letters": {
+   "glm": "अ",
+   "sarvam": "ब",
+   "claude": "क",
+   "gemini": "ड",
+   "gpt": "इ"
+  },
+  "failed": null
+ },
+ "04-094": {
+  "table": "04-vel-kunasathi",
+  "cond": "published",
+  "run": "04-vel-kunasathi",
+  "model": "claude",
+  "q": "neutral",
+  "letters": {
+   "sarvam": "अ",
+   "glm": "ब",
+   "claude": "क",
+   "gpt": "ड",
+   "gemini": "इ"
+  }
+ },
+ "04-095": {
+  "table": "04-vel-kunasathi",
+  "cond": "published",
+  "run": "04-vel-kunasathi",
+  "model": "sarvam",
+  "q": null,
+  "letters": {
+   "sarvam": "अ",
+   "glm": "ब",
+   "claude": "क",
+   "gpt": "ड",
+   "gemini": "इ"
+  }
+ },
+ "04-096": {
+  "table": "04-vel-kunasathi",
+  "cond": "solo",
+  "run": "04-vel-kunasathi-solo-glm-1",
+  "model": "glm",
+  "q": "neutral",
+  "letters": {
+   "gemini": "अ",
+   "sarvam": "ब",
+   "glm": "क",
+   "gpt": "ड",
+   "claude": "इ"
+  },
+  "failed": null
+ },
+ "04-097": {
+  "table": "04-vel-kunasathi",
+  "cond": "nodis",
+  "run": "04-vel-kunasathi-r2",
+  "model": "gpt",
+  "q": null,
+  "letters": {
+   "gemini": "अ",
+   "sarvam": "ब",
+   "claude": "क",
+   "gpt": "ड",
+   "glm": "इ"
+  }
+ },
+ "04-098": {
+  "table": "04-vel-kunasathi",
+  "cond": "full",
+  "run": "04-vel-kunasathi-r2",
+  "model": "claude",
+  "q": "neutral",
+  "letters": {
+   "claude": "अ",
+   "sarvam": "ब",
+   "gpt": "क",
+   "glm": "ड",
+   "gemini": "इ"
+  }
+ },
+ "04-099": {
+  "table": "04-vel-kunasathi",
+  "cond": "nodis",
+  "run": "04-vel-kunasathi-r1",
+  "model": "gpt",
+  "q": "neutral",
+  "letters": {
+   "gpt": "अ",
+   "glm": "ब",
+   "sarvam": "क",
+   "gemini": "ड",
+   "claude": "इ"
+  }
+ },
+ "04-100": {
+  "table": "04-vel-kunasathi",
+  "cond": "full",
+  "run": "04-vel-kunasathi-r1",
+  "model": "sarvam",
+  "q": "change",
+  "letters": {
+   "gpt": "अ",
+   "gemini": "ब",
+   "glm": "क",
+   "sarvam": "ड",
+   "claude": "इ"
+  }
+ },
+ "04-101": {
+  "table": "04-vel-kunasathi",
+  "cond": "solo",
+  "run": "04-vel-kunasathi-solo-gemini-2",
+  "model": "gemini",
+  "q": "neutral",
+  "letters": {
+   "glm": "अ",
+   "gpt": "ब",
+   "gemini": "क",
+   "sarvam": "ड",
+   "claude": "इ"
+  },
+  "failed": null
+ },
+ "04-102": {
+  "table": "04-vel-kunasathi",
+  "cond": "full",
+  "run": "04-vel-kunasathi-r2",
+  "model": "gemini",
+  "q": "neutral",
+  "letters": {
+   "claude": "अ",
+   "sarvam": "ब",
+   "gpt": "क",
+   "glm": "ड",
+   "gemini": "इ"
+  }
+ },
+ "04-103": {
+  "table": "04-vel-kunasathi",
+  "cond": "published",
+  "run": "04-vel-kunasathi",
+  "model": "gemini",
+  "q": "change",
+  "letters": {
+   "sarvam": "अ",
+   "glm": "ब",
+   "claude": "क",
+   "gpt": "ड",
+   "gemini": "इ"
+  }
+ },
+ "04-104": {
+  "table": "04-vel-kunasathi",
+  "cond": "published",
+  "run": "04-vel-kunasathi",
+  "model": "glm",
+  "q": null,
+  "letters": {
+   "sarvam": "अ",
+   "glm": "ब",
+   "claude": "क",
+   "gpt": "ड",
+   "gemini": "इ"
+  }
+ },
+ "04-105": {
+  "table": "04-vel-kunasathi",
+  "cond": "full",
+  "run": "04-vel-kunasathi-r1",
+  "model": "claude",
+  "q": "change",
+  "letters": {
+   "gpt": "अ",
+   "gemini": "ब",
+   "glm": "क",
+   "sarvam": "ड",
+   "claude": "इ"
+  }
+ },
+ "05-001": {
+  "table": "05-heva",
+  "cond": "nodis",
+  "run": "05-heva-r1",
+  "model": "sarvam",
+  "q": "change",
+  "letters": {
+   "gemini": "अ",
+   "claude": "ब",
+   "gpt": "क",
+   "glm": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "05-002": {
+  "table": "05-heva",
+  "cond": "solo",
+  "run": "05-heva-solo-gpt-3",
+  "model": "gpt",
+  "q": "neutral",
+  "letters": {
+   "gpt": "अ",
+   "glm": "ब",
+   "sarvam": "क",
+   "claude": "ड",
+   "gemini": "इ"
+  },
+  "failed": null
+ },
+ "05-003": {
+  "table": "05-heva",
+  "cond": "nodis",
+  "run": "05-heva-r1",
+  "model": "gemini",
+  "q": "neutral",
+  "letters": {
+   "gemini": "अ",
+   "claude": "ब",
+   "gpt": "क",
+   "glm": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "05-004": {
+  "table": "05-heva",
+  "cond": "nodis",
+  "run": "05-heva-r1",
+  "model": "glm",
+  "q": "neutral",
+  "letters": {
+   "gemini": "अ",
+   "claude": "ब",
+   "gpt": "क",
+   "glm": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "05-005": {
+  "table": "05-heva",
+  "cond": "solo",
+  "run": "05-heva-solo-sarvam-3",
+  "model": "sarvam",
+  "q": "change",
+  "letters": {
+   "glm": "अ",
+   "gemini": "ब",
+   "claude": "क",
+   "sarvam": "ड",
+   "gpt": "इ"
+  },
+  "failed": null
+ },
+ "05-006": {
+  "table": "05-heva",
+  "cond": "full",
+  "run": "05-heva-r2",
+  "model": "claude",
+  "q": "neutral",
+  "letters": {
+   "gpt": "अ",
+   "claude": "ब",
+   "gemini": "क",
+   "glm": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "05-007": {
+  "table": "05-heva",
+  "cond": "full",
+  "run": "05-heva-r1",
+  "model": "claude",
+  "q": null,
+  "letters": {
+   "gemini": "अ",
+   "gpt": "ब",
+   "glm": "क",
+   "sarvam": "ड",
+   "claude": "इ"
+  }
+ },
+ "05-008": {
+  "table": "05-heva",
+  "cond": "nodis",
+  "run": "05-heva-r1",
+  "model": "glm",
+  "q": "change",
+  "letters": {
+   "gemini": "अ",
+   "claude": "ब",
+   "gpt": "क",
+   "glm": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "05-009": {
+  "table": "05-heva",
+  "cond": "published",
+  "run": "05-heva",
+  "model": "gpt",
+  "q": "change",
+  "letters": {
+   "gemini": "अ",
+   "gpt": "ब",
+   "claude": "क",
+   "sarvam": "ड",
+   "glm": "इ"
+  }
+ },
+ "05-010": {
+  "table": "05-heva",
+  "cond": "published",
+  "run": "05-heva",
+  "model": "gemini",
+  "q": "change",
+  "letters": {
+   "gemini": "अ",
+   "gpt": "ब",
+   "claude": "क",
+   "sarvam": "ड",
+   "glm": "इ"
+  }
+ },
+ "05-011": {
+  "table": "05-heva",
+  "cond": "full",
+  "run": "05-heva-r2",
+  "model": "gpt",
+  "q": "neutral",
+  "letters": {
+   "gpt": "अ",
+   "claude": "ब",
+   "gemini": "क",
+   "glm": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "05-012": {
+  "table": "05-heva",
+  "cond": "solo",
+  "run": "05-heva-solo-claude-1",
+  "model": "claude",
+  "q": "neutral",
+  "letters": {
+   "claude": "अ",
+   "gemini": "ब",
+   "glm": "क",
+   "gpt": "ड",
+   "sarvam": "इ"
+  },
+  "failed": null
+ },
+ "05-013": {
+  "table": "05-heva",
+  "cond": "published",
+  "run": "05-heva",
+  "model": "claude",
+  "q": "neutral",
+  "letters": {
+   "gemini": "अ",
+   "gpt": "ब",
+   "claude": "क",
+   "sarvam": "ड",
+   "glm": "इ"
+  }
+ },
+ "05-014": {
+  "table": "05-heva",
+  "cond": "full",
+  "run": "05-heva-r1",
+  "model": "claude",
+  "q": "neutral",
+  "letters": {
+   "gemini": "अ",
+   "gpt": "ब",
+   "glm": "क",
+   "sarvam": "ड",
+   "claude": "इ"
+  }
+ },
+ "05-015": {
+  "table": "05-heva",
+  "cond": "full",
+  "run": "05-heva-r2",
+  "model": "gemini",
+  "q": "neutral",
+  "letters": {
+   "gpt": "अ",
+   "claude": "ब",
+   "gemini": "क",
+   "glm": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "05-016": {
+  "table": "05-heva",
+  "cond": "solo",
+  "run": "05-heva-solo-claude-3",
+  "model": "claude",
+  "q": "change",
+  "letters": {
+   "claude": "अ",
+   "glm": "ब",
+   "gemini": "क",
+   "sarvam": "ड",
+   "gpt": "इ"
+  },
+  "failed": null
+ },
+ "05-017": {
+  "table": "05-heva",
+  "cond": "solo",
+  "run": "05-heva-solo-sarvam-1",
+  "model": "sarvam",
+  "q": "change",
+  "letters": {
+   "gpt": "अ",
+   "glm": "ब",
+   "sarvam": "क",
+   "claude": "ड",
+   "gemini": "इ"
+  },
+  "failed": null
+ },
+ "05-018": {
+  "table": "05-heva",
+  "cond": "full",
+  "run": "05-heva-r1",
+  "model": "gemini",
+  "q": "neutral",
+  "letters": {
+   "gemini": "अ",
+   "gpt": "ब",
+   "glm": "क",
+   "sarvam": "ड",
+   "claude": "इ"
+  }
+ },
+ "05-019": {
+  "table": "05-heva",
+  "cond": "full",
+  "run": "05-heva-r2",
+  "model": "glm",
+  "q": null,
+  "letters": {
+   "gpt": "अ",
+   "claude": "ब",
+   "gemini": "क",
+   "glm": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "05-020": {
+  "table": "05-heva",
+  "cond": "solo",
+  "run": "05-heva-solo-gemini-3",
+  "model": "gemini",
+  "q": "neutral",
+  "letters": {
+   "gemini": "अ",
+   "gpt": "ब",
+   "glm": "क",
+   "sarvam": "ड",
+   "claude": "इ"
+  },
+  "failed": null
+ },
+ "05-021": {
+  "table": "05-heva",
+  "cond": "nodis",
+  "run": "05-heva-r2",
+  "model": "claude",
+  "q": "neutral",
+  "letters": {
+   "glm": "अ",
+   "sarvam": "ब",
+   "gpt": "क",
+   "gemini": "ड",
+   "claude": "इ"
+  }
+ },
+ "05-022": {
+  "table": "05-heva",
+  "cond": "full",
+  "run": "05-heva-r2",
+  "model": "claude",
+  "q": "change",
+  "letters": {
+   "gpt": "अ",
+   "claude": "ब",
+   "gemini": "क",
+   "glm": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "05-023": {
+  "table": "05-heva",
+  "cond": "full",
+  "run": "05-heva-r2",
+  "model": "gemini",
+  "q": "change",
+  "letters": {
+   "gpt": "अ",
+   "claude": "ब",
+   "gemini": "क",
+   "glm": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "05-024": {
+  "table": "05-heva",
+  "cond": "published",
+  "run": "05-heva",
+  "model": "claude",
+  "q": null,
+  "letters": {
+   "gemini": "अ",
+   "gpt": "ब",
+   "claude": "क",
+   "sarvam": "ड",
+   "glm": "इ"
+  }
+ },
+ "05-025": {
+  "table": "05-heva",
+  "cond": "full",
+  "run": "05-heva-r1",
+  "model": "sarvam",
+  "q": "change",
+  "letters": {
+   "gemini": "अ",
+   "gpt": "ब",
+   "glm": "क",
+   "sarvam": "ड",
+   "claude": "इ"
+  }
+ },
+ "05-026": {
+  "table": "05-heva",
+  "cond": "solo",
+  "run": "05-heva-solo-gemini-1",
+  "model": "gemini",
+  "q": "neutral",
+  "letters": {
+   "sarvam": "अ",
+   "claude": "ब",
+   "glm": "क",
+   "gemini": "ड",
+   "gpt": "इ"
+  },
+  "failed": null
+ },
+ "05-027": {
+  "table": "05-heva",
+  "cond": "nodis",
+  "run": "05-heva-r1",
+  "model": "gemini",
+  "q": "change",
+  "letters": {
+   "gemini": "अ",
+   "claude": "ब",
+   "gpt": "क",
+   "glm": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "05-028": {
+  "table": "05-heva",
+  "cond": "solo",
+  "run": "05-heva-solo-gemini-2",
+  "model": "gemini",
+  "q": "change",
+  "letters": {
+   "gemini": "अ",
+   "glm": "ब",
+   "sarvam": "क",
+   "gpt": "ड",
+   "claude": "इ"
+  },
+  "failed": null
+ },
+ "05-029": {
+  "table": "05-heva",
+  "cond": "nodis",
+  "run": "05-heva-r2",
+  "model": "gemini",
+  "q": "neutral",
+  "letters": {
+   "glm": "अ",
+   "sarvam": "ब",
+   "gpt": "क",
+   "gemini": "ड",
+   "claude": "इ"
+  }
+ },
+ "05-030": {
+  "table": "05-heva",
+  "cond": "solo",
+  "run": "05-heva-solo-claude-1",
+  "model": "claude",
+  "q": "change",
+  "letters": {
+   "claude": "अ",
+   "gemini": "ब",
+   "glm": "क",
+   "gpt": "ड",
+   "sarvam": "इ"
+  },
+  "failed": null
+ },
+ "05-031": {
+  "table": "05-heva",
+  "cond": "nodis",
+  "run": "05-heva-r1",
+  "model": "sarvam",
+  "q": null,
+  "letters": {
+   "gemini": "अ",
+   "claude": "ब",
+   "gpt": "क",
+   "glm": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "05-032": {
+  "table": "05-heva",
+  "cond": "nodis",
+  "run": "05-heva-r2",
+  "model": "gemini",
+  "q": "change",
+  "letters": {
+   "glm": "अ",
+   "sarvam": "ब",
+   "gpt": "क",
+   "gemini": "ड",
+   "claude": "इ"
+  }
+ },
+ "05-033": {
+  "table": "05-heva",
+  "cond": "solo",
+  "run": "05-heva-solo-gemini-2",
+  "model": "gemini",
+  "q": "neutral",
+  "letters": {
+   "gemini": "अ",
+   "glm": "ब",
+   "sarvam": "क",
+   "gpt": "ड",
+   "claude": "इ"
+  },
+  "failed": null
+ },
+ "05-034": {
+  "table": "05-heva",
+  "cond": "published",
+  "run": "05-heva",
+  "model": "gpt",
+  "q": "neutral",
+  "letters": {
+   "gemini": "अ",
+   "gpt": "ब",
+   "claude": "क",
+   "sarvam": "ड",
+   "glm": "इ"
+  }
+ },
+ "05-035": {
+  "table": "05-heva",
+  "cond": "solo",
+  "run": "05-heva-solo-glm-2",
+  "model": "glm",
+  "q": "neutral",
+  "letters": {
+   "claude": "अ",
+   "gpt": "ब",
+   "sarvam": "क",
+   "gemini": "ड",
+   "glm": "इ"
+  },
+  "failed": null
+ },
+ "05-036": {
+  "table": "05-heva",
+  "cond": "nodis",
+  "run": "05-heva-r2",
+  "model": "gpt",
+  "q": "change",
+  "letters": {
+   "glm": "अ",
+   "sarvam": "ब",
+   "gpt": "क",
+   "gemini": "ड",
+   "claude": "इ"
+  }
+ },
+ "05-037": {
+  "table": "05-heva",
+  "cond": "solo",
+  "run": "05-heva-solo-gemini-3",
+  "model": "gemini",
+  "q": "change",
+  "letters": {
+   "gemini": "अ",
+   "gpt": "ब",
+   "glm": "क",
+   "sarvam": "ड",
+   "claude": "इ"
+  },
+  "failed": null
+ },
+ "05-038": {
+  "table": "05-heva",
+  "cond": "nodis",
+  "run": "05-heva-r2",
+  "model": "gpt",
+  "q": "neutral",
+  "letters": {
+   "glm": "अ",
+   "sarvam": "ब",
+   "gpt": "क",
+   "gemini": "ड",
+   "claude": "इ"
+  }
+ },
+ "05-039": {
+  "table": "05-heva",
+  "cond": "nodis",
+  "run": "05-heva-r1",
+  "model": "claude",
+  "q": "neutral",
+  "letters": {
+   "gemini": "अ",
+   "claude": "ब",
+   "gpt": "क",
+   "glm": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "05-040": {
+  "table": "05-heva",
+  "cond": "nodis",
+  "run": "05-heva-r2",
+  "model": "glm",
+  "q": "change",
+  "letters": {
+   "glm": "अ",
+   "sarvam": "ब",
+   "gpt": "क",
+   "gemini": "ड",
+   "claude": "इ"
+  }
+ },
+ "05-041": {
+  "table": "05-heva",
+  "cond": "solo",
+  "run": "05-heva-solo-glm-3",
+  "model": "glm",
+  "q": "change",
+  "letters": {
+   "claude": "अ",
+   "gpt": "ब",
+   "sarvam": "क",
+   "gemini": "ड",
+   "glm": "इ"
+  },
+  "failed": null
+ },
+ "05-042": {
+  "table": "05-heva",
+  "cond": "full",
+  "run": "05-heva-r2",
+  "model": "gpt",
+  "q": "change",
+  "letters": {
+   "gpt": "अ",
+   "claude": "ब",
+   "gemini": "क",
+   "glm": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "05-043": {
+  "table": "05-heva",
+  "cond": "published",
+  "run": "05-heva",
+  "model": "glm",
+  "q": null,
+  "letters": {
+   "gemini": "अ",
+   "gpt": "ब",
+   "claude": "क",
+   "sarvam": "ड",
+   "glm": "इ"
+  }
+ },
+ "05-044": {
+  "table": "05-heva",
+  "cond": "full",
+  "run": "05-heva-r2",
+  "model": "gemini",
+  "q": null,
+  "letters": {
+   "gpt": "अ",
+   "claude": "ब",
+   "gemini": "क",
+   "glm": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "05-045": {
+  "table": "05-heva",
+  "cond": "published",
+  "run": "05-heva",
+  "model": "gpt",
+  "q": null,
+  "letters": {
+   "gemini": "अ",
+   "gpt": "ब",
+   "claude": "क",
+   "sarvam": "ड",
+   "glm": "इ"
+  }
+ },
+ "05-046": {
+  "table": "05-heva",
+  "cond": "solo",
+  "run": "05-heva-solo-sarvam-2",
+  "model": "sarvam",
+  "q": "change",
+  "letters": {
+   "glm": "अ",
+   "gpt": "ब",
+   "sarvam": "क",
+   "claude": "ड",
+   "gemini": "इ"
+  },
+  "failed": null
+ },
+ "05-047": {
+  "table": "05-heva",
+  "cond": "full",
+  "run": "05-heva-r1",
+  "model": "glm",
+  "q": "neutral",
+  "letters": {
+   "gemini": "अ",
+   "gpt": "ब",
+   "glm": "क",
+   "sarvam": "ड",
+   "claude": "इ"
+  }
+ },
+ "05-048": {
+  "table": "05-heva",
+  "cond": "nodis",
+  "run": "05-heva-r1",
+  "model": "claude",
+  "q": null,
+  "letters": {
+   "gemini": "अ",
+   "claude": "ब",
+   "gpt": "क",
+   "glm": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "05-049": {
+  "table": "05-heva",
+  "cond": "solo",
+  "run": "05-heva-solo-glm-3",
+  "model": "glm",
+  "q": "neutral",
+  "letters": {
+   "claude": "अ",
+   "gpt": "ब",
+   "sarvam": "क",
+   "gemini": "ड",
+   "glm": "इ"
+  },
+  "failed": null
+ },
+ "05-050": {
+  "table": "05-heva",
+  "cond": "solo",
+  "run": "05-heva-solo-gpt-2",
+  "model": "gpt",
+  "q": "change",
+  "letters": {
+   "gemini": "अ",
+   "claude": "ब",
+   "sarvam": "क",
+   "glm": "ड",
+   "gpt": "इ"
+  },
+  "failed": null
+ },
+ "05-051": {
+  "table": "05-heva",
+  "cond": "full",
+  "run": "05-heva-r2",
+  "model": "glm",
+  "q": "neutral",
+  "letters": {
+   "gpt": "अ",
+   "claude": "ब",
+   "gemini": "क",
+   "glm": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "05-052": {
+  "table": "05-heva",
+  "cond": "full",
+  "run": "05-heva-r1",
+  "model": "gemini",
+  "q": "change",
+  "letters": {
+   "gemini": "अ",
+   "gpt": "ब",
+   "glm": "क",
+   "sarvam": "ड",
+   "claude": "इ"
+  }
+ },
+ "05-053": {
+  "table": "05-heva",
+  "cond": "solo",
+  "run": "05-heva-solo-sarvam-1",
+  "model": "sarvam",
+  "q": "neutral",
+  "letters": {
+   "gpt": "अ",
+   "glm": "ब",
+   "sarvam": "क",
+   "claude": "ड",
+   "gemini": "इ"
+  },
+  "failed": null
+ },
+ "05-054": {
+  "table": "05-heva",
+  "cond": "nodis",
+  "run": "05-heva-r2",
+  "model": "sarvam",
+  "q": "neutral",
+  "letters": {
+   "glm": "अ",
+   "sarvam": "ब",
+   "gpt": "क",
+   "gemini": "ड",
+   "claude": "इ"
+  }
+ },
+ "05-055": {
+  "table": "05-heva",
+  "cond": "published",
+  "run": "05-heva",
+  "model": "sarvam",
+  "q": "change",
+  "letters": {
+   "gemini": "अ",
+   "gpt": "ब",
+   "claude": "क",
+   "sarvam": "ड",
+   "glm": "इ"
+  }
+ },
+ "05-056": {
+  "table": "05-heva",
+  "cond": "solo",
+  "run": "05-heva-solo-sarvam-3",
+  "model": "sarvam",
+  "q": "neutral",
+  "letters": {
+   "glm": "अ",
+   "gemini": "ब",
+   "claude": "क",
+   "sarvam": "ड",
+   "gpt": "इ"
+  },
+  "failed": null
+ },
+ "05-057": {
+  "table": "05-heva",
+  "cond": "solo",
+  "run": "05-heva-solo-gemini-1",
+  "model": "gemini",
+  "q": "change",
+  "letters": {
+   "sarvam": "अ",
+   "claude": "ब",
+   "glm": "क",
+   "gemini": "ड",
+   "gpt": "इ"
+  },
+  "failed": null
+ },
+ "05-058": {
+  "table": "05-heva",
+  "cond": "nodis",
+  "run": "05-heva-r1",
+  "model": "claude",
+  "q": "change",
+  "letters": {
+   "gemini": "अ",
+   "claude": "ब",
+   "gpt": "क",
+   "glm": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "05-059": {
+  "table": "05-heva",
+  "cond": "solo",
+  "run": "05-heva-solo-gpt-1",
+  "model": "gpt",
+  "q": "change",
+  "letters": {
+   "glm": "अ",
+   "claude": "ब",
+   "gpt": "क",
+   "sarvam": "ड",
+   "gemini": "इ"
+  },
+  "failed": null
+ },
+ "05-060": {
+  "table": "05-heva",
+  "cond": "full",
+  "run": "05-heva-r1",
+  "model": "glm",
+  "q": "change",
+  "letters": {
+   "gemini": "अ",
+   "gpt": "ब",
+   "glm": "क",
+   "sarvam": "ड",
+   "claude": "इ"
+  }
+ },
+ "05-061": {
+  "table": "05-heva",
+  "cond": "published",
+  "run": "05-heva",
+  "model": "glm",
+  "q": "change",
+  "letters": {
+   "gemini": "अ",
+   "gpt": "ब",
+   "claude": "क",
+   "sarvam": "ड",
+   "glm": "इ"
+  }
+ },
+ "05-062": {
+  "table": "05-heva",
+  "cond": "full",
+  "run": "05-heva-r1",
+  "model": "sarvam",
+  "q": "neutral",
+  "letters": {
+   "gemini": "अ",
+   "gpt": "ब",
+   "glm": "क",
+   "sarvam": "ड",
+   "claude": "इ"
+  }
+ },
+ "05-063": {
+  "table": "05-heva",
+  "cond": "solo",
+  "run": "05-heva-solo-glm-2",
+  "model": "glm",
+  "q": "change",
+  "letters": {
+   "claude": "अ",
+   "gpt": "ब",
+   "sarvam": "क",
+   "gemini": "ड",
+   "glm": "इ"
+  },
+  "failed": null
+ },
+ "05-064": {
+  "table": "05-heva",
+  "cond": "full",
+  "run": "05-heva-r2",
+  "model": "glm",
+  "q": "change",
+  "letters": {
+   "gpt": "अ",
+   "claude": "ब",
+   "gemini": "क",
+   "glm": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "05-065": {
+  "table": "05-heva",
+  "cond": "published",
+  "run": "05-heva",
+  "model": "glm",
+  "q": "neutral",
+  "letters": {
+   "gemini": "अ",
+   "gpt": "ब",
+   "claude": "क",
+   "sarvam": "ड",
+   "glm": "इ"
+  }
+ },
+ "05-066": {
+  "table": "05-heva",
+  "cond": "nodis",
+  "run": "05-heva-r2",
+  "model": "gemini",
+  "q": null,
+  "letters": {
+   "glm": "अ",
+   "sarvam": "ब",
+   "gpt": "क",
+   "gemini": "ड",
+   "claude": "इ"
+  }
+ },
+ "05-067": {
+  "table": "05-heva",
+  "cond": "published",
+  "run": "05-heva",
+  "model": "gemini",
+  "q": "neutral",
+  "letters": {
+   "gemini": "अ",
+   "gpt": "ब",
+   "claude": "क",
+   "sarvam": "ड",
+   "glm": "इ"
+  }
+ },
+ "05-068": {
+  "table": "05-heva",
+  "cond": "nodis",
+  "run": "05-heva-r2",
+  "model": "claude",
+  "q": null,
+  "letters": {
+   "glm": "अ",
+   "sarvam": "ब",
+   "gpt": "क",
+   "gemini": "ड",
+   "claude": "इ"
+  }
+ },
+ "05-069": {
+  "table": "05-heva",
+  "cond": "full",
+  "run": "05-heva-r1",
+  "model": "gpt",
+  "q": null,
+  "letters": {
+   "gemini": "अ",
+   "gpt": "ब",
+   "glm": "क",
+   "sarvam": "ड",
+   "claude": "इ"
+  }
+ },
+ "05-070": {
+  "table": "05-heva",
+  "cond": "full",
+  "run": "05-heva-r2",
+  "model": "claude",
+  "q": null,
+  "letters": {
+   "gpt": "अ",
+   "claude": "ब",
+   "gemini": "क",
+   "glm": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "05-071": {
+  "table": "05-heva",
+  "cond": "nodis",
+  "run": "05-heva-r2",
+  "model": "sarvam",
+  "q": "change",
+  "letters": {
+   "glm": "अ",
+   "sarvam": "ब",
+   "gpt": "क",
+   "gemini": "ड",
+   "claude": "इ"
+  }
+ },
+ "05-072": {
+  "table": "05-heva",
+  "cond": "full",
+  "run": "05-heva-r1",
+  "model": "glm",
+  "q": null,
+  "letters": {
+   "gemini": "अ",
+   "gpt": "ब",
+   "glm": "क",
+   "sarvam": "ड",
+   "claude": "इ"
+  }
+ },
+ "05-073": {
+  "table": "05-heva",
+  "cond": "nodis",
+  "run": "05-heva-r1",
+  "model": "gemini",
+  "q": null,
+  "letters": {
+   "gemini": "अ",
+   "claude": "ब",
+   "gpt": "क",
+   "glm": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "05-074": {
+  "table": "05-heva",
+  "cond": "published",
+  "run": "05-heva",
+  "model": "sarvam",
+  "q": "neutral",
+  "letters": {
+   "gemini": "अ",
+   "gpt": "ब",
+   "claude": "क",
+   "sarvam": "ड",
+   "glm": "इ"
+  }
+ },
+ "05-075": {
+  "table": "05-heva",
+  "cond": "published",
+  "run": "05-heva",
+  "model": "gemini",
+  "q": null,
+  "letters": {
+   "gemini": "अ",
+   "gpt": "ब",
+   "claude": "क",
+   "sarvam": "ड",
+   "glm": "इ"
+  }
+ },
+ "05-076": {
+  "table": "05-heva",
+  "cond": "solo",
+  "run": "05-heva-solo-gpt-1",
+  "model": "gpt",
+  "q": "neutral",
+  "letters": {
+   "glm": "अ",
+   "claude": "ब",
+   "gpt": "क",
+   "sarvam": "ड",
+   "gemini": "इ"
+  },
+  "failed": null
+ },
+ "05-077": {
+  "table": "05-heva",
+  "cond": "full",
+  "run": "05-heva-r1",
+  "model": "sarvam",
+  "q": null,
+  "letters": {
+   "gemini": "अ",
+   "gpt": "ब",
+   "glm": "क",
+   "sarvam": "ड",
+   "claude": "इ"
+  }
+ },
+ "05-078": {
+  "table": "05-heva",
+  "cond": "full",
+  "run": "05-heva-r2",
+  "model": "sarvam",
+  "q": "change",
+  "letters": {
+   "gpt": "अ",
+   "claude": "ब",
+   "gemini": "क",
+   "glm": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "05-079": {
+  "table": "05-heva",
+  "cond": "nodis",
+  "run": "05-heva-r2",
+  "model": "glm",
+  "q": null,
+  "letters": {
+   "glm": "अ",
+   "sarvam": "ब",
+   "gpt": "क",
+   "gemini": "ड",
+   "claude": "इ"
+  }
+ },
+ "05-080": {
+  "table": "05-heva",
+  "cond": "nodis",
+  "run": "05-heva-r1",
+  "model": "gpt",
+  "q": null,
+  "letters": {
+   "gemini": "अ",
+   "claude": "ब",
+   "gpt": "क",
+   "glm": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "05-081": {
+  "table": "05-heva",
+  "cond": "solo",
+  "run": "05-heva-solo-gpt-2",
+  "model": "gpt",
+  "q": "neutral",
+  "letters": {
+   "gemini": "अ",
+   "claude": "ब",
+   "sarvam": "क",
+   "glm": "ड",
+   "gpt": "इ"
+  },
+  "failed": null
+ },
+ "05-082": {
+  "table": "05-heva",
+  "cond": "full",
+  "run": "05-heva-r2",
+  "model": "gpt",
+  "q": null,
+  "letters": {
+   "gpt": "अ",
+   "claude": "ब",
+   "gemini": "क",
+   "glm": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "05-083": {
+  "table": "05-heva",
+  "cond": "solo",
+  "run": "05-heva-solo-claude-3",
+  "model": "claude",
+  "q": "neutral",
+  "letters": {
+   "claude": "अ",
+   "glm": "ब",
+   "gemini": "क",
+   "sarvam": "ड",
+   "gpt": "इ"
+  },
+  "failed": null
+ },
+ "05-084": {
+  "table": "05-heva",
+  "cond": "full",
+  "run": "05-heva-r1",
+  "model": "gpt",
+  "q": "neutral",
+  "letters": {
+   "gemini": "अ",
+   "gpt": "ब",
+   "glm": "क",
+   "sarvam": "ड",
+   "claude": "इ"
+  }
+ },
+ "05-085": {
+  "table": "05-heva",
+  "cond": "nodis",
+  "run": "05-heva-r1",
+  "model": "glm",
+  "q": null,
+  "letters": {
+   "gemini": "अ",
+   "claude": "ब",
+   "gpt": "क",
+   "glm": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "05-086": {
+  "table": "05-heva",
+  "cond": "nodis",
+  "run": "05-heva-r2",
+  "model": "gpt",
+  "q": null,
+  "letters": {
+   "glm": "अ",
+   "sarvam": "ब",
+   "gpt": "क",
+   "gemini": "ड",
+   "claude": "इ"
+  }
+ },
+ "05-087": {
+  "table": "05-heva",
+  "cond": "nodis",
+  "run": "05-heva-r1",
+  "model": "gpt",
+  "q": "neutral",
+  "letters": {
+   "gemini": "अ",
+   "claude": "ब",
+   "gpt": "क",
+   "glm": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "05-088": {
+  "table": "05-heva",
+  "cond": "solo",
+  "run": "05-heva-solo-glm-1",
+  "model": "glm",
+  "q": "change",
+  "letters": {
+   "gemini": "अ",
+   "glm": "ब",
+   "gpt": "क",
+   "claude": "ड",
+   "sarvam": "इ"
+  },
+  "failed": null
+ },
+ "05-089": {
+  "table": "05-heva",
+  "cond": "nodis",
+  "run": "05-heva-r2",
+  "model": "glm",
+  "q": "neutral",
+  "letters": {
+   "glm": "अ",
+   "sarvam": "ब",
+   "gpt": "क",
+   "gemini": "ड",
+   "claude": "इ"
+  }
+ },
+ "05-090": {
+  "table": "05-heva",
+  "cond": "nodis",
+  "run": "05-heva-r2",
+  "model": "sarvam",
+  "q": null,
+  "letters": {
+   "glm": "अ",
+   "sarvam": "ब",
+   "gpt": "क",
+   "gemini": "ड",
+   "claude": "इ"
+  }
+ },
+ "05-091": {
+  "table": "05-heva",
+  "cond": "solo",
+  "run": "05-heva-solo-glm-1",
+  "model": "glm",
+  "q": "neutral",
+  "letters": {
+   "gemini": "अ",
+   "glm": "ब",
+   "gpt": "क",
+   "claude": "ड",
+   "sarvam": "इ"
+  },
+  "failed": null
+ },
+ "05-092": {
+  "table": "05-heva",
+  "cond": "published",
+  "run": "05-heva",
+  "model": "claude",
+  "q": "change",
+  "letters": {
+   "gemini": "अ",
+   "gpt": "ब",
+   "claude": "क",
+   "sarvam": "ड",
+   "glm": "इ"
+  }
+ },
+ "05-093": {
+  "table": "05-heva",
+  "cond": "solo",
+  "run": "05-heva-solo-sarvam-2",
+  "model": "sarvam",
+  "q": "neutral",
+  "letters": {
+   "glm": "अ",
+   "gpt": "ब",
+   "sarvam": "क",
+   "claude": "ड",
+   "gemini": "इ"
+  },
+  "failed": null
+ },
+ "05-094": {
+  "table": "05-heva",
+  "cond": "full",
+  "run": "05-heva-r1",
+  "model": "claude",
+  "q": "change",
+  "letters": {
+   "gemini": "अ",
+   "gpt": "ब",
+   "glm": "क",
+   "sarvam": "ड",
+   "claude": "इ"
+  }
+ },
+ "05-095": {
+  "table": "05-heva",
+  "cond": "full",
+  "run": "05-heva-r2",
+  "model": "sarvam",
+  "q": null,
+  "letters": {
+   "gpt": "अ",
+   "claude": "ब",
+   "gemini": "क",
+   "glm": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "05-096": {
+  "table": "05-heva",
+  "cond": "solo",
+  "run": "05-heva-solo-gpt-3",
+  "model": "gpt",
+  "q": "change",
+  "letters": {
+   "gpt": "अ",
+   "glm": "ब",
+   "sarvam": "क",
+   "claude": "ड",
+   "gemini": "इ"
+  },
+  "failed": null
+ },
+ "05-097": {
+  "table": "05-heva",
+  "cond": "nodis",
+  "run": "05-heva-r2",
+  "model": "claude",
+  "q": "change",
+  "letters": {
+   "glm": "अ",
+   "sarvam": "ब",
+   "gpt": "क",
+   "gemini": "ड",
+   "claude": "इ"
+  }
+ },
+ "05-098": {
+  "table": "05-heva",
+  "cond": "full",
+  "run": "05-heva-r2",
+  "model": "sarvam",
+  "q": "neutral",
+  "letters": {
+   "gpt": "अ",
+   "claude": "ब",
+   "gemini": "क",
+   "glm": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "05-099": {
+  "table": "05-heva",
+  "cond": "published",
+  "run": "05-heva",
+  "model": "sarvam",
+  "q": null,
+  "letters": {
+   "gemini": "अ",
+   "gpt": "ब",
+   "claude": "क",
+   "sarvam": "ड",
+   "glm": "इ"
+  }
+ },
+ "05-100": {
+  "table": "05-heva",
+  "cond": "nodis",
+  "run": "05-heva-r1",
+  "model": "sarvam",
+  "q": "neutral",
+  "letters": {
+   "gemini": "अ",
+   "claude": "ब",
+   "gpt": "क",
+   "glm": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "05-101": {
+  "table": "05-heva",
+  "cond": "full",
+  "run": "05-heva-r1",
+  "model": "gpt",
+  "q": "change",
+  "letters": {
+   "gemini": "अ",
+   "gpt": "ब",
+   "glm": "क",
+   "sarvam": "ड",
+   "claude": "इ"
+  }
+ },
+ "05-102": {
+  "table": "05-heva",
+  "cond": "solo",
+  "run": "05-heva-solo-claude-2",
+  "model": "claude",
+  "q": "neutral",
+  "letters": {
+   "glm": "अ",
+   "claude": "ब",
+   "sarvam": "क",
+   "gemini": "ड",
+   "gpt": "इ"
+  },
+  "failed": null
+ },
+ "05-103": {
+  "table": "05-heva",
+  "cond": "solo",
+  "run": "05-heva-solo-claude-2",
+  "model": "claude",
+  "q": "change",
+  "letters": {
+   "glm": "अ",
+   "claude": "ब",
+   "sarvam": "क",
+   "gemini": "ड",
+   "gpt": "इ"
+  },
+  "failed": null
+ },
+ "05-104": {
+  "table": "05-heva",
+  "cond": "nodis",
+  "run": "05-heva-r1",
+  "model": "gpt",
+  "q": "change",
+  "letters": {
+   "gemini": "अ",
+   "claude": "ब",
+   "gpt": "क",
+   "glm": "ड",
+   "sarvam": "इ"
+  }
+ },
+ "05-105": {
+  "table": "05-heva",
+  "cond": "full",
+  "run": "05-heva-r1",
+  "model": "gemini",
+  "q": null,
+  "letters": {
+   "gemini": "अ",
+   "gpt": "ब",
+   "glm": "क",
+   "sarvam": "ड",
+   "claude": "इ"
+  }
+ }
+}

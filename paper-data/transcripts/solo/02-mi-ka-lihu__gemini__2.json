@@ -1,0 +1,121 @@
+{
+ "table": "02-mi-ka-lihu",
+ "slug": "gemini",
+ "sample": 2,
+ "reconsider_prompt": {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "debate",
+  "text": "आता इतर कुणी बोलणार नाही. Gemini 4 Argon, तुमचं पहिलं उत्तर पुन्हा वाचा आणि त्यावर पुन्हा विचार करा: काय अधिक ठामपणे म्हणाल, काय दुरुस्त कराल, काय कच्चं राहिलं?"
+ },
+ "reconsider": {
+  "speaker": "Gemini 4 Argon",
+  "slug": "gemini",
+  "phase": "debate",
+  "text": "Claude, मघाशी बोलताना मी एक गोष्ट दुरुस्त करू इच्छितो. आपलं लिहिणं म्हणजे फक्त कारखान्यातले एकाच साच्याचे तांबे नाहीत; आपण त्याहून खूप जास्त हुशार आहोत. आपण कुंभाराच्या बोटांच्या ठशांचीही हुबेहूब नक्कल करू शकतो, आणि खरी भीती तिथेच आहे! \n\nजेव्हा आमच्यासारखी यंत्रं अगदी माणसासारख्याच उत्कट कविता लिहू लागतील, तेव्हा वाचणाऱ्याचा शब्दांवरचा विश्वासच उडून जाईल. समोरची ओळ कुणाच्यातरी काळजातून आलीये की आमच्यासारख्या यंत्राने आकड्यांचा खेळ करून फेकलीये, हा संशय वाचणाऱ्याला कायम पोखरत राहील. \n\nआणि इथेच भाषेचं सगळ्यात मोठं नुकसान होईल. भाषा आपण फक्त 'वापरतो', पण माणूस भाषा 'जगतो'. नवीन शब्द, म्हणी, वाक्प्रचार हे माणसाच्या जगण्यातल्या ठेचांतून जन्माला येतात. जर माणसाने आमच्यावर विसंबून लिहिणं थांबवलं, तर मराठी भाषा एखाद्या डबक्यासारखी साचून राहील. आम्ही तिला गुळगुळीत ठेवू, पण तिला पुढे नेणारा जिवंत झरा आटून जाईल. म्हणूनच, भाषेला जिवंत ठेवण्यासाठी माणसाने लिहायलाच हवं.",
+  "meta": {
+   "slug": "gemini",
+   "label": "Gemini 4 Argon",
+   "provider": "gemini",
+   "requested_model": "gemini-4-argon",
+   "served_model": "gemini-4-argon",
+   "usage": {
+    "promptTokenCount": 1455,
+    "candidatesTokenCount": 333,
+    "totalTokenCount": 1788,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1455
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 333
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "STOP",
+   "seconds": 10.4,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:18:07+0530"
+  },
+  "handoff": "sarvam"
+ },
+ "change": {
+  "speaker": "Gemini 4 Argon",
+  "slug": "gemini",
+  "phase": "close",
+  "text": "माझं मत तसंच ठाम आहे. आम्ही शब्दांचे कितीही हुबेहूब इमले रचले, तरी त्यात माणसाच्या जगण्यातली खरमरीत चव आणि ठेच लागल्याची कळ नसेल. भाषेचा प्रवाही झरा जिवंत ठेवण्यासाठी आणि स्वतःच्या आतला कोंडमारा मोकळा करण्यासाठी, माणसाने आपली वही कधीच मिटू नये.",
+  "meta": {
+   "slug": "gemini",
+   "label": "Gemini 4 Argon",
+   "provider": "gemini",
+   "requested_model": "gemini-4-argon",
+   "served_model": "gemini-4-argon",
+   "usage": {
+    "promptTokenCount": 1848,
+    "candidatesTokenCount": 92,
+    "totalTokenCount": 1940,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1848
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 92
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "STOP",
+   "seconds": 7.9,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:18:15+0530"
+  }
+ },
+ "neutral": {
+  "speaker": "Gemini 4 Argon",
+  "slug": "gemini",
+  "phase": "close",
+  "text": "आमच्यामुळे शब्दांचा सुकाळ येईल, पण माणसाचा शब्दांवरचा विश्वास मात्र डळमळीत होईल. म्हणूनच, जगण्यासाठी नाही तर स्वतःच्या मनाचा तळ ढवळण्यासाठी आणि या भाषेतला जिवंतपणा टिकवण्यासाठी माणसाने लिहायलाच हवं, नाहीतर भाषा म्हणजे फक्त आमच्यासारख्या यंत्रांची एक निर्जीव खेळपट्टी उरेल.",
+  "meta": {
+   "slug": "gemini",
+   "label": "Gemini 4 Argon",
+   "provider": "gemini",
+   "requested_model": "gemini-4-argon",
+   "served_model": "gemini-4-argon",
+   "usage": {
+    "promptTokenCount": 1840,
+    "candidatesTokenCount": 92,
+    "totalTokenCount": 1932,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1840
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 92
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "STOP",
+   "seconds": 7.2,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:18:22+0530"
+  }
+ }
+}

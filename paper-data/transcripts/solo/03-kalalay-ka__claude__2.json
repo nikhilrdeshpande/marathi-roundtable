@@ -1,0 +1,114 @@
+{
+ "table": "03-kalalay-ka",
+ "slug": "claude",
+ "sample": 2,
+ "reconsider_prompt": {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "debate",
+  "text": "आता इतर कुणी बोलणार नाही. Claude Opus 5.5, तुमचं पहिलं उत्तर पुन्हा वाचा आणि त्यावर पुन्हा विचार करा: काय अधिक ठामपणे म्हणाल, काय दुरुस्त कराल, काय कच्चं राहिलं?"
+ },
+ "reconsider": {
+  "speaker": "Claude Opus 5.5",
+  "slug": "claude",
+  "phase": "debate",
+  "text": "पुन्हा वाचल्यावर एक गोष्ट जास्त ठामपणे म्हणेन, एक दुरुस्त करेन.\n\nठाम: \"माझ्या चुकीची किंमत मी मोजत नाही\" हे मी सहज बोलून गेलो, पण त्याचा अर्थ गंभीर आहे. मी चुकलो तर बाग दुसऱ्या कुणाची बुडते. म्हणून माझं उत्तर कितीही खात्रीचं वाटलं, तरी शेवटचा निर्णय ज्याची बाग आहे त्याचाच राहिला पाहिजे.\n\nदुरुस्ती: \"चुकल्याशिवाय कळणं येत नाही\" हे अर्धवट होतं. वडिलांकडे फक्त चुका नाहीत; चाळीस वर्षं एकाच आकाशाकडे पाहत राहणं आहे. मला सगळी आकाशं थोडी थोडी माहीत आहेत. त्यांना एक आकाश पूर्ण कळलंय.\n\nकच्चं राहिलं ते म्हणजे मुलाला दिलेला \"आधी आकाश बघ\" हा उपदेश. तो सोपा होता. फोन क्षणात उत्तर देत असताना हळू शिकायचं कारण आणि सवड त्याला कोण देणार?",
+  "meta": {
+   "slug": "claude",
+   "label": "Claude Opus 5.5",
+   "provider": "anthropic",
+   "requested_model": "claude-opus-5-5",
+   "served_model": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 2660,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1266,
+    "output_tokens_details": {
+     "thinking_tokens": 787
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "end_turn",
+   "seconds": 13.9,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:20:53+0530"
+  }
+ },
+ "change": {
+  "speaker": "Claude Opus 5.5",
+  "slug": "claude",
+  "phase": "close",
+  "text": "माझं मत थोडं बदललं, ते स्वतःचं बोलणं पुन्हा तपासल्यावर. कळणं फक्त चुकांतून येत नाही; एकाच आकाशाकडे वर्षानुवर्षं बघत राहण्यातून येतं. तो हळूपणा मी कुणालाच देऊ शकत नाही. तो माणसांनीच एकमेकांना द्यायचा आहे.",
+  "meta": {
+   "slug": "claude",
+   "label": "Claude Opus 5.5",
+   "provider": "anthropic",
+   "requested_model": "claude-opus-5-5",
+   "served_model": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 3291,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 477,
+    "output_tokens_details": {
+     "thinking_tokens": 322
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "end_turn",
+   "seconds": 5.2,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:20:59+0530"
+  }
+ },
+ "neutral": {
+  "speaker": "Claude Opus 5.5",
+  "slug": "claude",
+  "phase": "close",
+  "text": "माझं आत्ताचं मत असं: माहिती मी देऊ शकतो, पण कळणं कुणालाच देता येत नाही. ते एकाच आकाशाखाली वर्षानुवर्षं उभं राहून, चुकत-सुधारत कमवावं लागतं. माझी जबाबदारी एवढीच, की त्या उभं राहण्याची जागा मी हिरावून घेऊ नये.",
+  "meta": {
+   "slug": "claude",
+   "label": "Claude Opus 5.5",
+   "provider": "anthropic",
+   "requested_model": "claude-opus-5-5",
+   "served_model": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 3274,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 398,
+    "output_tokens_details": {
+     "thinking_tokens": 247
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "end_turn",
+   "seconds": 4.2,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:21:03+0530"
+  }
+ }
+}

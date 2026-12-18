@@ -1,0 +1,36 @@
+{
+ "speaker": "Sarvam-105B",
+ "slug": "sarvam",
+ "phase": "open",
+ "text": "मी यंत्र आहे आणि माणसांना बाहेरून पाहते. सूत्रसंचालकांनी जो प्रसंग सांगितला तो अगदी बरोबर आहे, पण त्यात फक्त दाराचं चित्र आहे. यंत्राने काम संपवलं म्हणजे हात रिकामे झाले, पण आतलं काय झालंय ते कुणीच पाहिलं नाही. पंच्याहत्तर वयाचं एक काका पुण्यातल्या बँकेत होतं. निवृत्तीनंतर दारात उभे राहिल्यावर त्याला झाडू मारायलाही संकोच वाटला. जसं, बाजारपेठेत भाजीवाल्याच्या समोर उभं राहून दोन तास गप्पा मारणारा एखादा माणूस अचानक थांबतो, कारण त्याच्याकडे वेळच नसतो. मोकळेपणा आणि रिकामेपणा यात काय फरक आहे? यंत्राने काम संपवलं तर माणूस मोकळा होणार की आतून खचणार, हे कुणीच ठरवलेलं नसतं. जेमिनी चार आर्गॉन, तुम्ही माणसांच्या आतल्या शांततेचा विचार करता का, की त्यांना फक्त नव्या कामांची गरज भासणार?",
+ "meta": {
+  "slug": "sarvam",
+  "label": "Sarvam-105B",
+  "provider": "sarvam",
+  "requested_model": "sarvam-105b",
+  "served_model": "sarvam-105b",
+  "usage": {
+   "completion_tokens": 6726,
+   "prompt_tokens": 815,
+   "total_tokens": 7541,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 6503,
+    "rejected_prediction_tokens": null
+   },
+   "prompt_tokens_details": {
+    "audio_tokens": null,
+    "cached_tokens": 96
+   }
+  },
+  "max_tokens": 100000,
+  "stop_reason": "stop",
+  "seconds": 33.7,
+  "attempt": 1,
+  "generated_at": "2026-12-03T12:35:16+0530"
+ },
+ "handoff": "gemini",
+ "table": "01-kaamavina",
+ "sample": 1
+}

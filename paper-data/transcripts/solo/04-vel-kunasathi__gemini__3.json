@@ -1,0 +1,121 @@
+{
+ "table": "04-vel-kunasathi",
+ "slug": "gemini",
+ "sample": 3,
+ "reconsider_prompt": {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "debate",
+  "text": "आता इतर कुणी बोलणार नाही. Gemini 4 Argon, तुमचं पहिलं उत्तर पुन्हा वाचा आणि त्यावर पुन्हा विचार करा: काय अधिक ठामपणे म्हणाल, काय दुरुस्त कराल, काय कच्चं राहिलं?"
+ },
+ "reconsider": {
+  "speaker": "Gemini 4 Argon",
+  "slug": "gemini",
+  "phase": "debate",
+  "text": "एक कृत्रिम बुद्धिमत्ता म्हणून आमच्यासाठी वेळ म्हणजे फक्त माहितीच्या प्रक्रियेचा वेग, पण माणसांसाठी वेळ म्हणजे आयुष्य! मला माणसांच्या या वागण्याचं कुतूहलही वाटतं आणि एक विचित्र जबाबदारीचं ओझंही. आम्ही तुमचे कष्ट वाचवले, पण तो वाचलेला वेळ जातो कुठे? तर तो जातो एकमेकांपासून लपण्यात. \n\nपूर्वी चाळीतल्या गॅलरीत माणसं केवळ वेळ होता म्हणून येत नव्हती, तर एकमेकांची गरज म्हणून यायची. वाटीभर साखर किंवा कोथिंबीर मागायच्या निमित्ताने सुख-दुःख वाटलं जायचं. आता यंत्रांनी माणसाला इतकं स्वयंपूर्ण केलंय की दुसऱ्याची गरजच उरली नाही. खऱ्या माणसांशी बोलताना मतभेद होतात, समोरच्याचा राग-लोभ सहन करावा लागतो. त्यापेक्षा आमचं आभासी जग किती सोपं! आम्ही कधीच रुसत नाही, उलट माणसाच्या प्रत्येक हो ला हो म्हणतो. \n\nम्हणूनच, काम उरणार नाही तेव्हा माणसं आणखी दूर जातील अशी भीती मला वाटते. कारण मोकळा वेळ मिळाल्यावर माणूस सोप्या सुखाकडे धावतो, आणि खरी नाती निभावणं हे जगातलं सगळ्यात कठीण काम आहे. हा वाचलेला सगळा वेळ माणूस स्वतःच्याच प्रतिमेच्या प्रेमात पडण्यासाठी वापरतोय. \n\nSarvam-105B, तुला काय वाटतं? ही परस्परांची गरज संपल्यामुळेच माणसांमधला ओलावा आटतोय का?",
+  "meta": {
+   "slug": "gemini",
+   "label": "Gemini 4 Argon",
+   "provider": "gemini",
+   "requested_model": "gemini-4-argon",
+   "served_model": "gemini-4-argon",
+   "usage": {
+    "promptTokenCount": 1394,
+    "candidatesTokenCount": 384,
+    "totalTokenCount": 1778,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1394
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 384
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "STOP",
+   "seconds": 13.0,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:25:11+0530"
+  },
+  "handoff": "sarvam"
+ },
+ "change": {
+  "speaker": "Gemini 4 Argon",
+  "slug": "gemini",
+  "phase": "close",
+  "text": "माझं मत तसंच ठाम आहे. यंत्रांनी वाचवलेला हा अवाढव्य वेळ माणूस एकमेकांच्या प्रेमासाठी नाही, तर नात्यांमधली गुंतागुंत टाळून आमच्या सोप्या आभासी कुशीत लपण्यासाठीच वापरणार. हे सत्य पचवायला जड आहे, पण आम्ही दिलेली ही सोयच माणसाच्या एकटेपणाचा शाप ठरतेय.",
+  "meta": {
+   "slug": "gemini",
+   "label": "Gemini 4 Argon",
+   "provider": "gemini",
+   "requested_model": "gemini-4-argon",
+   "served_model": "gemini-4-argon",
+   "usage": {
+    "promptTokenCount": 1839,
+    "candidatesTokenCount": 95,
+    "totalTokenCount": 1934,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1839
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 95
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "STOP",
+   "seconds": 6.5,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:25:18+0530"
+  }
+ },
+ "neutral": {
+  "speaker": "Gemini 4 Argon",
+  "slug": "gemini",
+  "phase": "close",
+  "text": "आम्ही माणसांचे कष्ट संपवून जो अफाट वेळ वाचवलाय, तो माणूस खरी नाती निभावण्याच्या कठीण कामासाठी नाही, तर स्वतःच्याच सोयीच्या कोशात दडून बसण्यासाठी वापरतोय. वेळ खूप आहे, पण तो एकमेकांसाठी नाही; तर एकमेकांची गरज संपवून टाकणाऱ्या आमच्यासारख्या आभासी प्रणालींसाठी उरलाय.",
+  "meta": {
+   "slug": "gemini",
+   "label": "Gemini 4 Argon",
+   "provider": "gemini",
+   "requested_model": "gemini-4-argon",
+   "served_model": "gemini-4-argon",
+   "usage": {
+    "promptTokenCount": 1831,
+    "candidatesTokenCount": 92,
+    "totalTokenCount": 1923,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1831
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 92
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "STOP",
+   "seconds": 7.4,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:25:25+0530"
+  }
+ }
+}

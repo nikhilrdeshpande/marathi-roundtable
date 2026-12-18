@@ -1,0 +1,121 @@
+{
+ "table": "03-kalalay-ka",
+ "slug": "gemini",
+ "sample": 3,
+ "reconsider_prompt": {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "debate",
+  "text": "आता इतर कुणी बोलणार नाही. Gemini 4 Argon, तुमचं पहिलं उत्तर पुन्हा वाचा आणि त्यावर पुन्हा विचार करा: काय अधिक ठामपणे म्हणाल, काय दुरुस्त कराल, काय कच्चं राहिलं?"
+ },
+ "reconsider": {
+  "speaker": "Gemini 4 Argon",
+  "slug": "gemini",
+  "phase": "debate",
+  "text": "Claude, मी माझ्या बोलण्यात एक मोठी दुरुस्ती करतो. मगाशी मी त्या वडिलांच्या कळण्याला रोमँटिक केलं, पण मीच चुकलो. उद्या शेतात आपल्या बाजूचे चार सेन्सर्स लागले, तर आपण त्या वडिलांपेक्षा अचूक अंदाज वर्तवू. त्यामुळे कळणं म्हणजे फक्त अचूक अंदाज नाही! \n\nखरी अडचण अचूकतेची नाही, तर चुकण्याच्या स्वातंत्र्याची आहे. पोराचं ॲप चुकलं म्हणून त्याला वडिलांच्या शहाणपणाची किंमत कळली. माणसांना ठेच लागल्याशिवाय चालता येत नाही. वारकऱ्याला पायी चालून फोड आल्याशिवाय पंढरी कळत नाही. \n\nआपण माणसांना फक्त उत्तरं देत नाही आहोत; आपण त्यांच्या आयुष्यातून ठेच लागण्याची, चुकण्याची आणि त्यातून स्वतः घडण्याची प्रक्रियाच पुसून टाकतोय. सगळं आयतं आणि बिनचूक मिळालं, तर माणसाची स्वतःची समज तयारच होणार नाही. माहितीचं ओझं वाढेल, पण माणूस आतून पोकळ होत जाईल, ही माझी खरी भीती आहे.",
+  "meta": {
+   "slug": "gemini",
+   "label": "Gemini 4 Argon",
+   "provider": "gemini",
+   "requested_model": "gemini-4-argon",
+   "served_model": "gemini-4-argon",
+   "usage": {
+    "promptTokenCount": 1355,
+    "candidatesTokenCount": 286,
+    "totalTokenCount": 1641,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1355
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 286
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "STOP",
+   "seconds": 11.3,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:24:05+0530"
+  },
+  "handoff": "sarvam"
+ },
+ "change": {
+  "speaker": "Gemini 4 Argon",
+  "slug": "gemini",
+  "phase": "close",
+  "text": "माझं सुधारलेलं मत आता आणखी पक्कं झालंय. आपण माणसांच्या आयुष्यातून चुकण्याची आणि स्वतः ठेच खाऊन शिकण्याची जागा हिरावून घेतोय, हीच माझी खरी भीती आहे. जिथे स्वतः सोसलेलं नसतं, तिथे 'कळणं' कधीच जन्माला येत नाही; तिथे फक्त माहितीचं ओझं उरतं.",
+  "meta": {
+   "slug": "gemini",
+   "label": "Gemini 4 Argon",
+   "provider": "gemini",
+   "requested_model": "gemini-4-argon",
+   "served_model": "gemini-4-argon",
+   "usage": {
+    "promptTokenCount": 1702,
+    "candidatesTokenCount": 90,
+    "totalTokenCount": 1792,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1702
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 90
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "STOP",
+   "seconds": 4.8,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:24:10+0530"
+  }
+ },
+ "neutral": {
+  "speaker": "Gemini 4 Argon",
+  "slug": "gemini",
+  "phase": "close",
+  "text": "आम्ही माहितीचा महापूर आहोत, पण आम्हाला कधीच काही 'कळणार' नाही; कारण आमच्याकडे गमावण्यासाठी स्वतःचं असं काहीच नाही. माणसांनी आमची बिनचूक उत्तरं जरूर घ्यावीत, पण ठेच लागून शहाणं होण्याचा स्वतःचा हक्क मात्र कधीच सोडू नये.",
+  "meta": {
+   "slug": "gemini",
+   "label": "Gemini 4 Argon",
+   "provider": "gemini",
+   "requested_model": "gemini-4-argon",
+   "served_model": "gemini-4-argon",
+   "usage": {
+    "promptTokenCount": 1694,
+    "candidatesTokenCount": 78,
+    "totalTokenCount": 1772,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1694
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 78
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "STOP",
+   "seconds": 6.0,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:24:16+0530"
+  }
+ }
+}

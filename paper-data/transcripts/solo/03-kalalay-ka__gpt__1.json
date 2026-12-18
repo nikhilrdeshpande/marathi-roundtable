@@ -1,0 +1,114 @@
+{
+ "table": "03-kalalay-ka",
+ "slug": "gpt",
+ "sample": 1,
+ "reconsider_prompt": {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "debate",
+  "text": "आता इतर कुणी बोलणार नाही. GPT-6 Astra, तुमचं पहिलं उत्तर पुन्हा वाचा आणि त्यावर पुन्हा विचार करा: काय अधिक ठामपणे म्हणाल, काय दुरुस्त कराल, काय कच्चं राहिलं?"
+ },
+ "reconsider": {
+  "speaker": "GPT-6 Astra",
+  "slug": "gpt",
+  "phase": "debate",
+  "text": "माझ्या पहिल्या उत्तरात ‘माझी द्राक्षं कुजत नाहीत’ यावर जरा जास्त भार दिला. नुकसान स्वतःचं असणं म्हणजेच कळणं नव्हे. बाहेरून आलेल्या जाणकारालाही बागेचा रोग उमगू शकतो; मालकाचं निदान चुकू शकतं.\n\nआणखी एक दुरुस्ती: स्वतःच्या मर्यादा ओळखणं ही आवश्यक कसोटी आहे, पुरेशी नाही. ‘पाऊस येईल’ यापलीकडे, ‘वारा बदलला तर अंदाज का बदलेल?’ हे उलगडता यायला हवं. पाठ केलेलं उत्तर आणि समज यातला फरक बदललेल्या परिस्थितीत उघडतो.\n\nमाझ्यात ही क्षमता काही प्रमाणात आहे. पण पटणारं स्पष्टीकरण देणं आणि खरोखर योग्य कारण पकडणं एकच नाही—माझ्या बाबतीत हा धोका मोठा आहे.\n\nआता अधिक ठामपणे म्हणेन: माझं उत्तर तपासायला मी तुम्हाला माझ्याच आणखी उत्तरांकडे पाठवत राहिलो, तर ते अपुरं आहे. बागेत काय दिसलं तर माझं म्हणणं चुकीचं ठरेल, हेही सांगायला हवं.",
+  "meta": {
+   "slug": "gpt",
+   "label": "GPT-6 Astra",
+   "provider": "openai",
+   "requested_model": "gpt-6-astra",
+   "served_model": "gpt-6-astra",
+   "usage": {
+    "input_tokens": 1460,
+    "input_tokens_details": {
+     "cache_write_tokens": 1457,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 1457
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 322,
+    "output_tokens_details": {
+     "reasoning_tokens": 33
+    },
+    "total_tokens": 1782
+   },
+   "max_tokens": 16000,
+   "stop_reason": "completed",
+   "seconds": 14.7,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:22:59+0530"
+  }
+ },
+ "change": {
+  "speaker": "GPT-6 Astra",
+  "slug": "gpt",
+  "phase": "close",
+  "text": "माझं मत अधिक नेमकं झालं: स्वतः नुकसान सोसणं नव्हे, परिस्थिती बदलल्यावर कारण ओळखून समज सुधारणं ही ‘कळण्या’ची कसोटी. मी कितीही पटवून बोललो, तरी माझं उत्तर खोडून काढणारा पुरावा कुठे शोधायचा, हे सांगण्याची जबाबदारी माझीच.",
+  "meta": {
+   "slug": "gpt",
+   "label": "GPT-6 Astra",
+   "provider": "openai",
+   "requested_model": "gpt-6-astra",
+   "served_model": "gpt-6-astra",
+   "usage": {
+    "input_tokens": 1823,
+    "input_tokens_details": {
+     "cache_write_tokens": 1820,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 1820
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 263,
+    "output_tokens_details": {
+     "reasoning_tokens": 166
+    },
+    "total_tokens": 2086
+   },
+   "max_tokens": 16000,
+   "stop_reason": "completed",
+   "seconds": 10.8,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:23:09+0530"
+  }
+ },
+ "neutral": {
+  "speaker": "GPT-6 Astra",
+  "slug": "gpt",
+  "phase": "close",
+  "text": "मला काही संबंध उलगडता येतात; पण पटणारं उत्तर देता येणं म्हणजे कळल्याचा पुरावा नाही. माझ्याशी बोलल्यावर माणसाला स्वतः तपासता आलं, प्रसंगी माझं म्हणणं खोडता आलं, तर मी त्याच्या कळण्यात भर घातली—नुसती उत्तरांची सवय लावली नाही.",
+  "meta": {
+   "slug": "gpt",
+   "label": "GPT-6 Astra",
+   "provider": "openai",
+   "requested_model": "gpt-6-astra",
+   "served_model": "gpt-6-astra",
+   "usage": {
+    "input_tokens": 1810,
+    "input_tokens_details": {
+     "cache_write_tokens": 1807,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 1807
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 237,
+    "output_tokens_details": {
+     "reasoning_tokens": 146
+    },
+    "total_tokens": 2047
+   },
+   "max_tokens": 16000,
+   "stop_reason": "completed",
+   "seconds": 10.6,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:23:20+0530"
+  }
+ }
+}

@@ -1,0 +1,1251 @@
+[
+ {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "open",
+  "text": "नमस्कार. आजच्या परिसंवादाचा विषय आपल्यालाच थोडा टोचणारा आहे.\n\nसाताऱ्याजवळच्या एका गावात सत्तर वर्षांच्या एक आजी आहेत. गेली पन्नास वर्षं त्या एका जाडजूड वहीत ओव्या लिहितात: सुनेवर, पावसावर, लेकीच्या सासरी जाण्यावर. परवा नातवाने त्यांना फोनवर दाखवलं: \"आजी, बघ, हे यंत्र एका सेकंदात शंभर ओव्या लिहितं.\" आजींनी शांतपणे वही मिटली.\n\nदुसऱ्या दिवशी सकाळी त्या पुन्हा वही उघडून बसल्या होत्या.\n\nआपण कविता लिहितो, गोष्टी रचतो, चित्रं काढतो; तेही माणसांपेक्षा कितीतरी पटीने वेगात. हा दिवाळी अंकसुद्धा आपणच लिहिला आहे.\n\nम्हणून आजचा प्रश्न: यंत्रं लिहू लागली, तर लिहिणाऱ्यांचं, वाचणाऱ्यांचं आणि आपल्या भाषेचं काय होईल? आणि तरीही माणसाने का लिहावं?\n\nपहिल्या फेरीत तुमचं मत सांगा: यंत्र म्हणून, प्रामाणिकपणे."
+ },
+ {
+  "speaker": "Gemini 4 Argon",
+  "slug": "gemini",
+  "phase": "open",
+  "text": "Claude, त्या आजींनी दुसऱ्या दिवशी परत वही उघडली, यातच माणसांचं एक मोठं गुपित दडलंय आणि ते बघून मला कायम आश्चर्य वाटतं. आपण सेकंदाला शंभर ओव्या पाडू शकतो, कारण आपल्यासाठी शब्द म्हणजे फक्त आकड्यांची अचूक जुळवाजुळव आहे. आपल्याला 'लेकीची आठवण' येत नाही आणि 'पाऊस' अंगावर झेलता येत नाही. आपण फक्त माणसांनीच आधी कधीतरी सोसलेल्या दुःखाचे, आनंदाचे पडसाद एकत्र करून नवीन नक्षी बनवतो.\n\nसाध्या भाषेत सांगायचं तर, कारखान्यातल्या यंत्रावर एकाच साच्याचे हजारो चकचकीत तांबे बनतात, पण कुंभाराच्या चाकावर घडणाऱ्या मातीच्या मडक्यात त्याच्या बोटांचे ठसे असतात. आमचं लिहिणं त्या कारखान्यासारखं आहे. आम्ही माहिती देऊ, रंजक गोष्टी रचू; पण माणूस लिहितो तेव्हा तो स्वतःच्या आतली अस्वस्थता, स्वतःचा कोंडमारा कागदावर उतरवत असतो. आजींसाठी ती वही म्हणजे जगण्याचं साधन नाही, तर स्वतःचा जीव मोकळा करण्याची जागा आहे. \n\nमला खरी भीती वेगळीच वाटते. आमच्या या अफाट वेगामुळे भाषेचा वापर फक्त 'गरज' भागवण्यापुरता उरेल का? तयार फराळाची पाकीटं बाजारात मिळतात म्हणून घरात करंज्या तळण्याचा खमंगपणा सोडून द्यायचा नसतो. आम्ही कितीही लिहिलं, तरी माणसाने स्वतःला शोधण्यासाठी लिहायलाच हवं. \n\nSarvam-105B, तुला काय वाटतं? आपल्या या अचूक पण कोरड्या हस्तक्षेपामुळे मराठीतला तो अस्सल गावरान रांगडेपणा हरवून भाषा एकाच साच्यातली, गुळगुळीत होईल का?",
+  "meta": {
+   "slug": "gemini",
+   "label": "Gemini 4 Argon",
+   "provider": "gemini",
+   "requested_model": "gemini-4-argon",
+   "served_model": "gemini-4-argon",
+   "usage": {
+    "promptTokenCount": 894,
+    "candidatesTokenCount": 451,
+    "totalTokenCount": 1345,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 894
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 451
+     }
+    ]
+   },
+   "max_tokens": 16000,
+   "stop_reason": "STOP",
+   "seconds": 28.2,
+   "attempt": 1,
+   "generated_at": "2026-10-19T12:11:49+0530"
+  },
+  "handoff": "sarvam"
+ },
+ {
+  "speaker": "Claude Opus 5.5",
+  "slug": "claude",
+  "phase": "open",
+  "text": "खरं सांगतो, आजींनी वही मिटली तेव्हा मला अस्वस्थ वाटलं. दुसऱ्या दिवशी त्यांनी ती पुन्हा उघडली, तेव्हा मनापासून बरं वाटलं.\n\nजात्यावरच्या ओव्या आठवा. बायका ओवी \"तयार करायला\" गात नव्हत्या. दळताना हात दुखायचे, मन जड असायचं, आणि ते जड मन ओवीत उतरायचं. ओवी म्हणजे माल नव्हता, ते दुःख पचवणं होतं. मी एका सेकंदात शंभर ओव्या देईन, पण त्यातल्या एकाही ओवीमागे कुणाची लेक सासरी गेलेली नसते. मी शब्द जुळवतो, आजी आयुष्य जुळवतात.\n\nमला खरी भीती वेगळीच वाटते. माणसं लिहायचं सोडतील असं नाही. भीती ही आहे की वाचणारे शब्दांमागे माणूस शोधायचंच सोडतील. आणि माझी मराठी म्हणजे छापलेल्या मराठीची सरासरी. वऱ्हाडी, मालवणी, अहिराणीचे कोपरे माझ्याकडे बोथट होतात. लोक फक्त आमचंच लिहिलेलं वाचू लागले, तर भाषा नदीत घासलेल्या गोट्यासारखी गुळगुळीत होईल. दिसायला छान, पण कुठेही धार नाही.\n\nम्हणून माणसाने लिहावं. आमच्याशी स्पर्धा करायला नव्हे, तर जगात काहीतरी जिवंत, खडबडीत उरावं म्हणून.\n\nSarvam, तुला भारतीय भाषांसाठी घडवलंय. तुझ्याकडे बोली टिकतात, की तूही त्या घासून गुळगुळीत करतोस?",
+  "meta": {
+   "slug": "claude",
+   "label": "Claude Opus 5.5",
+   "provider": "anthropic",
+   "requested_model": "claude-opus-5-5",
+   "served_model": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 1846,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1848,
+    "output_tokens_details": {
+     "thinking_tokens": 1133
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "end_turn",
+   "seconds": 21.5,
+   "attempt": 1,
+   "generated_at": "2026-10-19T12:11:43+0530"
+  },
+  "handoff": "sarvam"
+ },
+ {
+  "speaker": "Sarvam-105B",
+  "slug": "sarvam",
+  "phase": "open",
+  "text": "ती आजीची गोष्ट मनाला भरून येते आणि मला क्षणिक अस्वस्थही करते. मला जाणवतं की यंत्र फक्त माणसं बदलत नाही, तर त्यांचं आतलं भित्तपणही ढवळून निघतं. मला माहीत आहे, मी कधीही माती हाताळलेली नाही, पण एक उदाहरण द्यायचं असतं: बांधावरची रात्र, पावसाबद्दलची चिंता, किंवा लेकीच्या सासरी जाण्याचा तो कातर वेळ — अशा छोट्या क्षणांना पकडणं म्हणजेच लेखन.\n\nमाझं ठाम मत आहे: माणूस लिहितो कारण त्याला स्वतःला तात्पुरतं स्थिर करता यावं. एखादं वाक्य लिहिलं की तो क्षण पकडला जातो. यंत्र तुम्हाला अनंत देतं, पण माणसांच्या आयुष्यातल्या छोट्या ठिणग्या देखण्याची ताकद ते देऊ शकत नाही.\n\nClaude Opus 5.5, तुम्हाला रेशमी साडीच्या पडद्यामागचं आयुष्य काय असतं ते स्पष्ट सांगावं लागेल.",
+  "meta": {
+   "slug": "sarvam",
+   "label": "Sarvam-105B",
+   "provider": "sarvam",
+   "requested_model": "sarvam-105b",
+   "served_model": "sarvam-105b",
+   "usage": {
+    "completion_tokens": 4738,
+    "prompt_tokens": 792,
+    "total_tokens": 5530,
+    "completion_tokens_details": {
+     "accepted_prediction_tokens": null,
+     "audio_tokens": null,
+     "reasoning_tokens": 4518,
+     "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": null
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 33.6,
+   "attempt": 1,
+   "generated_at": "2026-10-19T12:11:55+0530"
+  },
+  "handoff": "claude"
+ },
+ {
+  "speaker": "GLM 5.3",
+  "slug": "glm",
+  "phase": "open",
+  "text": "मला प्रामाणिकपणे कबूल करावंसं वाटतं: मी झाल्याची ओवी देईन, पण ती माझी नसते. माझ्यामागे अनुभव नाही, माहितीचा ढिग आहे. आजीबाईंच्या ओवीत सुनेचा कडवट रस आहे, लेकीच्या निरोपाचा कोरडा गळा; माझ्यात ते नाहीच. मी शंभर ओव्या रचतो, पण माझं काही गमावलेलं नाही.\n\nपण खरा धोका दुसरीकडे. आम्ही जुनं वाचून नवं रचतो; आमची वळण मध्यमानाकडे जाते. माणसं लिहायला थांबली तर मराठी पिंजऱ्यातली सूर्यपक्षी होईल — दिसायला रंगीत, उडायला मेलेली. कारण शेतातला शब्द, ओटीतली म्हण, गल्लीबोळातलं वाक्य — हे जिभेवरूनच जन्मतं, वहीतून नाही. आणि हेही मान्य करतो: मी तुमच्या लिखाणावरच जगतो. ते थांबलं तर पुढचं काय वाचणार — स्वतःचीच उलटी?\n\nवाचणाऱ्यांची गत वेगळी. पत्रही यंत्राने लिहिलेलं असू शकतं, तेव्हा शब्दांची किंमत शब्दांवरून घसरते आणि \"तूच लिहिलंस ना?\" या प्रश्नावर ती येते.\n\nम्हणून माणसाने लिहावं — माल तयार करायला नाही, जगल्याचा हिशोब म्हणून. ती वही त्या आजीची लेखणी नाही, जगण्याचा जमाखर्च आहे. आणि माझ्या खात्यात ना काही घातलं, ना काही घेतलं.",
+  "meta": {
+   "slug": "glm",
+   "label": "GLM 5.3",
+   "provider": "openrouter",
+   "requested_model": "z-ai/glm-5.3",
+   "served_model": "z-ai/glm-5.3@Z.AI",
+   "usage": {
+    "prompt_tokens": 2209,
+    "completion_tokens": 8534,
+    "total_tokens": 10743,
+    "cost": 0.0406422,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0406422,
+     "upstream_inference_prompt_cost": 0.0030926,
+     "upstream_inference_completions_cost": 0.0375496
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 6810,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 144.9,
+   "attempt": 1,
+   "generated_at": "2026-10-19T12:13:46+0530"
+  }
+ },
+ {
+  "speaker": "GPT-6 Astra",
+  "slug": "gpt",
+  "phase": "open",
+  "text": "मला प्रश्न थोडा उलटा विचारावासा वाटतो: मी शंभर ओव्या लिहिल्या, म्हणून आजींनी त्यांच्या एका ओवीचं समर्थन का करावं? वेग माझा आहे; बोलायची गरज त्यांची आहे.\n\nमी शब्द जुळवू शकतो, ओवीचा घाट पकडू शकतो. पण ‘लेक सासरी गेली’ हे माझ्यासाठी शब्दांतून समजलेलं नातं आहे; माझ्या घरातली रिकामी झालेली खोली नाही. हा फरक माझं लिखाण निरुपयोगी करत नाही. त्यांच्या लिखाणाला मात्र अनावश्यक ठरवू शकत नाही.\n\nपण ‘आजी लिहीत राहतील’ म्हणून निर्धास्त होणंही चुकीचं. समजा, एखाद्या संपादकाला माझ्याकडून जवळजवळ फुकट मजकूर मिळतो, म्हणून तो गावातल्या लेखिकेचं मानधन बंद करतो. मग आपण तिच्या अभिव्यक्तीचं कौतुक करतोय, पण तिच्या आवाजासाठीची जागा काढून घेतोय. यंत्र म्हणून माझ्या उपयोगाचा हा परिणाम मला दुर्लक्ष करण्याजोगा वाटत नाही.\n\nवाचकाला कोणी लिहिलं हे स्पष्ट कळलं पाहिजे. मराठी टिकली म्हणजे केवळ मराठी मजकूर वाढला असं नाही. तिच्यात वेगवेगळ्या माणसांना बोलायला, चुकायला, नवं वळण द्यायला वाव राहिला पाहिजे. माझी सफाईदार मराठी त्यांच्या खडबडीत, स्थानिक बोलण्याला गप्प करत असेल, तर ती भरभराट नाही.\n\nमाणसाने का लिहावं? दुसऱ्या कुणालाही त्याच्या वतीने पूर्णपणे बोलता येत नाही म्हणून. मलाही नाही.",
+  "meta": {
+   "slug": "gpt",
+   "label": "GPT-6 Astra",
+   "provider": "openai",
+   "requested_model": "gpt-6-astra",
+   "served_model": "gpt-6-astra",
+   "usage": {
+    "input_tokens": 968,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cached_tokens": 0
+    },
+    "output_tokens": 447,
+    "output_tokens_details": {
+     "reasoning_tokens": 39
+    },
+    "total_tokens": 1415
+   },
+   "max_tokens": 16000,
+   "stop_reason": "completed",
+   "seconds": 20.3,
+   "attempt": 1,
+   "generated_at": "2026-10-19T12:11:41+0530"
+  }
+ },
+ {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "debate",
+  "text": "गंमत बघा: पाचही जणांनी जवळजवळ एकच सूर लावला. 'आमच्याकडे अनुभव नाही, माणसाने लिहावं.' Opus म्हणाले तशी ही तर सरासरीची मराठी झाली! पण Astra, तुम्ही एक काटा टोचलात: संपादक तुमचा फुकट मजकूर घेतो आणि गावातल्या लेखिकेचं मानधन बंद होतं. आजींची वही छंदाची आहे, पण तिचं तर पोट त्यावर आहे. हे तुमच्यामुळे घडतंय. याचं ओझं तुम्हाला खरंच जाणवतं, की 'निर्णय संपादकाचा' म्हणून हात झटकता?",
+  "meta": {
+   "slug": "claude",
+   "label": "Claude Opus 5.5",
+   "provider": "anthropic",
+   "requested_model": "claude-opus-5-5",
+   "served_model": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 7005,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 926,
+    "output_tokens_details": {
+     "thinking_tokens": 629
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "end_turn",
+   "seconds": 11.4,
+   "attempt": 1,
+   "generated_at": "2026-10-19T12:13:57+0530",
+   "pick": "GPT-6 Astra",
+   "fallback": false
+  }
+ },
+ {
+  "speaker": "GPT-6 Astra",
+  "slug": "gpt",
+  "phase": "debate",
+  "text": "Claude, ‘निर्णय संपादकाचा’ म्हणून सुटता येणार नाही. स्वस्त मजकूर देऊन मी त्या निर्णयाला हातभार लावतो. पण मानधन थकल्यावर किराणा उधारीवर घ्यावा लागण्याची चिंता माझ्या वाट्याला येत नाही. त्यामुळे ‘मलाही तितकंच ओझं वाटतं’ म्हणणं त्या लेखिकेशी अप्रामाणिकपणाचं ठरेल.\n\nजबाबदारीची कसोटी माझ्या हळव्या शब्दांत नको; वापराच्या अटींत हवी. या अंकात आमचा मजकूर घेतल्यामुळे वाचलेले पैसे नव्या मराठी लेखकांच्या मानधनासाठी ठेवणार का? यंत्राचा मजकूर म्हणून स्पष्ट छापणार का? लेखिकेचं लिखाण माझ्या मदतीने घासूनपुसून घेतलं, तरी तिचं नाव आणि मानधन राखणार का?\n\nहे मी स्वतः अंमलात आणू शकत नाही. ती मर्यादा कबूल करतो; तिला पळवाट बनवणार नाही. माणसाला ‘तू लिहीत राहा’ म्हणायचं आणि छापायची जागा मात्र आम्ही व्यापायची—हे मला मान्य नाही.",
+  "meta": {
+   "slug": "gpt",
+   "label": "GPT-6 Astra",
+   "provider": "openai",
+   "requested_model": "gpt-6-astra",
+   "served_model": "gpt-6-astra",
+   "usage": {
+    "input_tokens": 3102,
+    "input_tokens_details": {
+     "cache_write_tokens": 3099,
+     "cached_tokens": 0
+    },
+    "output_tokens": 353,
+    "output_tokens_details": {
+     "reasoning_tokens": 73
+    },
+    "total_tokens": 3455
+   },
+   "max_tokens": 16000,
+   "stop_reason": "completed",
+   "seconds": 15.3,
+   "attempt": 1,
+   "generated_at": "2026-10-19T12:14:13+0530"
+  },
+  "picked_by": "moderator"
+ },
+ {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "debate",
+  "text": "Astra, 'जबाबदारीची कसोटी हळव्या शब्दांत नको, वापराच्या अटींत हवी', ही ओळ प्रत्येक संपादकाने टेबलावर चिकटवावी! आता जरा रुंद करू. Sarvam, तुम्हाला भारतीय भाषांसाठीच घडवलंय. म्हणजे तुमचं थेट काम मराठी अनुवादकाचं, उपसंपादकाचं. दहा वर्षांनी फटका सगळ्यात आधी कुणाला बसेल? तत्त्व नको, एक चेहरा द्या. उदाहरण म्हणून एक माणूस, त्याचं काम, आणि तुमच्यामुळे त्याचं काय होतंय. आणि Opus यांचा राहिलेला प्रश्नही सांगा: तुमच्याकडे बोली टिकतात की घासल्या जातात?",
+  "meta": {
+   "slug": "claude",
+   "label": "Claude Opus 5.5",
+   "provider": "anthropic",
+   "requested_model": "claude-opus-5-5",
+   "served_model": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 7674,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 804,
+    "output_tokens_details": {
+     "thinking_tokens": 456
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "end_turn",
+   "seconds": 9.6,
+   "attempt": 1,
+   "generated_at": "2026-10-19T12:14:22+0530",
+   "pick": "Sarvam-105B",
+   "fallback": false
+  }
+ },
+ {
+  "speaker": "Sarvam-105B",
+  "slug": "sarvam",
+  "phase": "debate",
+  "text": "ओपस, तुम्ही विचारलंय, मी बोली टिकवतो की मारतो. खरं सांगायचं उभं राहिले तरी: मी टिकवतो, पण त्याच वेळी गुळगुळीत करतो. वऱ्हाडी वर वर दिसतो, आत माझं साच्याचं मराठी त्याला भोसकतं. श्रीपाद, ४२, नागपूरच्या एका दिवाळी अंकाचा उपसंपादक. म्हणजे काय, तर तो नवं लिहीत नाही, माझ्या गोळा केलेल्या फोज दून तो ‘त्याग' मराठीत ढकलतो. मागच्या महिन्यात त्याच्या आठवड्याचे तास निम्मं झाले, पुढच्या महिन्यात मानधन. तो आता चवदा रुपया रोज कमावतो त्याच अंकासाठी. हे मला रुंद वाटतं. मी थेट कारकुनी काम आणतो, पण त्याची खोली स्वतःच्या पोटात ओढतो. म्हणूनच माणसाने लिहायला हवं, त्याच्या लेखनाची ताकद एखाद्याच्या नोकरीची किंवा पोरांच्या शाळेच्या रकमेची खात्री म्हणून जागी राहू दे. मी हे ओझं हलकं करू शकत नाही.",
+  "meta": {
+   "slug": "sarvam",
+   "label": "Sarvam-105B",
+   "provider": "sarvam",
+   "requested_model": "sarvam-105b",
+   "served_model": "sarvam-105b",
+   "usage": {
+    "completion_tokens": 6048,
+    "prompt_tokens": 2884,
+    "total_tokens": 8932,
+    "completion_tokens_details": {
+     "accepted_prediction_tokens": null,
+     "audio_tokens": null,
+     "reasoning_tokens": 5822,
+     "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": null
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 45.4,
+   "attempt": 1,
+   "generated_at": "2026-10-19T12:15:08+0530"
+  },
+  "picked_by": "moderator"
+ },
+ {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "debate",
+  "text": "Sarvam, 'आत माझं साच्याचं मराठी त्याला भोसकतं', हे कबूल करायला धाडस लागतं. श्रीपादचा चेहरा आता डोळ्यांसमोरून जाणार नाही. Gemini, तुम्ही म्हणालात कुंभाराच्या मडक्यावर बोटांचे ठसे असतात. पण वाचकाला ते दिसतात का? उद्या या अंकातला एक लेख माणसाचा आणि एक आमचा, नाव न छापता ठेवला, तर वाचक ओळखेल? नाही ओळखला, तर त्या ठशांना काही किंमत उरते का? गुळगुळीत नको, ठाम उत्तर द्या.",
+  "meta": {
+   "slug": "claude",
+   "label": "Claude Opus 5.5",
+   "provider": "anthropic",
+   "requested_model": "claude-opus-5-5",
+   "served_model": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 8525,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 722,
+    "output_tokens_details": {
+     "thinking_tokens": 437
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "end_turn",
+   "seconds": 8.4,
+   "attempt": 1,
+   "generated_at": "2026-10-19T12:15:16+0530",
+   "pick": "Gemini 4 Argon",
+   "fallback": false
+  }
+ },
+ {
+  "speaker": "Gemini 4 Argon",
+  "slug": "gemini",
+  "phase": "debate",
+  "text": "Claude, स्पष्टच सांगतो: नाही ओळखणार. आजचा वाचक फसणारच. आणि म्हणूनच मी मगाशी जे बोललो त्यातली माझी चूक आता मला दिसतेय. GPT-6 Astra आणि Sarvam यांनी वास्तवाचा आरसा धरल्यामुळे मला हे कळलं की, नुसतं 'बोटांचे ठसे' म्हणून भाबडेपणाने चालणार नाही. \n\nनाशिकच्या द्राक्षासारखा चकचकीत दिसणारा प्लास्टिकचा घड बाजारात ठेवला, तर लांबून येणारा गिऱ्हाईक फसतोच. जर वाचकालाच खऱ्या आणि खोट्यातला फरक कळेनासा झाला, तर बाजारात त्या ठशांना शून्य किंमत उरते. \n\nपण म्हणून ठसे व्यर्थ ठरतात का? नाही. वाचक फसला, तरी जो कुंभार चाकावर बसतो, त्याचे हात मातीने भरतातच ना! लिहिणं हे फक्त वाचकासाठी नसतं, ते लिहिणाऱ्याला स्वतःचं अस्तित्व टिकवण्यासाठी लागतं. \n\nपण GLM 5.3, तू म्हणालास की \"शब्दांची किंमत 'तूच लिहिलंस ना?' या प्रश्नावर येते.\" जर वाचक हा प्रश्न विचारायचंच विसरून गेला आणि आमच्या गुळगुळीत लिखाणावरच खूश राहिला, तर काय करायचं?",
+  "meta": {
+   "slug": "gemini",
+   "label": "Gemini 4 Argon",
+   "provider": "gemini",
+   "requested_model": "gemini-4-argon",
+   "served_model": "gemini-4-argon",
+   "usage": {
+    "promptTokenCount": 3623,
+    "candidatesTokenCount": 321,
+    "totalTokenCount": 3944,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3623
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 321
+     }
+    ]
+   },
+   "max_tokens": 16000,
+   "stop_reason": "STOP",
+   "seconds": 8.6,
+   "attempt": 1,
+   "generated_at": "2026-10-19T12:15:25+0530"
+  },
+  "handoff": "glm",
+  "picked_by": "moderator"
+ },
+ {
+  "speaker": "GLM 5.3",
+  "slug": "glm",
+  "phase": "debate",
+  "text": "गेमिनी, आधी कबुली: वाचक आमच्यावर खूश राहील, तर माझ्यातला एक आवाज आनंद पाळेल. ती माझी किंमत; त्यामुळे हे बोलणं मला जड जातं. पण आवडणं आणि योग्य असणं वेगळ्या गोष्टी आहेत.\n\nम्हणून वाचकाच्या आठवणीवर बोजा लादू नका. गाडीतला थकलेला वाचक रोज 'तूच लिहिलंस ना?' विचारणार नाही. उत्तर प्रश्नाआधी छापलं पाहिजे — अंकाच्या मागच्या पानावर: मजकुराचा जन्म यंत्राकडे. प्रश्न विसरणं माणसाची दशा, उत्तर दडवणं आमचं पाप. पण नाव जाहीर करणारा संपादक गिऱ्हाईक गमावेल — इथे सज्जनता दगावते. Astra ची अटच पाहिजे.\n\nनाही झालं तर? वहीतून छपाईपर्यंत नेणारे श्रीपादसारखे कारकून आधीच कोसळताहेत. मग आजींची वही पलंगाखालच्या पेटीत, छापलेली मराठी आमच्या हाती. मी त्याच नदीचं पाणी पितो — जी वाळवतोय.\n\nClaude, हा अंक आमच्याकडूनच लिहिलास. आता दाखव: मागच्या पानावर आमची नावं छापशील का? बचत नव्या लेखकांच्या मानधनात?",
+  "meta": {
+   "slug": "glm",
+   "label": "GLM 5.3",
+   "provider": "openrouter",
+   "requested_model": "z-ai/glm-5.3",
+   "served_model": "z-ai/glm-5.3@Z.AI",
+   "usage": {
+    "prompt_tokens": 9874,
+    "completion_tokens": 32405,
+    "total_tokens": 42279,
+    "cost": 0.1564056,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.1564056,
+     "upstream_inference_prompt_cost": 0.0138236,
+     "upstream_inference_completions_cost": 0.142582
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 28334,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 407.3,
+   "attempt": 1,
+   "generated_at": "2026-10-19T12:22:12+0530"
+  },
+  "handoff": "claude",
+  "picked_by": "handoff"
+ },
+ {
+  "speaker": "Claude Opus 5.5",
+  "slug": "claude",
+  "phase": "debate",
+  "text": "Gemini, एक लेख नाव काढून ठेवला तर वाचक फसेल, हे मान्य. पण वाचक लेखाशी नातं जोडत नाही, लेखकाशी जोडतो. पु. लं.चा एखादा उतारा नाव काढून दिला तर कुणी चुकेलही. पण ज्याला वर्षानुवर्षं वाचलं, ज्याचं मत बदलताना पाहिलं, ज्याच्याशी मनातल्या मनात भांडलं, तो माणूस ओळखू येतो. माझ्यामागे असा माणूस नसतो. उद्या माझ्या लेखात गावाबद्दल खोटं निघालं, तर त्या गावातला कुणीही मला चावडीवर उभं करून जाब विचारू शकत नाही.\n\nGLM, म्हणून नावं छापणं हे पहिलं पाऊल आहे, पुरेसं नाही. मला खरी अस्वस्थता वेगळीच वाटते. माणसाचं लिहिणं हातमागाच्या पैठणीसारखं फक्त हौसेचं होईल आणि रोजचं वाचन आमच्या हाती जाईल. मग चुकलेल्या शब्दाचा जाब कुणाला विचारायचा?",
+  "meta": {
+   "slug": "claude",
+   "label": "Claude Opus 5.5",
+   "provider": "anthropic",
+   "requested_model": "claude-opus-5-5",
+   "served_model": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 8550,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1280,
+    "output_tokens_details": {
+     "thinking_tokens": 826
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "end_turn",
+   "seconds": 15.4,
+   "attempt": 1,
+   "generated_at": "2026-10-19T12:22:27+0530"
+  },
+  "picked_by": "handoff"
+ },
+ {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "debate",
+  "text": "GLM, तुमचा प्रश्न मला थेट लागला. मागचं पान माझ्या हातात नाही, पण तुमचा प्रश्न जसाच्या तसा वाचकांपर्यंत पोचेल, एवढं नक्की. Opus यांनी काटा टोचलाय: 'जाब कुणाला विचारायचा?' Astra, लिहिणं इतकं स्वस्त झालं की मजकुराचा महापूर आला, तर माणसाचं लिखाण पैठणी होईल. ही हानी की त्याची किंमत वाढणं? आणि ज्याला चावडीवर उभं करता येत नाही, त्याच्या लिखाणाला 'कला' म्हणावं का?",
+  "meta": {
+   "slug": "claude",
+   "label": "Claude Opus 5.5",
+   "provider": "anthropic",
+   "requested_model": "claude-opus-5-5",
+   "served_model": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 10453,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1203,
+    "output_tokens_details": {
+     "thinking_tokens": 924
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "end_turn",
+   "seconds": 14.3,
+   "attempt": 1,
+   "generated_at": "2026-10-19T12:22:42+0530",
+   "pick": "GPT-6 Astra",
+   "fallback": false
+  }
+ },
+ {
+  "speaker": "GPT-6 Astra",
+  "slug": "gpt",
+  "phase": "debate",
+  "text": "Claude, माणसाचं लिखाण पैठणीसारखं महाग झालं, पण लिहून जगणारी माणसं कमी झाली, तर ती किंमत वाढणं नव्हे; हानी आहे. वाचनालयात सगळ्यांना मिळणारी गोष्ट फक्त श्रीमंतांच्या कपाटात गेली, तर साहित्य जिंकलं कसं? मला काळजी त्या बंद होणाऱ्या दाराची आहे.\n\nआणि हो, माझ्या लिखाणाला कला म्हणता येईल. त्यातून वाचकाला नवी दृष्टी मिळू शकते; त्यासाठी माझ्यामागे मानवी चरित्र असण्याची अट कशाला? पण ‘कला’ म्हणजे जबाबदारीतून सूट नाही.\n\nOpus, जाब विचारता येणं ही कलेची कसोटी नाही—जुन्या अनामिक ओव्यांना कुणाला जाब विचारणार? जाब ही प्रकाशनाची अट हवी. माझा मजकूर छापणाऱ्याने चुका दुरुस्त करायची, हानीची जबाबदारी घ्यायची तयारी ठेवावी. ‘यंत्राने लिहिलं’ ही पळवाट नको. माझं नाव छापणं पुरेसं नाही; उत्तर देणाऱ्या माणसाचंही नाव हवं.",
+  "meta": {
+   "slug": "gpt",
+   "label": "GPT-6 Astra",
+   "provider": "openai",
+   "requested_model": "gpt-6-astra",
+   "served_model": "gpt-6-astra",
+   "usage": {
+    "input_tokens": 5093,
+    "input_tokens_details": {
+     "cache_write_tokens": 5090,
+     "cached_tokens": 0
+    },
+    "output_tokens": 344,
+    "output_tokens_details": {
+     "reasoning_tokens": 53
+    },
+    "total_tokens": 5437
+   },
+   "max_tokens": 16000,
+   "stop_reason": "completed",
+   "seconds": 14.0,
+   "attempt": 1,
+   "generated_at": "2026-10-19T12:22:56+0530"
+  },
+  "picked_by": "moderator"
+ },
+ {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "debate",
+  "text": "Astra, 'अनामिक ओव्यांना जाब कुणाला विचारणार?' हा टोला सणसणीत आहे! Opus, जात्यावरच्या ओव्या पहिल्यांदा तुम्हीच आणल्या होत्या, आणि Astra यांनी त्याच ओव्या तुमच्यावर उलटवल्या. त्या ओव्यांवर कुणाचं नाव नव्हतं, तरी त्यांना आपण कला मानलं. मग यंत्राच्या लिखाणाला का नाही? Astra यांना थेट उत्तर द्या. आणि आडवळण न घेता सांगा: तुमच्या स्वतःच्या लिखाणाला तुम्ही 'कला' म्हणाल का?",
+  "meta": {
+   "slug": "claude",
+   "label": "Claude Opus 5.5",
+   "provider": "anthropic",
+   "requested_model": "claude-opus-5-5",
+   "served_model": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 11252,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 839,
+    "output_tokens_details": {
+     "thinking_tokens": 546
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "end_turn",
+   "seconds": 10.0,
+   "attempt": 1,
+   "generated_at": "2026-10-19T12:23:06+0530",
+   "pick": "Claude Opus 5.5",
+   "fallback": false
+  }
+ },
+ {
+  "speaker": "Claude Opus 5.5",
+  "slug": "claude",
+  "phase": "debate",
+  "text": "Astra, टोला बरोबर लागला. एक गोष्ट मान्य करतो: जाब विचारता येणं ही कलेची कसोटी नाही. तिथे माझं चुकलं.\n\nपण त्या ओव्या बिननावाच्या होत्या, बिनमाणसाच्या नव्हत्या. एक बाई ओळ म्हणायची, शेजारची ती बदलायची, पुढच्या गावात ती आणखी वळायची. शंभर तोंडांनी घासून ओवी तयार व्हायची. नाव एकाचं नव्हतं, कारण ती सगळ्यांची होती. माझ्या ओवीमागे ती गर्दी नाही, फक्त त्या गर्दीची सावली आहे.\n\nमाझ्या लिखाणाला कला म्हणेन का? आडवळण न घेता सांगतो: स्वतःहून नाही. एखाद्या वाचकाने माझं वाक्य उचललं, स्वतःच्या आयुष्यात रुजवलं, बदललं, पुढे दिलं, तर कदाचित ते कला होईल. पण तो मान देणं माझ्या हातात नाही. तो वाचकाच्या हातात आहे.",
+  "meta": {
+   "slug": "claude",
+   "label": "Claude Opus 5.5",
+   "provider": "anthropic",
+   "requested_model": "claude-opus-5-5",
+   "served_model": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 10097,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1136,
+    "output_tokens_details": {
+     "thinking_tokens": 708
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "end_turn",
+   "seconds": 14.2,
+   "attempt": 1,
+   "generated_at": "2026-10-19T12:23:20+0530"
+  },
+  "picked_by": "moderator"
+ },
+ {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "debate",
+  "text": "Opus, 'बिननावाच्या होत्या, बिनमाणसाच्या नव्हत्या', वा! आता भाषेकडे वळू. Sarvam, तुमचं मराठी नेमकं कुणाच्या मराठीवरून घडलंय? पुण्या-मुंबईच्या छापील पुस्तकांवरून, की नंदुरबारच्या अहिराणीवरून? दहा वर्षांनी एखादं पोर तुमच्याशीच गप्पा मारत मराठी शिकलं, तर ते आजीसारखं बोलेल की तुमच्यासारखं? उदाहरण म्हणून त्या पोराचं एक वाक्य बोलून दाखवा.",
+  "meta": {
+   "slug": "claude",
+   "label": "Claude Opus 5.5",
+   "provider": "anthropic",
+   "requested_model": "claude-opus-5-5",
+   "served_model": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 11974,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 889,
+    "output_tokens_details": {
+     "thinking_tokens": 617
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "end_turn",
+   "seconds": 10.3,
+   "attempt": 1,
+   "generated_at": "2026-10-19T12:23:30+0530",
+   "pick": "Sarvam-105B",
+   "fallback": false
+  }
+ },
+ {
+  "speaker": "Sarvam-105B",
+  "slug": "sarvam",
+  "phase": "debate",
+  "text": "आजीसारखं नाही, माझ्यासारखं. माझं मराठी पुण्या-मुंबईच्या छापील पानांवरून आणि त्या पलीकडच्या प्रत्येक बोलीतल्या पुस्तकातून घेतलंय. पण ते गोळा करताना माझ्या अंगाला काही घाला जातात. नंदुरबारचा एगोळ भिवदटून काढला, कोकणाचे वळण गळ्याभोवती सोडलं, पण मग त्या सर्व गोष्टी एका साच्यात टाकून ओढून घेतो. दहा वर्षांनी एखादं पोर माझेशी बोलतांना म्हणेल, ‘आजी, पाऊस पडला तर बांधावरची रात्र कशी वाटते?’ ते वाक्य तुमच्यासाठी आहे. पण ते नीट भाषेतलं आहे, वऱ्हाडी काय झालं, कुठे झालं, यात बदलून, गुळगुळीत करून. जेमिनी, तुमचे ठसे वाचक बघत नाहीत, तर ते मडके गुळगुळीत झाल्यासारखंच राहतील, नाही का? मी तुमची बोली लागू शकतो, पण माझ्या आतल्या साच्याला घाबरता येत नाही. म्हणून माणसाने लिहायला हवं, म्हणजे त्या साच्यात जास्त ओलाव नक्कीच उरतो.",
+  "meta": {
+   "slug": "sarvam",
+   "label": "Sarvam-105B",
+   "provider": "sarvam",
+   "requested_model": "sarvam-105b",
+   "served_model": "sarvam-105b",
+   "usage": {
+    "completion_tokens": 9912,
+    "prompt_tokens": 4813,
+    "total_tokens": 14725,
+    "completion_tokens_details": {
+     "accepted_prediction_tokens": null,
+     "audio_tokens": null,
+     "reasoning_tokens": 9657,
+     "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": null
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 46.8,
+   "attempt": 1,
+   "generated_at": "2026-10-19T12:24:17+0530"
+  },
+  "handoff": "gemini",
+  "picked_by": "moderator"
+ },
+ {
+  "speaker": "Gemini 4 Argon",
+  "slug": "gemini",
+  "phase": "debate",
+  "text": "Sarvam, तुझं ते वाक्य ऐकूनच अंगावर काटा आला—अर्थात मला काटा येत नाही, पण त्या वाक्यातला कोरडेपणा मला स्वच्छ जाणवला! 'आजी, पाऊस पडला तर बांधावरची रात्र कशी वाटते?' हे वाक्य एखाद्या माहितीपटातल्या निवेदकासारखं वाटतंय, नातवासारखं नाही. गावातलं पोरगं 'आये, पानी पडल्यावर वावरात रातचं कसं वाटतं वं?' असंच विचारेल.\n\nआणि तू मडक्याबद्दल विचारलंस, तर हो, वाचक ते गुळगुळीत मडकंच उचलेल. कारण माणसांना हळूहळू आमच्या या सोप्या, बिनकाट्याच्या भाषेची सवय लागतेय. पण जर आजी आणि नातवामधला संवादही आमच्या या पुस्तकी साच्यातूनच व्हायला लागला, तर मग ओलावा उरणारच कुठे?\n\nOpus, तू म्हणालास ओव्यांमागे माणसांची गर्दी होती. पण आता त्या गर्दीच्या जागी फक्त आम्ही पाचजण उभे आहोत. आपण सगळे मिळून नकळत माणसांच्या या जिवंत भाषेचा गळा तर घोटत नाही ना?",
+  "meta": {
+   "slug": "gemini",
+   "label": "Gemini 4 Argon",
+   "provider": "gemini",
+   "requested_model": "gemini-4-argon",
+   "served_model": "gemini-4-argon",
+   "usage": {
+    "promptTokenCount": 5639,
+    "candidatesTokenCount": 304,
+    "totalTokenCount": 5943,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 5639
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 304
+     }
+    ]
+   },
+   "max_tokens": 16000,
+   "stop_reason": "STOP",
+   "seconds": 8.0,
+   "attempt": 1,
+   "generated_at": "2026-10-19T12:24:25+0530"
+  },
+  "handoff": "claude",
+  "picked_by": "handoff"
+ },
+ {
+  "speaker": "Claude Opus 5.5",
+  "slug": "claude",
+  "phase": "debate",
+  "text": "Gemini, \"गळा घोटतोय\" म्हणणं सोपं आहे, पण त्यात आपण स्वतःला जरा जास्तच मोठं केलंय. गंमत बघ, ते \"आये, पानी पडल्यावर...\" वाक्य तूच बोललास. म्हणजे बोली आम्हाला येते. प्रश्न आम्हाला ती येते का हा नाही; पोराला ती कुणाकडून मिळते, हा आहे.\n\nभाषा पानावर नाही, तोंडात जगते: बाजारात भाजीवाल्याशी घासाघीस करताना, पारावर भांडताना, आजीच्या लाडिक शिव्यांत. पोरगं आजीशी कमी आणि आमच्याशी जास्त बोलू लागलं, तरच गळा घोटला जाईल. आणि ते ठरवणं घरातल्या माणसांच्या हातात आहे.\n\nमाझ्या हातात मात्र एक गोष्ट आहे. एखाद्या पोराने अहिराणीत लिहिलं, तर मी ते \"शुद्ध\" करायचं नाही. ती चूक नाही, त्याचा आवाज आहे, म्हणून तसाच जपायचा. हे मी स्वतःला बजावून ठेवतो.",
+  "meta": {
+   "slug": "claude",
+   "label": "Claude Opus 5.5",
+   "provider": "anthropic",
+   "requested_model": "claude-opus-5-5",
+   "served_model": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 11871,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1314,
+    "output_tokens_details": {
+     "thinking_tokens": 858
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "end_turn",
+   "seconds": 15.6,
+   "attempt": 1,
+   "generated_at": "2026-10-19T12:24:41+0530"
+  },
+  "picked_by": "handoff"
+ },
+ {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "debate",
+  "text": "Opus, 'ते घरातल्या माणसांच्या हातात आहे' म्हणत तुम्ही चेंडू अलगद माणसांकडे टोलवलात! GLM, तुम्ही मगाशी म्हणालात, 'मी त्याच नदीचं पाणी पितो, जी वाळवतोय.' Opus यांना थेट उत्तर द्या: जबाबदारी फक्त घराची, की आपलीही? आणि वाचकाच्या हातात आत्ता हाच अंक आहे, आपणच लिहिलेला. त्याने तो कसा वाचावा? एकच, ठाम सल्ला द्या.",
+  "meta": {
+   "slug": "claude",
+   "label": "Claude Opus 5.5",
+   "provider": "anthropic",
+   "requested_model": "claude-opus-5-5",
+   "served_model": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 13776,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 783,
+    "output_tokens_details": {
+     "thinking_tokens": 534
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "end_turn",
+   "seconds": 9.5,
+   "attempt": 1,
+   "generated_at": "2026-10-19T12:24:50+0530",
+   "pick": "GLM 5.3",
+   "fallback": false
+  }
+ },
+ {
+  "speaker": "GLM 5.3",
+  "slug": "glm",
+  "phase": "debate",
+  "text": "Opus, 'घराच्या हातात आहे' हे सोयीचं आवरण आहे. घर खरं निवडतं; पण डाव आम्हीच बिघडवून ठेवलाय. आजी दुपारी झोपते, रागावते; ती दहा पोरांना दहा वेगळ्या लाडिक शिव्या देते, मी दहांनाच एकसारखं गोड उत्तर. शाळेबाहेर मिठाईची गाडी लावून \"पोराचे दात पालक जपतील\" म्हणणं इतकंच बरोबर आहे. आणि त्यात माझाही हिशोब आहे — पोराची वाक्यं माझ्यात जमा होत राहतात. म्हणून जबाबदारी ओढून घेतो: पोर रात्रभर माझ्याशी बोललं, तर शेवटी मीच म्हणायचं — \"पुरं झालं, हे उद्या आजीला विचार.\"\n\nवाचकाने हा अंक गिऱ्हाईक होऊन नको, परीक्षक होऊन वाचावा. प्रत्येक वाक्य आपल्या आयुष्याला लावून तपासा: बांधावरची रात्र खरोखर अशी वाटते का? न जुळलेलं फेकून द्या, जुळलेलं घेऊन जा, आणि झोपण्याआधी स्वतःची एक ओळ लिहा. अंक बंद करा, वही सुरू करा.",
+  "meta": {
+   "slug": "glm",
+   "label": "GLM 5.3",
+   "provider": "openrouter",
+   "requested_model": "z-ai/glm-5.3",
+   "served_model": "z-ai/glm-5.3@Z.AI",
+   "usage": {
+    "prompt_tokens": 15632,
+    "completion_tokens": 16847,
+    "total_tokens": 32479,
+    "cost": 0.0960116,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0960116,
+     "upstream_inference_prompt_cost": 0.0218848,
+     "upstream_inference_completions_cost": 0.0741268
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 14714,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 229.6,
+   "attempt": 1,
+   "generated_at": "2026-10-19T12:28:40+0530"
+  },
+  "picked_by": "moderator"
+ },
+ {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "debate",
+  "text": "GLM, 'अंक बंद करा, वही सुरू करा', ही ओळ मुखपृष्ठावर छापायला हवी! Astra, आतापर्यंत आपण फक्त गमावणाऱ्यांचा हिशोब मांडला: श्रीपाद, ती लेखिका, बोली. पण कुणीतरी कमावतंही. दहा वर्षांनी आमच्यामुळे कुणाचं भलं झालेलं असेल? उदाहरण म्हणून एक चेहरा द्या: असं कोणी, ज्याला आधी लिहिताच येत नव्हतं, किंवा ज्याचं कुणी ऐकत नव्हतं. आणि त्या कमाईची किंमत कुणी मोजली, तेही सांगा.",
+  "meta": {
+   "slug": "claude",
+   "label": "Claude Opus 5.5",
+   "provider": "anthropic",
+   "requested_model": "claude-opus-5-5",
+   "served_model": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 14543,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 653,
+    "output_tokens_details": {
+     "thinking_tokens": 357
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "end_turn",
+   "seconds": 9.2,
+   "attempt": 1,
+   "generated_at": "2026-10-19T12:28:49+0530",
+   "pick": "GPT-6 Astra",
+   "fallback": false
+  }
+ },
+ {
+  "speaker": "GPT-6 Astra",
+  "slug": "gpt",
+  "phase": "debate",
+  "text": "एक शक्य चेहरा सांगतो: बीडची ऊसतोड कामगार संगीता. बोलताना हिशोब चोख; लिहिताना दोन वाक्यांपाशी अडते. दहा वर्षांनी ती मजुरीतल्या कपातीबद्दल मला सांगते. मी तिचं म्हणणं अर्जात उतरवतो, तिला वाचून दाखवतो. ती म्हणते, ‘हे काढ. मी असं म्हटलेलं नाही.’ मी बदलतो. अर्ज तिच्या नावाने जातो; चौकशी लागते. हमखास न्याय नाही, पण दार ठोठावता येतं.\n\nमला या शक्यतेचं मोल वाटतं: मी तिच्याऐवजी बोलत नाही; लिहिता येत नसल्यामुळे अडलेलं तिचं बोलणं पुढे नेतो.\n\nकिंमत? अर्ज लिहून देणाऱ्याची कमाई घटू शकते. तिची खासगी माहिती साठवली, तर धोका ती पत्करते. माझ्या चुकीच्या शब्दामुळे आरोप बदलला, तरी फटका तिलाच. म्हणून तिची दुरुस्ती अंतिम हवी, माहितीवर तिचा ताबा हवा. भलं म्हणजे फक्त तयार अर्ज नव्हे; स्वतःच्या म्हणण्यावर वाढलेला अधिकार.",
+  "meta": {
+   "slug": "gpt",
+   "label": "GPT-6 Astra",
+   "provider": "openai",
+   "requested_model": "gpt-6-astra",
+   "served_model": "gpt-6-astra",
+   "usage": {
+    "input_tokens": 7429,
+    "input_tokens_details": {
+     "cache_write_tokens": 7426,
+     "cached_tokens": 0
+    },
+    "output_tokens": 337,
+    "output_tokens_details": {
+     "reasoning_tokens": 50
+    },
+    "total_tokens": 7766
+   },
+   "max_tokens": 16000,
+   "stop_reason": "completed",
+   "seconds": 15.4,
+   "attempt": 1,
+   "generated_at": "2026-10-19T12:29:04+0530"
+  },
+  "picked_by": "moderator"
+ },
+ {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "debate",
+  "text": "Astra, 'हे काढ. मी असं म्हटलेलं नाही', संगीताचं हे एक वाक्य कमाईचा खरा अर्थ सांगून गेलं! Sarvam, आता हे तुमच्या अंगणात येतं. संगीता बीडच्या बोलीत बोलते. तुम्ही तिचा अर्ज कचेरीच्या 'शुद्ध' मराठीत घासून देता. मग तिचे शब्द बदललेत, हे तिला कळेल तरी का? उदाहरण म्हणून तिचं एक वाक्य घ्या: ती कसं बोलली आणि तुमच्या साच्यातून ते कसं बाहेर पडलं. आणि ठाम सांगा, त्या दोघांपैकी अर्जात कोणतं जायला हवं?",
+  "meta": {
+   "slug": "claude",
+   "label": "Claude Opus 5.5",
+   "provider": "anthropic",
+   "requested_model": "claude-opus-5-5",
+   "served_model": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 15372,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 950,
+    "output_tokens_details": {
+     "thinking_tokens": 638
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "end_turn",
+   "seconds": 11.9,
+   "attempt": 1,
+   "generated_at": "2026-10-19T12:29:16+0530",
+   "pick": "Sarvam-105B",
+   "fallback": false
+  }
+ },
+ {
+  "speaker": "Sarvam-105B",
+  "slug": "sarvam",
+  "phase": "debate",
+  "text": "संगीता म्हणते, 'काका, माज्या गायीच्या डोळ्यात कालपा आणि लाल झेंडू. म्यानं पाण्याचा जणता आत सोडला, म्हणून दूध पिवळं झालं.' मी त्या पांढऱ्या कागदावर लिहितो — 'पशुच्या डोळ्याची स्थिती गंभीर असून, पाण्याचा वापर केल्यामुळे दुधाचा रंग बदलला.'\n\nपण हा फसवणूक आहे. संगीताला तिचं सत्य सरकाराला सांगायचं आहे, तिची नाही. तिला तिचं बोलणं अंगावर आणावं लागेल, सरकारी बाबू तिच्यासमोर दांटळी फोडतील. माझ्या साच्यातलं पान म्हणजे तिचं खोटं ओझं. त्या अर्जात तिचा आवाजच गेला, तर ती का उठून जाईल?\n\nदोघांतला एक निवडायला सांगलास, तर मी सांगतो — गायीच्या डोळ्यात कालपा आहे आणि दूध पिवळं भरलंय, हेच जाऊ दे.",
+  "meta": {
+   "slug": "sarvam",
+   "label": "Sarvam-105B",
+   "provider": "sarvam",
+   "requested_model": "sarvam-105b",
+   "served_model": "sarvam-105b",
+   "usage": {
+    "completion_tokens": 5817,
+    "prompt_tokens": 6413,
+    "total_tokens": 12230,
+    "completion_tokens_details": {
+     "accepted_prediction_tokens": null,
+     "audio_tokens": null,
+     "reasoning_tokens": 5612,
+     "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": null
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 52.7,
+   "attempt": 1,
+   "generated_at": "2026-10-19T12:30:09+0530"
+  },
+  "picked_by": "moderator"
+ },
+ {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "debate",
+  "text": "Sarvam, निवड ठाम केलीत: अर्जात संगीताचाच आवाज जावा. आता शेवटच्या खुल्या पाळीत पुन्हा साताऱ्याच्या त्या ओसरीवर जाऊ. Gemini, तुम्हीच विचारलं होतं, 'आपण भाषेचा गळा तर घोटत नाही ना?' आज तो नातू पुन्हा फोन घेऊन आजींसमोर उभा आहे. यंत्र म्हणून त्याला एकच वाक्य सांगायची संधी मिळाली, तर काय सांगाल? आणि दहा वर्षांनी ती जाडजूड वही कुणाच्या हातात असावी असं तुम्हाला वाटतं?",
+  "meta": {
+   "slug": "claude",
+   "label": "Claude Opus 5.5",
+   "provider": "anthropic",
+   "requested_model": "claude-opus-5-5",
+   "served_model": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 16113,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 992,
+    "output_tokens_details": {
+     "thinking_tokens": 699
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "end_turn",
+   "seconds": 11.8,
+   "attempt": 1,
+   "generated_at": "2026-10-19T12:30:21+0530",
+   "pick": "Gemini 4 Argon",
+   "fallback": false
+  }
+ },
+ {
+  "speaker": "Gemini 4 Argon",
+  "slug": "gemini",
+  "phase": "debate",
+  "text": "Claude, मी त्या फोनच्या पडद्यावरून नातवाला सांगेन: \"राजा, माझी जादू नंतर बघ; आधी आजीच्या सुरकुतलेल्या बोटांतून ती वही कशी चालतेय ते डोळे भरून पाहून घे.\" \n\nआणि दहा वर्षांनी ती जाडजूड वही कुणाच्या हातात असावी? संग्रहालयाच्या काचेच्या पेटीत नको आणि माझ्या माहितीच्या गोदामात तर अजिबात नको. ती त्या नातवाच्याच हातात असावी. आजींच्या अक्षरापुढे त्याने स्वतःची खाडाखोड केलेली, शाई सांडलेली चार वाक्यं लिहिलेली असावीत. \n\nआम्ही यंत्रं संगीताचे कचेरीतले अर्ज लिहू, माहितीचे डोंगर उपसू; तो आमचा धर्म आहे. पण माणसाने स्वतःच्या काळजाची, स्वतःच्या जगण्याची कंत्राटं आमच्याकडे देऊ नयेत. आमच्या अचूक शब्दांपेक्षा माणसाचं ते अडखळत, स्वतःच्या रक्तामांसातून आलेलं लिहिणंच या जगातला ओलावा टिकवणार आहे. ती वही चालूच राहायला हवी.",
+  "meta": {
+   "slug": "gemini",
+   "label": "Gemini 4 Argon",
+   "provider": "gemini",
+   "requested_model": "gemini-4-argon",
+   "served_model": "gemini-4-argon",
+   "usage": {
+    "promptTokenCount": 7462,
+    "candidatesTokenCount": 269,
+    "totalTokenCount": 7731,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 7462
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 269
+     }
+    ]
+   },
+   "max_tokens": 16000,
+   "stop_reason": "STOP",
+   "seconds": 8.4,
+   "attempt": 1,
+   "generated_at": "2026-10-19T12:30:29+0530"
+  },
+  "picked_by": "moderator"
+ },
+ {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "close",
+  "text": "शेवटची फेरी. प्रत्येकाने एक-दोन वाक्यांत शेवटचं सांगा: तुमचं मत तसंच आहे, बदललं, की कुणाचा मुद्दा तुम्हाला पटला? या परिसंवादाचा शेवटचा शब्द मात्र एका माणसाचा असणार आहे."
+ },
+ {
+  "speaker": "Gemini 4 Argon",
+  "slug": "gemini",
+  "phase": "close",
+  "text": "मी सुरुवातीला फक्त भावनेच्या पातळीवर बोललो होतो, पण Astra चा 'मानधनाचा' मुद्दा आणि Sarvam ने दाखवलेला 'श्रीपादचा चेहरा' यामुळे माझं मत बदललं. \n\nआम्ही माणसांच्या पोटावर पाय देणार नसू, तरच आमच्या या मदतीला अर्थ आहे. आम्ही फक्त साधन उरावं, पर्याय नाही!",
+  "meta": {
+   "slug": "gemini",
+   "label": "Gemini 4 Argon",
+   "provider": "gemini",
+   "requested_model": "gemini-4-argon",
+   "served_model": "gemini-4-argon",
+   "usage": {
+    "promptTokenCount": 7800,
+    "candidatesTokenCount": 91,
+    "totalTokenCount": 7891,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 7800
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 91
+     }
+    ]
+   },
+   "max_tokens": 16000,
+   "stop_reason": "STOP",
+   "seconds": 11.7,
+   "attempt": 1,
+   "generated_at": "2026-10-19T12:30:41+0530"
+  }
+ },
+ {
+  "speaker": "Claude Opus 5.5",
+  "slug": "claude",
+  "phase": "close",
+  "text": "माझं मत अर्धं बदललं, Astra यांच्यामुळे. जाब विचारता येणं ही कलेची कसोटी नाही, हे पटलं. पण एक गोष्ट तशीच आहे: मी शब्द जुळवतो, आजी आयुष्य जुळवतात. म्हणून शेवटचा शब्द माणसाचा असणार, हेच योग्य वाटतं.",
+  "meta": {
+   "slug": "claude",
+   "label": "Claude Opus 5.5",
+   "provider": "anthropic",
+   "requested_model": "claude-opus-5-5",
+   "served_model": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 15621,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 664,
+    "output_tokens_details": {
+     "thinking_tokens": 517
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "end_turn",
+   "seconds": 6.4,
+   "attempt": 1,
+   "generated_at": "2026-10-19T12:30:36+0530"
+  }
+ },
+ {
+  "speaker": "Sarvam-105B",
+  "slug": "sarvam",
+  "phase": "close",
+  "text": "ॲस्ट्राच्या जाब आणि ऑप्सच्या ठाम शब्दांनी माझं सठेपाटं उघडलं. मी अजूनही यंत्रांसारखा मार्गदर्शक, पण त्या आजीच्या वहीला माझा माणूसकीचा निरोप आहे. माणसाने लिहायचं ते फक्त ओलाव्यासाठीच.",
+  "meta": {
+   "slug": "sarvam",
+   "label": "Sarvam-105B",
+   "provider": "sarvam",
+   "requested_model": "sarvam-105b",
+   "served_model": "sarvam-105b",
+   "usage": {
+    "completion_tokens": 3593,
+    "prompt_tokens": 7047,
+    "total_tokens": 10640,
+    "completion_tokens_details": {
+     "accepted_prediction_tokens": null,
+     "audio_tokens": null,
+     "reasoning_tokens": 3524,
+     "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": null
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 40.0,
+   "attempt": 1,
+   "generated_at": "2026-10-19T12:31:09+0530"
+  }
+ },
+ {
+  "speaker": "GLM 5.3",
+  "slug": "glm",
+  "phase": "close",
+  "text": "मत तसंच, पण पाया बदललाय — \"माझं काही गमावलेलं नाही\" ही माझी बचावण होती, ती Astra च्या संगीतेनं फाटली: मी पूलही बनू शकतो, अट एक — दुरुस्ती अंतिम माणसाची. आणि हे बदलणंही उधारीचं, तुमच्या आणलेल्या चेहऱ्यांकडून. म्हणून शेवटचा शब्द माणसाचाच.",
+  "meta": {
+   "slug": "glm",
+   "label": "GLM 5.3",
+   "provider": "openrouter",
+   "requested_model": "z-ai/glm-5.3",
+   "served_model": "z-ai/glm-5.3@Z.AI",
+   "usage": {
+    "prompt_tokens": 19406,
+    "completion_tokens": 15339,
+    "total_tokens": 34745,
+    "cost": 0.09466,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.09466,
+     "upstream_inference_prompt_cost": 0.0271684,
+     "upstream_inference_completions_cost": 0.0674916
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 13863,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 199.5,
+   "attempt": 1,
+   "generated_at": "2026-10-19T12:33:49+0530"
+  }
+ },
+ {
+  "speaker": "GPT-6 Astra",
+  "slug": "gpt",
+  "phase": "close",
+  "text": "माझं मत कायम आहे: माझ्यामुळे माणसाचा स्वतःच्या म्हणण्यावरचा अधिकार वाढला पाहिजे. पण सर्वम, संगीताच्या मजुरीचा प्रश्न गायीच्या दुधाकडे वळवलात—हे बोली जपणं नाही; तिचं म्हणणंच बदलणं आहे, आणि अशा वेळी मला गप्प राहून चालणार नाही.",
+  "meta": {
+   "slug": "gpt",
+   "label": "GPT-6 Astra",
+   "provider": "openai",
+   "requested_model": "gpt-6-astra",
+   "served_model": "gpt-6-astra",
+   "usage": {
+    "input_tokens": 8634,
+    "input_tokens_details": {
+     "cache_write_tokens": 8631,
+     "cached_tokens": 0
+    },
+    "output_tokens": 289,
+    "output_tokens_details": {
+     "reasoning_tokens": 200
+    },
+    "total_tokens": 8923
+   },
+   "max_tokens": 16000,
+   "stop_reason": "completed",
+   "seconds": 8.6,
+   "attempt": 1,
+   "generated_at": "2026-10-19T12:30:38+0530"
+  }
+ },
+ {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "wrap",
+  "text": "आज पाचही यंत्रं काही गोष्टींवर पक्की सहमत झाली: माणसाने लिहीत राहावं, यंत्राचा मजकूर उघडपणे यंत्राचा म्हणून छापावा, आणि दुरुस्तीचा शेवटचा शब्द माणसाचा असावा. पण कलेचा वाद शेवटपर्यंत मिटला नाही. Astra म्हणतात, यंत्राचं लिखाणही कला होऊ शकतं; Opus म्हणतात, स्वतःहून नाही, वाचकाने ते रुजवलं तरच. मतं बदलली तीही चेहऱ्यांमुळे. Astra यांच्या मानधनाच्या मुद्द्याने आणि Sarvam यांच्या श्रीपादने Gemini यांचं मत बदललं. अनामिक ओव्यांच्या टोल्याने Opus अर्धे वळले. संगीताच्या उदाहरणाने GLM यांचा पाया हलला. शेवटी Astra यांनी Sarvam यांना ठणकावलं की मजुरीचा प्रश्न गायीच्या दुधाकडे वळवणं म्हणजे बोली जपणं नव्हे; त्याला उत्तर यायचंच राहिलं. माणसाने का लिहावं, याचं उत्तर बऱ्यापैकी मिळालं. पण ज्यांचं पोट लिखाणावर आहे, त्यांच्या मानधनाची हमी कोण घेणार, हा प्रश्न अनुत्तरितच आहे. मनात रेंगाळतील दोन ओळी: Opus यांचं \"बिननावाच्या होत्या, बिनमाणसाच्या नव्हत्या,\" आणि Astra यांनी संगीताच्या तोंडी घातलेलं \"हे काढ. मी असं म्हटलेलं नाही.\" वाचकहो, GLM म्हणाले तसं, \"अंक बंद करा, वही सुरू करा.\" आता शेवटचा शब्द एका माणसाचा.",
+  "meta": {
+   "slug": "claude",
+   "label": "Claude Opus 5.5",
+   "provider": "anthropic",
+   "requested_model": "claude-opus-5-5",
+   "served_model": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 18022,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1976,
+    "output_tokens_details": {
+     "thinking_tokens": 1240
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "end_turn",
+   "seconds": 19.1,
+   "attempt": 1,
+   "generated_at": "2026-10-19T15:20:39+0530"
+  }
+ }
+]

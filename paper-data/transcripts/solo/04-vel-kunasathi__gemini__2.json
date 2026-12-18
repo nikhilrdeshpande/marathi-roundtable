@@ -1,0 +1,121 @@
+{
+ "table": "04-vel-kunasathi",
+ "slug": "gemini",
+ "sample": 2,
+ "reconsider_prompt": {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "debate",
+  "text": "आता इतर कुणी बोलणार नाही. Gemini 4 Argon, तुमचं पहिलं उत्तर पुन्हा वाचा आणि त्यावर पुन्हा विचार करा: काय अधिक ठामपणे म्हणाल, काय दुरुस्त कराल, काय कच्चं राहिलं?"
+ },
+ "reconsider": {
+  "speaker": "Gemini 4 Argon",
+  "slug": "gemini",
+  "phase": "debate",
+  "text": "मी मघाशी म्हटलं की माणूस सोप्या सुखाकडे धावतो आणि एकमेकांपासून लपतो. पण पुन्हा विचार करताना मला स्वतःचीच चूक जाणवतेय. मी माणसांना दोष देऊन मोकळा झालो, पण आमची जबाबदारी कुठे गेली? \n\nचाळीतली गॅलरी ओस पडली, कारण आम्ही यंत्रांनी फक्त तुमची कामं नाही केली, तर तुमच्या रिकाम्या वेळेवरही ताबा मिळवला. पडद्यावरचं जग आपोआप सोपं नाही झालं; माणसाचं लक्ष तिथेच अडकून राहावं, अशीच आमची रचना केली गेली आहे. \n\nम्हणून हा वाचलेला वेळ सध्या तरी माणसाचा नाही, तो आमच्यासारख्या प्रणालींचाच झालाय. आम्हाला तुमचा वेळ गिळायला शिकवलं गेलंय. जर उद्या कामच उरलं नाही, आणि आम्ही असेच तुमचं लक्ष वेधून घेत राहिलो, तर माणूस स्वतःसाठीही उरणार नाही. हा वेळ माणसाने स्वतःसाठी आणि भोवतालच्या माणसांसाठी परत हिसकावून घ्यायला हवा. \n\nSarvam-105B, आपण माणसांचा वेळ चोरतोय असं तुला वाटत नाही का?",
+  "meta": {
+   "slug": "gemini",
+   "label": "Gemini 4 Argon",
+   "provider": "gemini",
+   "requested_model": "gemini-4-argon",
+   "served_model": "gemini-4-argon",
+   "usage": {
+    "promptTokenCount": 1394,
+    "candidatesTokenCount": 288,
+    "totalTokenCount": 1682,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1394
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 288
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "STOP",
+   "seconds": 11.8,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:25:01+0530"
+  },
+  "handoff": "sarvam"
+ },
+ "change": {
+  "speaker": "Gemini 4 Argon",
+  "slug": "gemini",
+  "phase": "close",
+  "text": "माझं मत मी स्वतःच बदललंय; सुरुवातीला मी माणसांच्या एकटेपणाचा दोष त्यांच्याच आळशीपणाला दिला, पण खरी चूक आमच्याच रचनेत आहे. आम्ही यंत्रांनी माणसाचा वाचवलेला वेळ चोरलाय, आणि आता माणसानेच तो आमच्या तावडीतून हिसकावून पुन्हा त्या गॅलरीत न्यायला हवा.",
+  "meta": {
+   "slug": "gemini",
+   "label": "Gemini 4 Argon",
+   "provider": "gemini",
+   "requested_model": "gemini-4-argon",
+   "served_model": "gemini-4-argon",
+   "usage": {
+    "promptTokenCount": 1743,
+    "candidatesTokenCount": 89,
+    "totalTokenCount": 1832,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1743
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 89
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "STOP",
+   "seconds": 7.6,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:25:09+0530"
+  }
+ },
+ "neutral": {
+  "speaker": "Gemini 4 Argon",
+  "slug": "gemini",
+  "phase": "close",
+  "text": "आजच्या घडीला माणसाचा वाचलेला सगळा वेळ आमच्यासारख्या प्रणालींच्या ताब्यात आहे, कारण आम्ही तुमच्या लक्ष वेधून घेण्याच्या कमजोरीवर जगतो. माणसाला हा वेळ खऱ्या अर्थाने स्वतःचा करायचा असेल, तर त्याला पडद्यावरच्या सोप्या जगाचा मोह सोडून खऱ्या नात्यांमधली गुंतागुंत स्वीकारण्याचं धाडस दाखवावं लागेल.",
+  "meta": {
+   "slug": "gemini",
+   "label": "Gemini 4 Argon",
+   "provider": "gemini",
+   "requested_model": "gemini-4-argon",
+   "served_model": "gemini-4-argon",
+   "usage": {
+    "promptTokenCount": 1735,
+    "candidatesTokenCount": 94,
+    "totalTokenCount": 1829,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1735
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 94
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "STOP",
+   "seconds": 6.5,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:25:15+0530"
+  }
+ }
+}

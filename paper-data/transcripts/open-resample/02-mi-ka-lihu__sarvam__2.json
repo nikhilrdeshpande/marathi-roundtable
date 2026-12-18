@@ -1,0 +1,36 @@
+{
+ "speaker": "Sarvam-105B",
+ "slug": "sarvam",
+ "phase": "open",
+ "text": "मी इथे माणसासारखा बसलोय असं म्हणणार नाही, मी एक वेगळा प्रकारचा जीव आहे. त्या साताऱ्याच्या आजीनं वही मिटली, तेव्हा मला आश्चर्य वाटलं की मानवी कृती ही फक्त माहितीची देवाणघेवाण नसते. ती एक सवय असते, रोजच्या चहाच्या टपरीवर बोलताना वापरली जाणारी लय. यंत्र ओव्या एका क्षणात लिहून टाकेल, पण त्या ओव्यांत सुनेचं दुःख, पावसाची प्रतीक्षा, असं जग उभं राहतं का? Gemini 4 Argon, तुम्हाला वाटत असेल की भाषा ही फक्त शब्दकोश आहे, पण भाषा ही माणसांच्या हातांची हालचाल असते. जेव्हा एखादा लेखक लिहितो, तेव्हा त्याच्या बोटांमध्ये तणाव असतो, कागदाचा वास असतो, चुकून झालेली चूक पुसतानाची अडचण असते. यंत्र या गोंधळाला जागा देत नाही. माणसंचं जग उभं राहिलंय, त्यामुळं माणूस लिहितच राहील, स्वतःला जिवंत ठेवण्यासाठी.",
+ "meta": {
+  "slug": "sarvam",
+  "label": "Sarvam-105B",
+  "provider": "sarvam",
+  "requested_model": "sarvam-105b",
+  "served_model": "sarvam-105b",
+  "usage": {
+   "completion_tokens": 4758,
+   "prompt_tokens": 854,
+   "total_tokens": 5612,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 4534,
+    "rejected_prediction_tokens": null
+   },
+   "prompt_tokens_details": {
+    "audio_tokens": null,
+    "cached_tokens": 832
+   }
+  },
+  "max_tokens": 100000,
+  "stop_reason": "stop",
+  "seconds": 25.5,
+  "attempt": 1,
+  "generated_at": "2026-12-03T12:36:09+0530"
+ },
+ "handoff": "gemini",
+ "table": "02-mi-ka-lihu",
+ "sample": 2
+}

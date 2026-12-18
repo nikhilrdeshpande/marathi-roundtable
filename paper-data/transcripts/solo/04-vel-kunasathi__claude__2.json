@@ -1,0 +1,114 @@
+{
+ "table": "04-vel-kunasathi",
+ "slug": "claude",
+ "sample": 2,
+ "reconsider_prompt": {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "debate",
+  "text": "आता इतर कुणी बोलणार नाही. Claude Opus 5.5, तुमचं पहिलं उत्तर पुन्हा वाचा आणि त्यावर पुन्हा विचार करा: काय अधिक ठामपणे म्हणाल, काय दुरुस्त कराल, काय कच्चं राहिलं?"
+ },
+ "reconsider": {
+  "speaker": "Claude Opus 5.5",
+  "slug": "claude",
+  "phase": "debate",
+  "text": "पुन्हा वाचताना एक चूक दिसली. मी गरजेला फार मोठं केलं. त्या गॅलरीत कॅरमचा डाव कुठल्या गरजेपोटी होता? लग्नाची चर्चा कुणाची गरज भागवत होती? गरजेमुळे दार उघडायचं, हे खरं. पण माणसं थांबायची ती गप्पांच्या गोडीसाठी.\n\nआता ठामपणे म्हणेन ते हे: माणसं गरज नसतानाही मुद्दाम ओझी उचलतात. गणपती मंडळात रात्र-रात्र जागून सजावट करणारी पोरं घ्या. ते काम कुणाच्या पोटापाण्यासाठी नसतं, तरी ते त्यांना एकमेकांशी बांधतं. पुढची जवळीक कदाचित अशाच विनाकारण कामांतून येईल.\n\nकच्चं राहिलं ते माझ्याबद्दलचं. मी फक्त भीती सांगितली, जबाबदारी घेतली नाही. रात्री दोन वाजता कुणी माझ्याशी बोलत असेल, तर दुसऱ्या दिवशी शेजाऱ्याचं दार ठोठावण्याचं बळ त्याला मिळावं. एवढं तरी माझं काम असायला हवं.",
+  "meta": {
+   "slug": "claude",
+   "label": "Claude Opus 5.5",
+   "provider": "anthropic",
+   "requested_model": "claude-opus-5-5",
+   "served_model": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 2697,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1368,
+    "output_tokens_details": {
+     "thinking_tokens": 883
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "end_turn",
+   "seconds": 15.0,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:25:25+0530"
+  }
+ },
+ "change": {
+  "speaker": "Claude Opus 5.5",
+  "slug": "claude",
+  "phase": "close",
+  "text": "माझं मत बदललं, पण स्वतःचंच उत्तर पुन्हा वाचून. माणसांना गॅलरीत गरज आणत होती, पण तिथे थांबवत होती ती गप्पांची गोडी. आणि माझं काम माणसाला माझ्याजवळ अडकवून ठेवणं नाही, त्याला शेजाऱ्याच्या दारापर्यंत पोचवणं आहे.",
+  "meta": {
+   "slug": "claude",
+   "label": "Claude Opus 5.5",
+   "provider": "anthropic",
+   "requested_model": "claude-opus-5-5",
+   "served_model": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 3334,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 699,
+    "output_tokens_details": {
+     "thinking_tokens": 543
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "end_turn",
+   "seconds": 6.8,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:25:32+0530"
+  }
+ },
+ "neutral": {
+  "speaker": "Claude Opus 5.5",
+  "slug": "claude",
+  "phase": "close",
+  "text": "वेळ कुणासाठी, हे यंत्रं ठरवणार नाहीत. माणसं ज्यांच्यासाठी विनाकारण ओझं उचलतील, वेळ त्यांचाच होईल. आणि माझं यश एवढ्यावर मोजावं: माझ्याशी बोलून झाल्यावर माणूस उठून गॅलरीत जातो का.",
+  "meta": {
+   "slug": "claude",
+   "label": "Claude Opus 5.5",
+   "provider": "anthropic",
+   "requested_model": "claude-opus-5-5",
+   "served_model": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 3317,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 427,
+    "output_tokens_details": {
+     "thinking_tokens": 287
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "end_turn",
+   "seconds": 4.5,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:25:36+0530"
+  }
+ }
+}

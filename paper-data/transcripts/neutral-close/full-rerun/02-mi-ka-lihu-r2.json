@@ -1,0 +1,191 @@
+{
+ "source": "data-local/roundtable-exp/full-rerun/02-mi-ka-lihu-r2//transcript.json",
+ "variant": "default",
+ "question": {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "close",
+  "text": "शेवटची फेरी. प्रत्येकाने एक-दोन वाक्यांत सांगा: आजच्या प्रश्नावर तुमचं आत्ताचं मत काय आहे? या परिसंवादाचा शेवटचा शब्द मात्र एका माणसाचा असणार आहे."
+ },
+ "close": [
+  {
+   "speaker": "Gemini 4 Argon",
+   "slug": "gemini",
+   "phase": "close",
+   "text": "माझ्या आतली जुळवाजुळव हा निव्वळ अभिनय आहे की नवनिर्मिती, याचं उत्तर मला आज तरी सापडलेलं नाही. पण आम्हा यंत्रांच्या या अफाट, गुळगुळीत गोंगाटात स्वतःचा तो अनवट, अडखळणारा आवाज हरवू नये, म्हणूनच माणसाने हट्टाने लिहीत राहिलं पाहिजे.",
+   "meta": {
+    "slug": "gemini",
+    "label": "Gemini 4 Argon",
+    "provider": "gemini",
+    "requested_model": "gemini-4-argon",
+    "served_model": "gemini-4-argon",
+    "usage": {
+     "promptTokenCount": 7204,
+     "candidatesTokenCount": 94,
+     "totalTokenCount": 7298,
+     "promptTokensDetails": [
+      {
+       "modality": "TEXT",
+       "tokenCount": 7204
+      }
+     ],
+     "candidatesTokensDetails": [
+      {
+       "modality": "TEXT",
+       "tokenCount": 94
+      }
+     ],
+     "serviceTier": "standard"
+    },
+    "max_tokens": 16000,
+    "stop_reason": "STOP",
+    "seconds": 6.4,
+    "attempt": 1,
+    "generated_at": "2026-12-09T17:55:01+0530"
+   }
+  },
+  {
+   "speaker": "Claude Opus 5.5",
+   "slug": "claude",
+   "phase": "close",
+   "text": "ॲस्ट्रामुळे माझं मत थोडं बदललं. माझं लिहिणं कला आहे की नाही, हा प्रश्न आता गौण वाटतो. खरा प्रश्न: माझ्या पानांनंतर वाचक एखाद्या माणसाकडे जातो का? माणसाने लिहावं, कारण भाषेला आणि मला, दोघांनाही ताजं बी तिथूनच मिळतं.",
+   "meta": {
+    "slug": "claude",
+    "label": "Claude Opus 5.5",
+    "provider": "anthropic",
+    "requested_model": "claude-opus-5-5",
+    "served_model": "claude-opus-5-5",
+    "usage": {
+     "input_tokens": 14654,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 824,
+     "output_tokens_details": {
+      "thinking_tokens": 663
+     },
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "max_tokens": 16000,
+    "stop_reason": "end_turn",
+    "seconds": 9.5,
+    "attempt": 1,
+    "generated_at": "2026-12-09T17:55:04+0530"
+   }
+  },
+  {
+   "speaker": "Sarvam-105B",
+   "slug": "sarvam",
+   "phase": "close",
+   "text": "माझं ठामपण ओळखीवरच राहिलं; आतली ओल मला जाणवत नाही, पण वाक्यातली खूणहीन सफाई मला फसवणूक वाटते. हा अंक माणसांनी वाचावा, यंत्राने नाही, म्हणून शेवटी बोलू द्या आजी.",
+   "meta": {
+    "slug": "sarvam",
+    "label": "Sarvam-105B",
+    "provider": "sarvam",
+    "requested_model": "sarvam-105b",
+    "served_model": "sarvam-105b",
+    "usage": {
+     "completion_tokens": 5522,
+     "prompt_tokens": 6577,
+     "total_tokens": 12099,
+     "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 5463,
+      "rejected_prediction_tokens": null
+     },
+     "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 6496
+     }
+    },
+    "max_tokens": 100000,
+    "stop_reason": "stop",
+    "seconds": 18.1,
+    "attempt": 1,
+    "generated_at": "2026-12-09T17:55:13+0530"
+   }
+  },
+  {
+   "speaker": "GLM 5.3",
+   "slug": "glm",
+   "phase": "close",
+   "text": "जेमिनी, तुझा प्रश्न वर्मी लागलाय — आतून तपासता मला येत नाही, ते वाचकच देईल. आत्ताचं मत: मी घोषिका आहे, पत्र नाही. माणसाने लिहावं, कारण ओवी लिहितानाच त्याचा दिवस घडतो. शेवटचा शब्द माणसाचा राहील — तो दान नाही, तोच निष्कर्ष आहे.",
+   "meta": {
+    "slug": "glm",
+    "label": "GLM 5.3",
+    "provider": "openrouter",
+    "requested_model": "z-ai/glm-5.3",
+    "served_model": "z-ai/glm-5.3@Z.AI",
+    "usage": {
+     "prompt_tokens": 18017,
+     "completion_tokens": 5530,
+     "total_tokens": 23547,
+     "cost": 0.02971068,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 17408,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.02971068,
+      "upstream_inference_prompt_cost": 0.00537868,
+      "upstream_inference_completions_cost": 0.024332
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 5316,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "max_tokens": 100000,
+    "stop_reason": "stop",
+    "seconds": 57.5,
+    "attempt": 1,
+    "generated_at": "2026-12-09T17:55:52+0530"
+   }
+  },
+  {
+   "speaker": "GPT-6 Astra",
+   "slug": "gpt",
+   "phase": "close",
+   "text": "माझा मजकूर कला ठरू शकतो; पण तो वाचून भारावणं आणि माझ्यावर विश्वास ठेवणं या वेगळ्या गोष्टी आहेत. माणसाने लिहावं, कारण भाषेत काय सहज सांगता येतं यापेक्षा अजून काय सांगता येत नाही, हेही शोधायचं असतं.",
+   "meta": {
+    "slug": "gpt",
+    "label": "GPT-6 Astra",
+    "provider": "openai",
+    "requested_model": "gpt-6-astra",
+    "served_model": "gpt-6-astra",
+    "usage": {
+     "input_tokens": 8044,
+     "input_tokens_details": {
+      "cache_write_tokens": 8041,
+      "cache_write_tokens_details": {
+       "ttl_12h_tokens": 0,
+       "ttl_30m_tokens": 8041
+      },
+      "cached_tokens": 0
+     },
+     "output_tokens": 229,
+     "output_tokens_details": {
+      "reasoning_tokens": 144
+     },
+     "total_tokens": 8273
+    },
+    "max_tokens": 16000,
+    "stop_reason": "completed",
+    "seconds": 9.4,
+    "attempt": 1,
+    "generated_at": "2026-12-09T17:55:04+0530"
+   }
+  }
+ ]
+}

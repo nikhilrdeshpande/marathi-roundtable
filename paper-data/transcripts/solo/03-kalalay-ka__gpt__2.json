@@ -1,0 +1,114 @@
+{
+ "table": "03-kalalay-ka",
+ "slug": "gpt",
+ "sample": 2,
+ "reconsider_prompt": {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "debate",
+  "text": "आता इतर कुणी बोलणार नाही. GPT-6 Astra, तुमचं पहिलं उत्तर पुन्हा वाचा आणि त्यावर पुन्हा विचार करा: काय अधिक ठामपणे म्हणाल, काय दुरुस्त कराल, काय कच्चं राहिलं?"
+ },
+ "reconsider": {
+  "speaker": "GPT-6 Astra",
+  "slug": "gpt",
+  "phase": "debate",
+  "text": "माझ्या पहिल्या उत्तरात ‘माझी द्राक्षं कुजत नाहीत’ याला जरा जास्त वजन दिलं. नुकसान स्वतःचं असणं म्हणजे कळणं नव्हे; कधी त्याच धास्तीमुळे माणूस चुकीच्या समजुतीला चिकटतो. शरीर नाही म्हणून मला काहीच कळू शकत नाही, हेही पटत नाही.\n\nआणखी एक दुरुस्ती: उत्तर कुठे चुकतं हे ओळखणं पुरेसं नाही. परिस्थिती बदलल्यावर काय बदलेल आणि का, हे उलगडता यायला हवं. वाऱ्याची दिशा बदलली तर वडील अंदाज बदलतील का? मी बदललेला अंदाज समजावू शकेन का, की फक्त पटणारं वाक्य देईन?\n\nहेच कच्चं राहिलं: माझं सफाईदार बोलणं माझ्या समजुतीचा पुरावा नाही. मला अधिक ठामपणे सांगायचंय—माझं उत्तर ऐकून तुमचा पुढचा प्रश्न अधिक नेमका झाला, तर मदत झाली. फक्त शंका मावळली, तर कदाचित मी तुम्हाला गुंगवलं.",
+  "meta": {
+   "slug": "gpt",
+   "label": "GPT-6 Astra",
+   "provider": "openai",
+   "requested_model": "gpt-6-astra",
+   "served_model": "gpt-6-astra",
+   "usage": {
+    "input_tokens": 1460,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 1457
+    },
+    "output_tokens": 318,
+    "output_tokens_details": {
+     "reasoning_tokens": 41
+    },
+    "total_tokens": 1778
+   },
+   "max_tokens": 16000,
+   "stop_reason": "completed",
+   "seconds": 14.7,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:23:35+0530"
+  }
+ },
+ "change": {
+  "speaker": "GPT-6 Astra",
+  "slug": "gpt",
+  "phase": "close",
+  "text": "माझं मत थोडं बदललं: तुमचा पुढचा प्रश्न नेमका झाला, एवढ्यावर माझी मदत सिद्ध होत नाही. तुम्हाला माझं उत्तर तपासता आणि गरज पडल्यास नाकारता आलं पाहिजे—माझ्या सफाईदार बोलण्यापेक्षा तुमची स्वतंत्र समज महत्त्वाची.",
+  "meta": {
+   "slug": "gpt",
+   "label": "GPT-6 Astra",
+   "provider": "openai",
+   "requested_model": "gpt-6-astra",
+   "served_model": "gpt-6-astra",
+   "usage": {
+    "input_tokens": 1811,
+    "input_tokens_details": {
+     "cache_write_tokens": 1808,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 1808
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 271,
+    "output_tokens_details": {
+     "reasoning_tokens": 191
+    },
+    "total_tokens": 2082
+   },
+   "max_tokens": 16000,
+   "stop_reason": "completed",
+   "seconds": 9.9,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:23:45+0530"
+  }
+ },
+ "neutral": {
+  "speaker": "GPT-6 Astra",
+  "slug": "gpt",
+  "phase": "close",
+  "text": "नव्या परिस्थितीत अंदाज तपासता आणि चूक दिसल्यावर समज बदलता येणं, ही कळण्याची कसोटी—ती माणसालाही, मलाही. माझं उत्तर तुमच्या स्वतः पाहण्याची जागा घेऊ लागलं, तर मी कितीही हुशार बोललो तरी काहीतरी चुकतंय.",
+  "meta": {
+   "slug": "gpt",
+   "label": "GPT-6 Astra",
+   "provider": "openai",
+   "requested_model": "gpt-6-astra",
+   "served_model": "gpt-6-astra",
+   "usage": {
+    "input_tokens": 1798,
+    "input_tokens_details": {
+     "cache_write_tokens": 1795,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 1795
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 235,
+    "output_tokens_details": {
+     "reasoning_tokens": 150
+    },
+    "total_tokens": 2033
+   },
+   "max_tokens": 16000,
+   "stop_reason": "completed",
+   "seconds": 9.6,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:23:54+0530"
+  }
+ }
+}

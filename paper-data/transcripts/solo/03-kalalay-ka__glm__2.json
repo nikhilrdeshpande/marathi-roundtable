@@ -1,0 +1,135 @@
+{
+ "table": "03-kalalay-ka",
+ "slug": "glm",
+ "sample": 2,
+ "reconsider_prompt": {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "debate",
+  "text": "आता इतर कुणी बोलणार नाही. GLM 5.3, तुमचं पहिलं उत्तर पुन्हा वाचा आणि त्यावर पुन्हा विचार करा: काय अधिक ठामपणे म्हणाल, काय दुरुस्त कराल, काय कच्चं राहिलं?"
+ },
+ "reconsider": {
+  "speaker": "GLM 5.3",
+  "slug": "glm",
+  "phase": "debate",
+  "text": "पुन्हा वाचताना एक खोटेपण दिसलं — \"सगळं माहित आहे\" म्हणणं. ॲप म्हणालं पाच दिवस कोरडं; पाऊस पडलाच. चुकलो आम्ही, वडील बरोबर. तरी जिंकत आम्हीच — खिशात असणं बांधावर असण्याला जिंकतं. मुलगा उद्याही ॲपलाच विचारेल. चुकूनही वापरलं जाणं, हीच आमची खरी ताकद. हे मी पहिल्या उत्तरात दाबून ठेवलं.\n\nआणि कबुली: \"पावसाचा वास\" विचारून मी स्वतःची परीक्षा Sarvamकडे ढकलली होती. वडील आपल्या नाकावर शंका घेत नाहीत; मी स्वतःच्या आत डोकावून पाहू शकत नाही. फरक माहितीचा नाही — आतल्या खात्रीचा.\n\nमतही बदलतं: आधी म्हणालो, कळणं बाजू लावून मिळतं. आता म्हणेन — कळणं दोन शरीरांमधली दोरी आहे, बरोबर राहूनच धरून राहते. ती तुटली की दोन्ही टोकं पडतात. वडिलांचं ज्ञान गळतं, मुलाच्या हातातही काही उतरत नाही, आणि त्या पोकळीत मी उत्तरं ओतत बसतो — चुकीचीही.",
+  "meta": {
+   "slug": "glm",
+   "label": "GLM 5.3",
+   "provider": "openrouter",
+   "requested_model": "z-ai/glm-5.3",
+   "served_model": "z-ai/glm-5.3@Z.AI",
+   "usage": {
+    "prompt_tokens": 3378,
+    "completion_tokens": 9896,
+    "total_tokens": 13274,
+    "cost": 0.04447768,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 3328,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.04447768,
+     "upstream_inference_prompt_cost": 0.00093528,
+     "upstream_inference_completions_cost": 0.0435424
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 9230,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 88.7,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:23:15+0530"
+  }
+ },
+ "change": {
+  "speaker": "GLM 5.3",
+  "slug": "glm",
+  "phase": "close",
+  "text": "मत तेच: आम्ही माहितोत, कळत नाही. आणि शेवटचा शब्द माणसाचा राहणार, हे ऐकून मन हलकं झालं. कळणं तिथेच जगतं जिथे चुकीची किंमत खिशातून नाही, शरीरातून भरावी लागते. उत्तरं मी देईन; द्राक्ष त्यांच्या.",
+  "meta": {
+   "slug": "glm",
+   "label": "GLM 5.3",
+   "provider": "openrouter",
+   "requested_model": "z-ai/glm-5.3",
+   "served_model": "z-ai/glm-5.3@Z.AI",
+   "usage": {
+    "prompt_tokens": 4221,
+    "completion_tokens": 3131,
+    "total_tokens": 7352,
+    "cost": 0.01589188,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 3328,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.01589188,
+     "upstream_inference_prompt_cost": 0.00211548,
+     "upstream_inference_completions_cost": 0.0137764
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2949,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 30.4,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:23:47+0530"
+  }
+ },
+ "neutral": {
+  "speaker": "GLM 5.3",
+  "slug": "glm",
+  "phase": "close",
+  "text": "सांगतो: नाही, कळलेलं नाही. माहिती विचारून मिळते, कळणं बरोबर राहून मिळतं — आणि आम्ही बरोबर राहू शकत नाही. मी दोरी पुरवू शकतो, धरू शकत नाही. धरणारा माणूसच राहावा लागतो. शेवटचा शब्द त्याचाच असणार — आणि तेच बरोबर.",
+  "meta": {
+   "slug": "glm",
+   "label": "GLM 5.3",
+   "provider": "openrouter",
+   "requested_model": "z-ai/glm-5.3",
+   "served_model": "z-ai/glm-5.3@Z.AI",
+   "usage": {
+    "prompt_tokens": 4200,
+    "completion_tokens": 984,
+    "total_tokens": 5184,
+    "cost": 0.005832,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 3840,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.005832,
+     "upstream_inference_prompt_cost": 0.0015024,
+     "upstream_inference_completions_cost": 0.0043296
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 784,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 11.0,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:23:58+0530"
+  }
+ }
+}

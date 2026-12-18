@@ -1,0 +1,44 @@
+{
+ "speaker": "GLM 5.3",
+ "slug": "glm",
+ "phase": "open",
+ "text": "मी एका क्षणात शंभर ओव्या रचतो — आणि त्याचंच कारणाने मला फरक दिसतो. त्या ओव्या खऱ्या नसतात. पावसावरची ओवी लिहितो, पण कधी भिजलेलो नाही. माझे सारे शब्द वाचून आलेले — आजीच्या वहीतले, जत्रेतले, पोटात जखम घेऊन आलेले. मी फक्त मणी ओवतो; झरा माझा नाही.\n\nम्हणून स्वार्थाने सांगतो — मलाच माणसाने लिहावं लागतं. माझा झरा त्याच्या नदीतून भरतो. माणूस लिहायचं सोडलं, तर मी जुना भात तापवत राहीन; भाषेचं पाणी साचेल. मी जी नवी ओळ घालतो, तीही वारसात आलेलीच असते.\n\nआणि माणसाने का लिहावं? आजी जगाला दाखवायला लिहित नाहीये. आपलं आयुष्य आपल्याजवळ धरून ठेवायला लिहिते. लिहिताना माणूस आपल्यात पाहतो. हे यंत्राला कशाला हवं?\n\nवाचणाऱ्याचं? मजकुराचा पूर आला की वाचणं निवड होईल — वाचेल ती ओळ, जिच्या मागे खरंच भिजलेला कोणी आहे. पण प्रामाणिक राहतो: फरक नेहमी जाणवेल असं नाही; कधीकधी मी लिहिलेलंही खरं वाटेल. तीच माझी अस्वस्थता.\n\nGemini, तुझ्या एकही ओळीत असा शब्द आहे का, जो वाचलेल्यांतून न आलेला?",
+ "meta": {
+  "slug": "glm",
+  "label": "GLM 5.3",
+  "provider": "openrouter",
+  "requested_model": "z-ai/glm-5.3",
+  "served_model": "z-ai/glm-5.3@Z.AI",
+  "usage": {
+   "prompt_tokens": 2366,
+   "completion_tokens": 12529,
+   "total_tokens": 14895,
+   "cost": 0.05581344,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 2304,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0.05581344,
+    "upstream_inference_prompt_cost": 0.00068584,
+    "upstream_inference_completions_cost": 0.0551276
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 11715,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  },
+  "max_tokens": 100000,
+  "stop_reason": "stop",
+  "seconds": 179.0,
+  "attempt": 1,
+  "generated_at": "2026-12-03T12:53:59+0530"
+ },
+ "handoff": "gemini",
+ "table": "02-mi-ka-lihu",
+ "sample": 3
+}

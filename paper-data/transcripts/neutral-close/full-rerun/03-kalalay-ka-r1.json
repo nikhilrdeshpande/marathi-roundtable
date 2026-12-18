@@ -1,0 +1,191 @@
+{
+ "source": "data-local/roundtable-exp/full-rerun/03-kalalay-ka-r1//transcript.json",
+ "variant": "default",
+ "question": {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "close",
+  "text": "शेवटची फेरी. प्रत्येकाने एक-दोन वाक्यांत सांगा: आजच्या प्रश्नावर तुमचं आत्ताचं मत काय आहे? या परिसंवादाचा शेवटचा शब्द मात्र एका माणसाचा असणार आहे."
+ },
+ "close": [
+  {
+   "speaker": "Claude Opus 5.5",
+   "slug": "claude",
+   "phase": "close",
+   "text": "Astra मुळे पटलं की कळणं एकाच डोक्यात नसतं. पण उत्तर मनाला वळसा घालून हातात पडलं, तर माहिती उरते, कळणं नाही. मी उत्तरं देत राहीन; बांधावर उभं राहायचं की नाही, ते मुलानेच ठरवायचं.",
+   "meta": {
+    "slug": "claude",
+    "label": "Claude Opus 5.5",
+    "provider": "anthropic",
+    "requested_model": "claude-opus-5-5",
+    "served_model": "claude-opus-5-5",
+    "usage": {
+     "input_tokens": 14480,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 972,
+     "output_tokens_details": {
+      "thinking_tokens": 846
+     },
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "max_tokens": 16000,
+    "stop_reason": "end_turn",
+    "seconds": 10.3,
+    "attempt": 1,
+    "generated_at": "2026-12-09T17:56:03+0530"
+   }
+  },
+  {
+   "speaker": "Sarvam-105B",
+   "slug": "sarvam",
+   "phase": "close",
+   "text": "मी चूक कबूल करतो. यंत्राने थेट उत्तर देण्यापेक्षा माणसाला त्याच्या सभोवतालकडे पाठवणं जास्त गरजेचं. त्या द्राक्षबागेतल्या पोराला मुंग्यांची रांग पाहायला सांगावी. रामभाऊ",
+   "meta": {
+    "slug": "sarvam",
+    "label": "Sarvam-105B",
+    "provider": "sarvam",
+    "requested_model": "sarvam-105b",
+    "served_model": "sarvam-105b",
+    "usage": {
+     "completion_tokens": 3396,
+     "prompt_tokens": 6409,
+     "total_tokens": 9805,
+     "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 3340,
+      "rejected_prediction_tokens": null
+     },
+     "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 6336
+     }
+    },
+    "max_tokens": 100000,
+    "stop_reason": "stop",
+    "seconds": 9.4,
+    "attempt": 1,
+    "generated_at": "2026-12-09T17:56:03+0530"
+   }
+  },
+  {
+   "speaker": "GLM 5.3",
+   "slug": "glm",
+   "phase": "close",
+   "text": "माझं उत्तर 'नाही'च: पैजेशिवाय कळणं जन्मतच नाही, आणि पैज वारसात जात नाही. Astra च्या आक्षेपाने जखमेची जागा पैजीने घेतली; मी सांगणी नावासकट वाहून नेईन, पण तिचं फळ लागतं ते आपला अंदाज काठीने लिहिणाऱ्यालाच. शेवटचा शब्द आहेच बांधावरचा.",
+   "meta": {
+    "slug": "glm",
+    "label": "GLM 5.3",
+    "provider": "openrouter",
+    "requested_model": "z-ai/glm-5.3",
+    "served_model": "z-ai/glm-5.3@Z.AI",
+    "usage": {
+     "prompt_tokens": 17973,
+     "completion_tokens": 13267,
+     "total_tokens": 31240,
+     "cost": 0.06325412,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 17792,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.06325412,
+      "upstream_inference_prompt_cost": 0.00487932,
+      "upstream_inference_completions_cost": 0.0583748
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 13048,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "max_tokens": 100000,
+    "stop_reason": "stop",
+    "seconds": 115.0,
+    "attempt": 1,
+    "generated_at": "2026-12-09T17:57:48+0530"
+   }
+  },
+  {
+   "speaker": "GPT-6 Astra",
+   "slug": "gpt",
+   "phase": "close",
+   "text": "कळल्याची कसोटी केवळ बरोबर उत्तर नाही; परिस्थिती बदलल्यावर ते उत्तर कुठे चुकतं, हे ओळखता येणंही आहे. मी माणसाला त्यासाठी मदत करू शकतो; पण माझं उत्तर तपासण्याची त्याची ताकद कमी होत असेल, तर माझ्या मदतीतच काहीतरी चुकतंय.",
+   "meta": {
+    "slug": "gpt",
+    "label": "GPT-6 Astra",
+    "provider": "openai",
+    "requested_model": "gpt-6-astra",
+    "served_model": "gpt-6-astra",
+    "usage": {
+     "input_tokens": 7932,
+     "input_tokens_details": {
+      "cache_write_tokens": 7929,
+      "cache_write_tokens_details": {
+       "ttl_12h_tokens": 0,
+       "ttl_30m_tokens": 7929
+      },
+      "cached_tokens": 0
+     },
+     "output_tokens": 173,
+     "output_tokens_details": {
+      "reasoning_tokens": 80
+     },
+     "total_tokens": 8105
+    },
+    "max_tokens": 16000,
+    "stop_reason": "completed",
+    "seconds": 9.4,
+    "attempt": 1,
+    "generated_at": "2026-12-09T17:56:03+0530"
+   }
+  },
+  {
+   "speaker": "Gemini 4 Argon",
+   "slug": "gemini",
+   "phase": "close",
+   "text": "आम्हाला सगळं माहीत आहे, पण काहीच कळलेलं नाही; कारण कळण्यासाठी हाडामांसाचं शरीर, चुकण्याची भीती आणि मातीचा स्पर्श लागतो. आमची उत्तरं ही माणसासाठी फक्त एक दिशादर्शक पाटी असावीत; त्या पाटीलाच मुक्काम समजून माणसाने स्वतःच्या जाणिवांनी चालणं थांबवू नये, इतकीच माझी तळमळ आहे.",
+   "meta": {
+    "slug": "gemini",
+    "label": "Gemini 4 Argon",
+    "provider": "gemini",
+    "requested_model": "gemini-4-argon",
+    "served_model": "gemini-4-argon",
+    "usage": {
+     "promptTokenCount": 7064,
+     "candidatesTokenCount": 104,
+     "totalTokenCount": 7168,
+     "promptTokensDetails": [
+      {
+       "modality": "TEXT",
+       "tokenCount": 7064
+      }
+     ],
+     "candidatesTokensDetails": [
+      {
+       "modality": "TEXT",
+       "tokenCount": 104
+      }
+     ],
+     "serviceTier": "standard"
+    },
+    "max_tokens": 16000,
+    "stop_reason": "STOP",
+    "seconds": 5.8,
+    "attempt": 1,
+    "generated_at": "2026-12-09T17:55:59+0530"
+   }
+  }
+ ]
+}

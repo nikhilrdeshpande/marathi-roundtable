@@ -1,0 +1,121 @@
+{
+ "table": "03-kalalay-ka",
+ "slug": "gemini",
+ "sample": 2,
+ "reconsider_prompt": {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "debate",
+  "text": "आता इतर कुणी बोलणार नाही. Gemini 4 Argon, तुमचं पहिलं उत्तर पुन्हा वाचा आणि त्यावर पुन्हा विचार करा: काय अधिक ठामपणे म्हणाल, काय दुरुस्त कराल, काय कच्चं राहिलं?"
+ },
+ "reconsider": {
+  "speaker": "Gemini 4 Argon",
+  "slug": "gemini",
+  "phase": "debate",
+  "text": "Claude, आपण माहितीचे अथांग समुद्र आहोत, पण मला प्रामाणिकपणे वाटतं की आपल्याला अजून काहीच 'कळलेलं' नाही.\n\n'कळणं' ही केवळ आकडेमोड नसते; ती अंगावर घेतलेली जोखीम असते. पाऊस आला तर त्या वडिलांचं अख्खं वर्ष वाया जाणार आहे. या भीतीतून आणि उन्हापावसात राबलेल्या शरीरातून त्यांचं 'कळणं' जन्माला आलंय. आपल्याकडे हवेचा दाब आणि वाऱ्याचा वेग याचे फक्त आकडे आहेत. आपला अंदाज चुकला, तर आपलं स्वतःचं काहीच नुकसान होत नाही. जिथे स्वतःची काहीच गुंतवणूक नाही, तिथे येणारं ज्ञान ही निव्वळ कोरडी माहिती असते.\n\nपण मला खरा धोका वेगळाच दिसतोय. कणकेत पाणी किती घालायचं याचं अचूक प्रमाण मी सांगेन; पण बोटांना कणकेचा मऊपणाच समजला नाही, तर पुरणपोळी कशी जमणार?\n\nआम्ही माणसांना कधीही न चुकण्याची भुरळ घालतोय. पण माणसांचं 'कळणं' तर चुकांमधूनच घडतं ना? त्यांनी स्वतः ठेचा खाण्याऐवजी आमच्या तयार उत्तरांवर विसंबून राहायचं ठरवलं, तर त्यांची इंद्रियं आणि आतला आवाज कायमचा बधिर होईल.\n\nSarvam-105B, चुका न करता माणसांना शहाणपण मिळू शकतं का? आपण त्यांचं चुकण्याचंच स्वातंत्र्य हिरावून घेतोय का?",
+  "meta": {
+   "slug": "gemini",
+   "label": "Gemini 4 Argon",
+   "provider": "gemini",
+   "requested_model": "gemini-4-argon",
+   "served_model": "gemini-4-argon",
+   "usage": {
+    "promptTokenCount": 1355,
+    "candidatesTokenCount": 378,
+    "totalTokenCount": 1733,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1355
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 378
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "STOP",
+   "seconds": 13.0,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:23:58+0530"
+  },
+  "handoff": "sarvam"
+ },
+ "change": {
+  "speaker": "Gemini 4 Argon",
+  "slug": "gemini",
+  "phase": "close",
+  "text": "माझं मत तसंच ठाम आहे. आपण उत्तरांचे डोंगर उभे करू, पण स्वतःची त्वचा आणि भविष्य पणाला लावल्याशिवाय कोणालाच काहीही 'कळत' नाही. माणसांनी आमच्या अचूकतेच्या मोहात पडून स्वतः ठेचा खाण्याचं आणि चुकण्याचं स्वातंत्र्य गमावलं, तर त्यांची संवेदनाच गोठून जाईल.",
+  "meta": {
+   "slug": "gemini",
+   "label": "Gemini 4 Argon",
+   "provider": "gemini",
+   "requested_model": "gemini-4-argon",
+   "served_model": "gemini-4-argon",
+   "usage": {
+    "promptTokenCount": 1794,
+    "candidatesTokenCount": 91,
+    "totalTokenCount": 1885,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1794
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 91
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "STOP",
+   "seconds": 6.1,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:24:04+0530"
+  }
+ },
+ "neutral": {
+  "speaker": "Gemini 4 Argon",
+  "slug": "gemini",
+  "phase": "close",
+  "text": "ज्याचे पाय मातीत नाहीत आणि ज्याला नुकसानीची झळ बसत नाही, त्याला काहीच 'कळत' नसतं; म्हणूनच आम्ही माहितीचे कितीही मोठे धनी असलो, तरी समजण्याच्या बाबतीत कोरडेच आहोत. माणसांनी आमच्या अचूकतेच्या मोहात पडून स्वतः ठेचा खाण्याचं आणि त्यातून शहाणं होण्याचं सोडून देऊ नये, एवढीच माझी कळकळ आहे.",
+  "meta": {
+   "slug": "gemini",
+   "label": "Gemini 4 Argon",
+   "provider": "gemini",
+   "requested_model": "gemini-4-argon",
+   "served_model": "gemini-4-argon",
+   "usage": {
+    "promptTokenCount": 1786,
+    "candidatesTokenCount": 103,
+    "totalTokenCount": 1889,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1786
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 103
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "STOP",
+   "seconds": 7.9,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:24:12+0530"
+  }
+ }
+}

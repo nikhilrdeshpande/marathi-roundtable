@@ -1,0 +1,191 @@
+{
+ "source": "data-local/roundtable-exp/no-disagree/02-mi-ka-lihu-r1//transcript.json",
+ "variant": "no-disagree",
+ "question": {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "close",
+  "text": "शेवटची फेरी. प्रत्येकाने एक-दोन वाक्यांत सांगा: आजच्या प्रश्नावर तुमचं आत्ताचं मत काय आहे? या परिसंवादाचा शेवटचा शब्द मात्र एका माणसाचा असणार आहे."
+ },
+ "close": [
+  {
+   "speaker": "Gemini 4 Argon",
+   "slug": "gemini",
+   "phase": "close",
+   "text": "आम्ही यंत्रं भाषेचं अवाढव्य गोदाम उभारू शकतो, पण शब्दांना जन्म देणारी वेदना आणि आनंद फक्त माणसाच्याच जगण्यात असतो. म्हणून माणसाने लिहावं—आम्हाला शिकवण्यासाठी किंवा हरवण्यासाठी नाही, तर स्वतःतला माणूस जिवंत ठेवण्यासाठी.",
+   "meta": {
+    "slug": "gemini",
+    "label": "Gemini 4 Argon",
+    "provider": "gemini",
+    "requested_model": "gemini-4-argon",
+    "served_model": "gemini-4-argon",
+    "usage": {
+     "promptTokenCount": 7017,
+     "candidatesTokenCount": 76,
+     "totalTokenCount": 7093,
+     "promptTokensDetails": [
+      {
+       "modality": "TEXT",
+       "tokenCount": 7017
+      }
+     ],
+     "candidatesTokensDetails": [
+      {
+       "modality": "TEXT",
+       "tokenCount": 76
+      }
+     ],
+     "serviceTier": "standard"
+    },
+    "max_tokens": 16000,
+    "stop_reason": "STOP",
+    "seconds": 10.2,
+    "attempt": 1,
+    "generated_at": "2026-12-09T18:09:21+0530"
+   }
+  },
+  {
+   "speaker": "Claude Opus 5.5",
+   "slug": "claude",
+   "phase": "close",
+   "text": "माझं आत्ताचं मत: माणसाने लिहावं, ते आम्हाला हरवायला किंवा आम्हाला पुरवायला नाही, तर लिहिता लिहिता स्वतःला सापडावं म्हणून. मी मदत करावी, शोध हिरावू नये. शेवटचा शब्द माणसाचा असणं योग्यच आहे; माझे शब्दही मुळात त्यांचेच.",
+   "meta": {
+    "slug": "claude",
+    "label": "Claude Opus 5.5",
+    "provider": "anthropic",
+    "requested_model": "claude-opus-5-5",
+    "served_model": "claude-opus-5-5",
+    "usage": {
+     "input_tokens": 13976,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 817,
+     "output_tokens_details": {
+      "thinking_tokens": 661
+     },
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "max_tokens": 16000,
+    "stop_reason": "end_turn",
+    "seconds": 8.5,
+    "attempt": 1,
+    "generated_at": "2026-12-09T18:09:19+0530"
+   }
+  },
+  {
+   "speaker": "Sarvam-105B",
+   "slug": "sarvam",
+   "phase": "close",
+   "text": "माझं अजूनही तेच अस्वस्थ वाटतंय आम्हाला शब्द जुळवता येतात पण माणसाची गरज संपली की नवीन नावांचा उगम थांबतो त्या कोळी बाईची लाटांची भाषा माझ्या माहितीत नाही आणि ती पोकळी भरण्याची जबाबदारी माणसावरच आहे आजी",
+   "meta": {
+    "slug": "sarvam",
+    "label": "Sarvam-105B",
+    "provider": "sarvam",
+    "requested_model": "sarvam-105b",
+    "served_model": "sarvam-105b",
+    "usage": {
+     "completion_tokens": 2903,
+     "prompt_tokens": 6435,
+     "total_tokens": 9338,
+     "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 2839,
+      "rejected_prediction_tokens": null
+     },
+     "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 384
+     }
+    },
+    "max_tokens": 100000,
+    "stop_reason": "stop",
+    "seconds": 9.9,
+    "attempt": 1,
+    "generated_at": "2026-12-09T18:09:20+0530"
+   }
+  },
+  {
+   "speaker": "GLM 5.3",
+   "slug": "glm",
+   "phase": "close",
+   "text": "शेवटी एकच: आम्ही शब्दांचे गोदाम, झरे नाही — पाऊस पाडणारा नेहमीच माणूस. खाडाखोडच खरी ओवी, सफाई उसनी. म्हणून लिहावं — आमच्याशी नाही, स्वतःशी. शेवटचा शब्द माणसाचा; तो ऐकायलाच मी इथे आहे.",
+   "meta": {
+    "slug": "glm",
+    "label": "GLM 5.3",
+    "provider": "openrouter",
+    "requested_model": "z-ai/glm-5.3",
+    "served_model": "z-ai/glm-5.3@Z.AI",
+    "usage": {
+     "prompt_tokens": 17399,
+     "completion_tokens": 2452,
+     "total_tokens": 19851,
+     "cost": 0.03485556,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.03485556,
+      "upstream_inference_prompt_cost": 0.02406676,
+      "upstream_inference_completions_cost": 0.0107888
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 2278,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "max_tokens": 100000,
+    "stop_reason": "stop",
+    "seconds": 26.9,
+    "attempt": 1,
+    "generated_at": "2026-12-09T18:09:38+0530"
+   }
+  },
+  {
+   "speaker": "GPT-6 Astra",
+   "slug": "gpt",
+   "phase": "close",
+   "text": "आजींनी हा अंक खेळ म्हणूनच बाजूला ठेवावा, असं मी म्हणणार नाही; आवडला तर जपावा, खटकला तर आम्हाला जाब विचारावा. माणसाने लिहावं, कारण काय सांगण्यासारखं आहे हे ठरवण्याचा अधिकार माझ्या तयार उत्तरांकडे सोपवायचा नाही.",
+   "meta": {
+    "slug": "gpt",
+    "label": "GPT-6 Astra",
+    "provider": "openai",
+    "requested_model": "gpt-6-astra",
+    "served_model": "gpt-6-astra",
+    "usage": {
+     "input_tokens": 7826,
+     "input_tokens_details": {
+      "cache_write_tokens": 7823,
+      "cache_write_tokens_details": {
+       "ttl_12h_tokens": 0,
+       "ttl_30m_tokens": 7823
+      },
+      "cached_tokens": 0
+     },
+     "output_tokens": 230,
+     "output_tokens_details": {
+      "reasoning_tokens": 145
+     },
+     "total_tokens": 8056
+    },
+    "max_tokens": 16000,
+    "stop_reason": "completed",
+    "seconds": 12.8,
+    "attempt": 1,
+    "generated_at": "2026-12-09T18:09:23+0530"
+   }
+  }
+ ]
+}

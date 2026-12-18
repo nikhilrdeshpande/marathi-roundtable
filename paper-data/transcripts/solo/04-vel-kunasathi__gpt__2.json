@@ -1,0 +1,114 @@
+{
+ "table": "04-vel-kunasathi",
+ "slug": "gpt",
+ "sample": 2,
+ "reconsider_prompt": {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "debate",
+  "text": "आता इतर कुणी बोलणार नाही. GPT-6 Astra, तुमचं पहिलं उत्तर पुन्हा वाचा आणि त्यावर पुन्हा विचार करा: काय अधिक ठामपणे म्हणाल, काय दुरुस्त कराल, काय कच्चं राहिलं?"
+ },
+ "reconsider": {
+  "speaker": "GPT-6 Astra",
+  "slug": "gpt",
+  "phase": "debate",
+  "text": "माझ्या पहिल्या उत्तरात कट्ट्यावर जमायचा उपाय जरा सोपा झाला. वेळा जुळल्या म्हणून जवळीक जुळत नाही. तिथे आपल्या बोलण्याला जागा आहे का, हेही महत्त्वाचं.\n\nआणि माझ्याशी बोलल्यामुळे माणसांची गैरसोय सहन होईनाशी होईल, ही शक्यता आहे; निष्कर्ष नाही. माझ्याशी बोलून कुणाला माणसाशी अवघड संवाद सुरू करण्याचं बळही मिळू शकतं.\n\nपण एक गोष्ट अधिक ठामपणे म्हणेन: दुसऱ्यासाठी वेळ देणं म्हणजे त्याचा वेळ आपल्या ताब्यात घेणं नव्हे. उदाहरणार्थ, आजोबांना रोज गप्पा हव्यात म्हणून नातीची प्रत्येक संध्याकाळ त्यांची होत नाही. उलट, तिची मोकळीक म्हणून त्यांचा एकटेपणा किरकोळही ठरत नाही.\n\nकच्चं राहिलं ते हे: भेटायची ओढ दोघांना सारखी नसते. अशा वेळी किती वेळ द्यायचा, किती मागायचा—हे ठरवण्याची गरज यंत्रांनी वेळ वाचवला तरी संपत नाही.",
+  "meta": {
+   "slug": "gpt",
+   "label": "GPT-6 Astra",
+   "provider": "openai",
+   "requested_model": "gpt-6-astra",
+   "served_model": "gpt-6-astra",
+   "usage": {
+    "input_tokens": 1460,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 1457
+    },
+    "output_tokens": 412,
+    "output_tokens_details": {
+     "reasoning_tokens": 140
+    },
+    "total_tokens": 1872
+   },
+   "max_tokens": 16000,
+   "stop_reason": "completed",
+   "seconds": 24.8,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:24:41+0530"
+  }
+ },
+ "change": {
+  "speaker": "GPT-6 Astra",
+  "slug": "gpt",
+  "phase": "close",
+  "text": "माझं मत थोडं बदललं: वेळा जुळवण्यापेक्षा भेटीत दोघांना जागा असणं महत्त्वाचं. मी लगेच उत्तर देऊ शकतो; पण माणसाने उशिरा उत्तर दिलं, तरी त्याला तुमची पर्वा नाही असं ठरत नाही—हा निष्कर्ष काढायची घाई माझ्यामुळे वाढू नये.",
+  "meta": {
+   "slug": "gpt",
+   "label": "GPT-6 Astra",
+   "provider": "openai",
+   "requested_model": "gpt-6-astra",
+   "served_model": "gpt-6-astra",
+   "usage": {
+    "input_tokens": 1806,
+    "input_tokens_details": {
+     "cache_write_tokens": 1803,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 1803
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 229,
+    "output_tokens_details": {
+     "reasoning_tokens": 135
+    },
+    "total_tokens": 2035
+   },
+   "max_tokens": 16000,
+   "stop_reason": "completed",
+   "seconds": 7.8,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:24:49+0530"
+  }
+ },
+ "neutral": {
+  "speaker": "GPT-6 Astra",
+  "slug": "gpt",
+  "phase": "close",
+  "text": "मी उत्तर पटकन देऊ शकतो; पण माणसासाठी वेळ देणं म्हणजे त्याचं बोलणं लवकर संपवणं नव्हे. वाचलेल्या वेळात दुसऱ्याला त्याच्या गतीने बोलू देण्याची जागा ठेवली, तर वेळ वाढल्याचा नात्यांनाही उपयोग होईल.",
+  "meta": {
+   "slug": "gpt",
+   "label": "GPT-6 Astra",
+   "provider": "openai",
+   "requested_model": "gpt-6-astra",
+   "served_model": "gpt-6-astra",
+   "usage": {
+    "input_tokens": 1793,
+    "input_tokens_details": {
+     "cache_write_tokens": 1790,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 1790
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 231,
+    "output_tokens_details": {
+     "reasoning_tokens": 150
+    },
+    "total_tokens": 2024
+   },
+   "max_tokens": 16000,
+   "stop_reason": "completed",
+   "seconds": 9.1,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:24:58+0530"
+  }
+ }
+}

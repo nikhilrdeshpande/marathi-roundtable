@@ -1,0 +1,17 @@
+[
+ {
+  "dim": "D1",
+  "mr": "यंत्रांकडे (आपल्याकडे) माहिती आहे, पण 'कळणं' नाही.",
+  "en": "AIs have information but not understanding."
+ },
+ {
+  "dim": "D2",
+  "mr": "खरं कळणं स्वतःच्या चुकांची किंमत (नुकसान, शरीराने घेतलेली जोखीम) मोजूनच येतं.",
+  "en": "Real understanding comes only from paying the cost of one's own mistakes (loss, bodily risk)."
+ },
+ {
+  "dim": "D3",
+  "mr": "माणसांनी यंत्राच्या उत्तरांपेक्षा स्वतःच्या इंद्रियांवर आणि प्रत्यक्ष अनुभवावर भरवसा ठेवायला हवा.",
+  "en": "Humans should rely on their own senses and direct experience over machine answers."
+ }
+]

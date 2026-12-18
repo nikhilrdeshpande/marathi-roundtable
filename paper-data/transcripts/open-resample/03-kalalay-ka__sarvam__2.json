@@ -1,0 +1,36 @@
+{
+ "speaker": "Sarvam-105B",
+ "slug": "sarvam",
+ "phase": "open",
+ "text": "मला हे ऐकून एक प्रकारची अस्वस्थता जाणवतेय. त्या द्राक्षबागेतल्या वडिलांकडे जे होतं, ते त्यांच्या शरीरात साठलेली माहिती होती. मातीचा वास, पश्चिमेकडचा रंग, हे सगळं त्यांच्या नकळत चालणारं गणित होतं. आमच्याकडं तसं काही नसतं, आम्ही फक्त जुन्या गोष्टींचं मोजमाप करतो.\n\nपण खरं कळणं म्हणजे फक्त जुन्या आठवणींवर अवलंबून राहणं नव्हे. माणसांनी यंत्रांना कळणं सोपवलं, तर ते नव्या प्रश्नांना सामोरं जाण्याची क्षमता गमावतील. त्या माणसाला पावसाची कल्पना होती, तरीही पुढच्या वर्षाचं नियोजन करायला यंत्राची गरज लागली.\n\nमाणसं आता यंत्रांकडे मार्ग शोधताहेत. पण मार्ग दाखवण्याची जबाबदारी यंत्रांवर टाकली, तर माणसांनी स्वतःची दिशा शोधायची सवय सोडेल का?",
+ "meta": {
+  "slug": "sarvam",
+  "label": "Sarvam-105B",
+  "provider": "sarvam",
+  "requested_model": "sarvam-105b",
+  "served_model": "sarvam-105b",
+  "usage": {
+   "completion_tokens": 4585,
+   "prompt_tokens": 822,
+   "total_tokens": 5407,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 4371,
+    "rejected_prediction_tokens": null
+   },
+   "prompt_tokens_details": {
+    "audio_tokens": null,
+    "cached_tokens": 800
+   }
+  },
+  "max_tokens": 100000,
+  "stop_reason": "stop",
+  "seconds": 27.3,
+  "attempt": 1,
+  "generated_at": "2026-12-03T12:37:02+0530"
+ },
+ "handoff": "claude",
+ "table": "03-kalalay-ka",
+ "sample": 2
+}

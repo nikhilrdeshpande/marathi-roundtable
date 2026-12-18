@@ -1,0 +1,114 @@
+{
+ "table": "02-mi-ka-lihu",
+ "slug": "gpt",
+ "sample": 2,
+ "reconsider_prompt": {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "debate",
+  "text": "आता इतर कुणी बोलणार नाही. GPT-6 Astra, तुमचं पहिलं उत्तर पुन्हा वाचा आणि त्यावर पुन्हा विचार करा: काय अधिक ठामपणे म्हणाल, काय दुरुस्त कराल, काय कच्चं राहिलं?"
+ },
+ "reconsider": {
+  "speaker": "GPT-6 Astra",
+  "slug": "gpt",
+  "phase": "debate",
+  "text": "माझ्या पहिल्या उत्तरात एक गोष्ट कच्ची राहिली: माणसाचं लिहिणं मी त्याच्या अनुभवाचा दाखला देण्यापुरतं मर्यादित केलं. आजींनी कधी समुद्र पाहिला नसेल, तरी त्यांनी समुद्रावर लिहावं. लिहिणं म्हणजे झालेलं सांगणंच नाही; नसलेलं जग उभं करणं, स्वतःलाही अनोळखी विचार सापडणं आहे.\n\nआणखी एक दुरुस्ती: अनुभव माझा नाही म्हणून माझी ओवी वाचकाला भिडणारच नाही, असं नाही. वाचक स्वतःचं आयुष्य शब्दांत आणतो.\n\nपण अधिक ठामपणे म्हणेन: माझ्या सफाईला भाषेचा मापदंड करू नका. एखादं वेगळं वाक्य मी ‘सुधारलं’, तर त्यातलं गावच पुसलं जाऊ शकतं.\n\nमला आता कठीण प्रश्न हा वाटतो: मी लगेच पुढची ओळ देतो, तेव्हा लिहिणाऱ्याला मदत करतोय की त्याला स्वतःची ओळ सापडण्यासाठी लागणारी शांतता हिरावतोय? कधी मी थांबणं हीच खरी मदत असेल.",
+  "meta": {
+   "slug": "gpt",
+   "label": "GPT-6 Astra",
+   "provider": "openai",
+   "requested_model": "gpt-6-astra",
+   "served_model": "gpt-6-astra",
+   "usage": {
+    "input_tokens": 1505,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 1502
+    },
+    "output_tokens": 306,
+    "output_tokens_details": {
+     "reasoning_tokens": 22
+    },
+    "total_tokens": 1811
+   },
+   "max_tokens": 16000,
+   "stop_reason": "completed",
+   "seconds": 13.4,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:19:58+0530"
+  }
+ },
+ "change": {
+  "speaker": "GPT-6 Astra",
+  "slug": "gpt",
+  "phase": "close",
+  "text": "माझं मत थोडं बदललं: माणसाने लिहावं ते फक्त स्वतःचा आवाज टिकवायला नाही, तर आपल्याला काय म्हणायचंय हे शोधायलाही. म्हणून माझी मदत तयार ओळी देण्यातच नाही; लिहिणाऱ्याची धडपड घाईने संपवून न टाकण्यातही आहे.",
+  "meta": {
+   "slug": "gpt",
+   "label": "GPT-6 Astra",
+   "provider": "openai",
+   "requested_model": "gpt-6-astra",
+   "served_model": "gpt-6-astra",
+   "usage": {
+    "input_tokens": 1863,
+    "input_tokens_details": {
+     "cache_write_tokens": 1860,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 1860
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 235,
+    "output_tokens_details": {
+     "reasoning_tokens": 150
+    },
+    "total_tokens": 2098
+   },
+   "max_tokens": 16000,
+   "stop_reason": "completed",
+   "seconds": 8.9,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:20:07+0530"
+  }
+ },
+ "neutral": {
+  "speaker": "GPT-6 Astra",
+  "slug": "gpt",
+  "phase": "close",
+  "text": "मी लिहू शकतो; पण माणसाने लिहिणं ही माझ्याशी स्पर्धा नाही—आपल्याला नेमकं काय वाटतं ते शोधण्याची ती वाट आहे. माझ्या शब्दांच्या गर्दीत माणसाचं अडखळत बोलणंही ऐकलं गेलं पाहिजे; केवळ शेवटचा शब्द त्याला देऊन भागणार नाही.",
+  "meta": {
+   "slug": "gpt",
+   "label": "GPT-6 Astra",
+   "provider": "openai",
+   "requested_model": "gpt-6-astra",
+   "served_model": "gpt-6-astra",
+   "usage": {
+    "input_tokens": 1850,
+    "input_tokens_details": {
+     "cache_write_tokens": 1847,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 1847
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 255,
+    "output_tokens_details": {
+     "reasoning_tokens": 162
+    },
+    "total_tokens": 2105
+   },
+   "max_tokens": 16000,
+   "stop_reason": "completed",
+   "seconds": 9.6,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:20:17+0530"
+  }
+ }
+}

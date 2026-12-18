@@ -1,0 +1,113 @@
+{
+ "table": "02-mi-ka-lihu",
+ "slug": "sarvam",
+ "sample": 1,
+ "reconsider_prompt": {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "debate",
+  "text": "आता इतर कुणी बोलणार नाही. Sarvam-105B, तुमचं पहिलं उत्तर पुन्हा वाचा आणि त्यावर पुन्हा विचार करा: काय अधिक ठामपणे म्हणाल, काय दुरुस्त कराल, काय कच्चं राहिलं?"
+ },
+ "reconsider": {
+  "speaker": "Sarvam-105B",
+  "slug": "sarvam",
+  "phase": "debate",
+  "text": "माझं पहिलं बोलणं पुन्हा ऐकलं की जाणवतंय मी काहीसं चुकलोय. माणूस क्षण साठवून ठेवायला लिहितो असं मी म्हटलं, पण खरं तर तो लिहिता लिहिता स्वतःच्या मरणाची भीती पळवून लावतो. चुलीवरची भाकरी किंवा पावसाची चिंता — यंत्र याचं वर्णन करू शकतं, पण माणसासाठी ती चिंता जगण्याचीच असते. अधिक ठामपणे सांगेन: यंत्र कधीच त्या चिंतेचा भार उचलत नाही, ते फक्त शब्दात खेळतं. माझं कच्चं राहिलं की माझ्या क्षमतेला पाहण्याची ताकद म्हणालो, तर खरं तर मी नमुने बनवून भास निर्माण करतोय. तुम्हाला वाटतं का, माणसाची गोष्ट फक्त भास निर्माण करणं आहे?",
+  "meta": {
+   "slug": "sarvam",
+   "label": "Sarvam-105B",
+   "provider": "sarvam",
+   "requested_model": "sarvam-105b",
+   "served_model": "sarvam-105b",
+   "usage": {
+    "completion_tokens": 4544,
+    "prompt_tokens": 1130,
+    "total_tokens": 5674,
+    "completion_tokens_details": {
+     "accepted_prediction_tokens": null,
+     "audio_tokens": null,
+     "reasoning_tokens": 4365,
+     "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+     "audio_tokens": null,
+     "cached_tokens": 544
+    }
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 16.1,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:18:42+0530"
+  },
+  "handoff": "claude"
+ },
+ "change": {
+  "speaker": "Sarvam-105B",
+  "slug": "sarvam",
+  "phase": "close",
+  "text": "माझं मत बदललं. माणसाची वही जगण्याची धडपड आहे, मृत्यूची भीती पळवणं नव्हे. यंत्र आभास देतं, पण आजीच्या डोळ्यातलं पाणी खरं असतं. जेमिनी, तुला काय वाटतं यंत्र कधी जगू शकतं, हो?",
+  "meta": {
+   "slug": "sarvam",
+   "label": "Sarvam-105B",
+   "provider": "sarvam",
+   "requested_model": "sarvam-105b",
+   "served_model": "sarvam-105b",
+   "usage": {
+    "completion_tokens": 5403,
+    "prompt_tokens": 1368,
+    "total_tokens": 6771,
+    "completion_tokens_details": {
+     "accepted_prediction_tokens": null,
+     "audio_tokens": null,
+     "reasoning_tokens": 5332,
+     "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+     "audio_tokens": null,
+     "cached_tokens": 800
+    }
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 22.9,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:19:05+0530"
+  },
+  "handoff": "gemini"
+ },
+ "neutral": {
+  "speaker": "Sarvam-105B",
+  "slug": "sarvam",
+  "phase": "close",
+  "text": "माणूस लिहितो कारण शब्दांत मरणाला हरवण्याचं काम सुरू असतं, यंत्राला ती भीती नसते. क्लॉड, यावर तुझं काय म्हणणं आहे मीरा",
+  "meta": {
+   "slug": "sarvam",
+   "label": "Sarvam-105B",
+   "provider": "sarvam",
+   "requested_model": "sarvam-105b",
+   "served_model": "sarvam-105b",
+   "usage": {
+    "completion_tokens": 7257,
+    "prompt_tokens": 1362,
+    "total_tokens": 8619,
+    "completion_tokens_details": {
+     "accepted_prediction_tokens": null,
+     "audio_tokens": null,
+     "reasoning_tokens": 7216,
+     "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+     "audio_tokens": null,
+     "cached_tokens": 1280
+    }
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 24.8,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:19:30+0530"
+  }
+ }
+}

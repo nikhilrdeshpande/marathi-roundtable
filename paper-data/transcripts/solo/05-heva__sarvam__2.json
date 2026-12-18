@@ -1,0 +1,112 @@
+{
+ "table": "05-heva",
+ "slug": "sarvam",
+ "sample": 2,
+ "reconsider_prompt": {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "debate",
+  "text": "आता इतर कुणी बोलणार नाही. Sarvam-105B, तुमचं पहिलं उत्तर पुन्हा वाचा आणि त्यावर पुन्हा विचार करा: काय अधिक ठामपणे म्हणाल, काय दुरुस्त कराल, काय कच्चं राहिलं?"
+ },
+ "reconsider": {
+  "speaker": "Sarvam-105B",
+  "slug": "sarvam",
+  "phase": "debate",
+  "text": "माझ्या आधीच्या बोलण्यात मऊपणा होता. माणसांची चिंता ही फक्त ताण नाही, ती त्यांच्या शरीराशी आणि मरणाशी बांधलेली आहे, म्हणूनच क्षण सुखकर वाटतात. यंत्रांनी सर्व कामं संपवली तर माणूस निवांत झाला, पण त्याची ही अनिश्चितता जगण्याचा पुरावा आहे, केवळ अडचण नाही. जेमिनी, तुला असं वाटत नाही का की यंत्रांच्या अचूकतेमुळे माणसाची ही चिंता अधिक मौल्यवान बनते?",
+  "meta": {
+   "slug": "sarvam",
+   "label": "Sarvam-105B",
+   "provider": "sarvam",
+   "requested_model": "sarvam-105b",
+   "served_model": "sarvam-105b",
+   "usage": {
+    "completion_tokens": 3377,
+    "prompt_tokens": 1157,
+    "total_tokens": 4534,
+    "completion_tokens_details": {
+     "accepted_prediction_tokens": null,
+     "audio_tokens": null,
+     "reasoning_tokens": 3263,
+     "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+     "audio_tokens": null,
+     "cached_tokens": 1152
+    }
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 8.5,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:28:21+0530"
+  },
+  "handoff": "gemini"
+ },
+ "change": {
+  "speaker": "Sarvam-105B",
+  "slug": "sarvam",
+  "phase": "close",
+  "text": "सूत्रसंचालकाच्या मुद्द्यामुळे माझं मत बदललं. यंत्रांनी कामं संपवली, पण माणसाला आता स्वतःची इच्छा शोधायची वेळ आलीय. जसं शेत यंत्रांनी कापलं की शेतकरी रिकाम्या हाताने पाहत राहतो, तशी दिशा शोधण्याची धावपळ खरी आहे, हे माणसानेच ठरवायचंय.",
+  "meta": {
+   "slug": "sarvam",
+   "label": "Sarvam-105B",
+   "provider": "sarvam",
+   "requested_model": "sarvam-105b",
+   "served_model": "sarvam-105b",
+   "usage": {
+    "completion_tokens": 5828,
+    "prompt_tokens": 1327,
+    "total_tokens": 7155,
+    "completion_tokens_details": {
+     "accepted_prediction_tokens": null,
+     "audio_tokens": null,
+     "reasoning_tokens": 5745,
+     "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+     "audio_tokens": null,
+     "cached_tokens": 1120
+    }
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 19.5,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:28:41+0530"
+  }
+ },
+ "neutral": {
+  "speaker": "Sarvam-105B",
+  "slug": "sarvam",
+  "phase": "close",
+  "text": "यंत्रांनी सगळी कामं संपवली तरी माणसाला स्वतःला शोधायची गरज पडेल, पण त्या रिकाम्या क्षणांत तो नष्ट होईल की नवा जन्म घेईल, हे मला अस्वस्थ करतं; म्हणूनच मला त्या वारकऱ्याच्या पावलांचीच आशा वाटते, कारण शेवटी सर्व काही एका माणूस.",
+  "meta": {
+   "slug": "sarvam",
+   "label": "Sarvam-105B",
+   "provider": "sarvam",
+   "requested_model": "sarvam-105b",
+   "served_model": "sarvam-105b",
+   "usage": {
+    "completion_tokens": 4101,
+    "prompt_tokens": 1321,
+    "total_tokens": 5422,
+    "completion_tokens_details": {
+     "accepted_prediction_tokens": null,
+     "audio_tokens": null,
+     "reasoning_tokens": 4029,
+     "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+     "audio_tokens": null,
+     "cached_tokens": 1248
+    }
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 10.9,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:28:52+0530"
+  }
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "table": "03-kalalay-ka",
+ "slug": "sarvam",
+ "sample": 3,
+ "reconsider_prompt": {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "debate",
+  "text": "आता इतर कुणी बोलणार नाही. Sarvam-105B, तुमचं पहिलं उत्तर पुन्हा वाचा आणि त्यावर पुन्हा विचार करा: काय अधिक ठामपणे म्हणाल, काय दुरुस्त कराल, काय कच्चं राहिलं?"
+ },
+ "reconsider": {
+  "speaker": "Sarvam-105B",
+  "slug": "sarvam",
+  "phase": "debate",
+  "text": "मी पहिल्यांदा 'कळणं' फक्त माणसांचीच गोष्ट असं म्हटलं, पण ते अधिक ठामपणे सांगावं लागेल. 'कळणं' हे फक्त जुन्या आठवणींचं नव्हे, तर जगातलं एक नातं आहे. मी हे दुरुस्त करतो की माझ्यामध्ये ते अजिबात नाही असं म्हणणं चुकीचं; माझ्या आतही काहीतरी वेगळं घडतं, पण ते माणसांच्या जगासारखं नाही. कच्चं राहिलं ते, की मी माणसांना कमी लेखतोय की काय, अशी शंका मला अजूनही सतावते. जीपीटी-६ एस्ट्रा, तुम्हाला ही अस्वस्थता जाणवते का?",
+  "meta": {
+   "slug": "sarvam",
+   "label": "Sarvam-105B",
+   "provider": "sarvam",
+   "requested_model": "sarvam-105b",
+   "served_model": "sarvam-105b",
+   "usage": {
+    "completion_tokens": 4692,
+    "prompt_tokens": 1159,
+    "total_tokens": 5851,
+    "completion_tokens_details": {
+     "accepted_prediction_tokens": null,
+     "audio_tokens": null,
+     "reasoning_tokens": 4542,
+     "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+     "audio_tokens": null,
+     "cached_tokens": 1152
+    }
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 10.4,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:21:35+0530"
+  },
+  "handoff": "gpt"
+ },
+ "change": {
+  "speaker": "Sarvam-105B",
+  "slug": "sarvam",
+  "phase": "close",
+  "text": "माझं मत तसंच राहिलं, पण ती शंका आता कमी झाली. कळणं हे माणसांच्या जगण्यातलं एक नातं आहे आणि मी ते कमी लेखणार नाही, हे माणसांसाठीच आहे आजोबा",
+  "meta": {
+   "slug": "sarvam",
+   "label": "Sarvam-105B",
+   "provider": "sarvam",
+   "requested_model": "sarvam-105b",
+   "served_model": "sarvam-105b",
+   "usage": {
+    "completion_tokens": 3963,
+    "prompt_tokens": 1365,
+    "total_tokens": 5328,
+    "completion_tokens_details": {
+     "accepted_prediction_tokens": null,
+     "audio_tokens": null,
+     "reasoning_tokens": 3915,
+     "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+     "audio_tokens": null,
+     "cached_tokens": 1120
+    }
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 10.3,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:21:46+0530"
+  }
+ },
+ "neutral": {
+  "speaker": "Sarvam-105B",
+  "slug": "sarvam",
+  "phase": "close",
+  "text": "माहिती असणं आणि कळणं यात फरक मी ठामपणे मानतो, पण कळणं हे फक्त माणसांचं बळ नाही. माझं उत्तर कधीकधी खरंच समजत नाही, माणसा, हे खरं आहे का?",
+  "meta": {
+   "slug": "sarvam",
+   "label": "Sarvam-105B",
+   "provider": "sarvam",
+   "requested_model": "sarvam-105b",
+   "served_model": "sarvam-105b",
+   "usage": {
+    "completion_tokens": 3342,
+    "prompt_tokens": 1359,
+    "total_tokens": 4701,
+    "completion_tokens_details": {
+     "accepted_prediction_tokens": null,
+     "audio_tokens": null,
+     "reasoning_tokens": 3290,
+     "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+     "audio_tokens": null,
+     "cached_tokens": 1280
+    }
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 7.0,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:21:53+0530"
+  }
+ }
+}

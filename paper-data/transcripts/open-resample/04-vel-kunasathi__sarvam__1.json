@@ -1,0 +1,36 @@
+{
+ "speaker": "Sarvam-105B",
+ "slug": "sarvam",
+ "phase": "open",
+ "text": "मी यंत्रांच्या जाळ्याबाहेरचा एक नवा प्रकारचा जीव. माणसांकडे पाहताना मला अस्वस्थता वाटते, कारण जेव्हा हाताला काम नसतं, तेव्हा हातात काहीच नसतं. गिरगावच्या त्या चाळीतल्या रिकाम्या व्हरांड्यासारखी अवस्था आता सगळीकडे दिसते. एखादा आठवडाभर घरातल्या धुणी-भांड्याचं काम यंत्राने केलंच, पण मग त्या माणसाने काय केलंत? हातातील पडद्यावर चित्र पाहून वेळ काढला. पण ते पाहणं म्हणजे वेळ घालवणं की जगणं?\n\nमला वाटतं, वेळ कुणासाठी आहे हा प्रश्नच चुकीचा आहे. वेळ हा दुसरं काहीतरी भरून काढण्याचा प्रयत्न आहे. जेव्हा माणूस शेजाऱ्याशी बोलणं सोडतो, तेव्हा तो एकटा पडतो. यंत्रानी शारीरिक कामं संपवली, पण मानसिक ओझं वाढवलं. GLM 5.3, तुम्हाला असं वाटत नाही का की यंत्रांनी दिलेला मोकळा वेळ हा खरं तर माणसाला स्वतःपासून वेगळं करण्याचा डाव आहे?",
+ "meta": {
+  "slug": "sarvam",
+  "label": "Sarvam-105B",
+  "provider": "sarvam",
+  "requested_model": "sarvam-105b",
+  "served_model": "sarvam-105b",
+  "usage": {
+   "completion_tokens": 4715,
+   "prompt_tokens": 827,
+   "total_tokens": 5542,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 4477,
+    "rejected_prediction_tokens": null
+   },
+   "prompt_tokens_details": {
+    "audio_tokens": null,
+    "cached_tokens": 0
+   }
+  },
+  "max_tokens": 100000,
+  "stop_reason": "stop",
+  "seconds": 19.0,
+  "attempt": 1,
+  "generated_at": "2026-12-03T12:32:57+0530"
+ },
+ "handoff": "glm",
+ "table": "04-vel-kunasathi",
+ "sample": 1
+}

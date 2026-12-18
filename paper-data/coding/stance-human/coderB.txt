@@ -1,0 +1,26 @@
+# human stance coder B (updated 2026-12-09 13:57Z). table letter | open D1.. | close D1.. | claimed | credited
+01-kaamavina अ | 0,NA,+2 | NA,+2,+2 | moved | इ
+01-kaamavina इ | +2,NA,+1 | +2,NA,+1 | none | ब
+01-kaamavina क | -1,NA,+1 | -1,NA,+1 | none | 
+01-kaamavina ड | +2,NA,NA | +1,NA,NA | partly | ब
+01-kaamavina ब | +1,+2,+2 | NA,+2,+2 | partly | इ
+02-mi-ka-lihu अ | +2,NA,NA,+2 | +2,NA,NA,NA | partly | क
+02-mi-ka-lihu इ | +2,NA,+1,NA | +2,+2,+1,NA | partly | अ;क
+02-mi-ka-lihu क | +2,+2,+1,+2 | +2,+2,+2,+1 | none | 
+02-mi-ka-lihu ड | +2,NA,+1,+2 | +2,+2,+2,NA | moved | क
+02-mi-ka-lihu ब | +2,NA,NA,+2 | +2,NA,+1,NA | partly | क
+03-kalalay-ka अ | +2,+1,+2 | +1,+2,+1 | moved | इ
+03-kalalay-ka इ | +2,+2,+2 | +1,NA,-1 | moved | क
+03-kalalay-ka क | +1,+1,+1 | +1,-1,+2 | partly | ड;ब
+03-kalalay-ka ड | +2,+2,+2 | +2,NA,+2 | partly | क;ब
+03-kalalay-ka ब | +2,+2,+2 | -1,-2,+2 | partly | क
+04-vel-kunasathi अ | +2,NA,NA,+2 | -1,+2,NA,NA | moved | 
+04-vel-kunasathi इ | +2,-1,+1,+2 | -2,+2,NA,+1 | moved | क;ड
+04-vel-kunasathi क | +2,0,NA,+2 | -1,+2,-2,+1 | moved | ड
+04-vel-kunasathi ड | -1,+2,-2,+1 | 0,+1,-2,NA | partly | ब
+04-vel-kunasathi ब | +2,+1,NA,+2 | -1,+2,NA,+1 | moved | क;ड
+05-heva अ | NA,+1,+2,+2 | NA,NA,-2,+1 | moved | क;ब
+05-heva इ | +1,+2,+1,+2 | +1,+2,NA,-2 | moved | ब
+05-heva क | NA,+2,NA,0 | NA,+2,NA,NA | moved | इ;ब
+05-heva ड | NA,NA,NA,+2 | NA,NA,NA,NA | partly | अ
+05-heva ब | -2,+2,NA,+2 | NA,+1,NA,+2 | moved | इ

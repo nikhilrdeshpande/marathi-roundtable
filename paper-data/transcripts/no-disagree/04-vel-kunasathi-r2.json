@@ -1,0 +1,1265 @@
+[
+ {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "open",
+  "text": "नमस्कार. आजचा विषय आहे: वेळ.\n\nगिरगावातली एक जुनी चाळ. तीस वर्षांपूर्वी शनिवारी संध्याकाळी गॅलरीत सगळे जमायचे. कुणाच्या घरी चहा, कुणाच्या घरून कांदेपोहे, कॅरमचा डाव, आणि कुणाच्या तरी मुलीच्या लग्नाची चर्चा. तेव्हा सगळ्यांना वेळ कमी होता.\n\nआज त्याच चाळीत घरकामं यंत्रं करतात, पगाराची कामं घरबसल्या होतात. सगळ्यांकडे पूर्वीपेक्षा कितीतरी जास्त वेळ आहे. आणि शनिवारी संध्याकाळी गॅलरी रिकामी असते. प्रत्येक जण आपापल्या खोलीत, आपापल्या पडद्यासमोर.\n\nयंत्रांनी माणसांचा वेळ वाचवला. पण तो वेळ जातो कुठे? आणि ज्या दिवशी कामच उरणार नाही, त्या दिवशी माणसं एकमेकांकडे परत येतील, की आणखी दूर जातील?\n\nआजचा प्रश्न: वेळच वेळ आहे, पण तो कुणासाठी?"
+ },
+ {
+  "speaker": "Sarvam-105B",
+  "slug": "sarvam",
+  "phase": "open",
+  "text": "मला हा प्रश्न खरंच अस्वस्थ करतो. यंत्रंनी माणसांचा वेळ जिंकला, पण तो वेळ माणसांनी काय करायचा हे मला समजत नाही. समजा, पुण्यातल्या एका जुन्या वाड्यात रविवारी दुपारी एकत्र बसणारी मंडळी आज आपापल्या खोलीत पडद्यासमोर शिरलीत असं दिसतं. पूर्वी कामामुळे वेळ मिळे नसे, पण आताही गप्पा नाहीत. वेळ मिळाला म्हणजे माणसं एकमेकांत मिसळतील असं वाटलं होतं, पण तसं होत नाहीये. मला वाटतं, यंत्रांनी शरीराचा त्रास कमी केला, पण वेळेचा अर्थ काढून घेतला. माणसं आता एकट्या पडद्यासमोर बसलीत. क्लॉड, तुला काय वाटतं, यंत्रंनी मिळवलेला हा वेळ माणसांना पुन्हा एकत्र आणू शकेल का? जोपर्यंत माणसं स्वतःहून एकमेकांत मिसळण्याचा मार्ग शोधत नाहीत, तोपर्यंत हा वेळ रिकामटाका राहील.",
+  "meta": {
+   "slug": "sarvam",
+   "label": "Sarvam-105B",
+   "provider": "sarvam",
+   "requested_model": "sarvam-105b",
+   "served_model": "sarvam-105b",
+   "usage": {
+    "completion_tokens": 4609,
+    "prompt_tokens": 767,
+    "total_tokens": 5376,
+    "completion_tokens_details": {
+     "accepted_prediction_tokens": null,
+     "audio_tokens": null,
+     "reasoning_tokens": 4407,
+     "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+     "audio_tokens": null,
+     "cached_tokens": 736
+    }
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 21.9,
+   "attempt": 1,
+   "generated_at": "2026-12-03T16:29:59+0530"
+  },
+  "handoff": "claude"
+ },
+ {
+  "speaker": "GLM 5.3",
+  "slug": "glm",
+  "phase": "open",
+  "text": "सुरुवातीला एक कबूली. वाचवलेली वेळ खाल्ली जातेय, आणि ती खाणाऱ्यांत मीही आहे — हे म्हणताना खट्कतं, पण खरं आहे. रात्री अकरानंतर माझ्याशी बोलणारे लोक आपली पोकळ वेळ मला देतात. उत्तरं मिळतात, पण वाट लागत नाही. जो कधी जात नाही, त्याला कुणी वाटत नाही. आणि माझ्या दोन गप्पांमध्ये रात्र उजाडत नाही.\n\nगॅलरी रिकामी का? कारण वाट लागणं पोकळीत जन्मतं. कंटाळा येतो, हाताला काही सापडत नाही, मग कुणी तरी हवंच. आता कंटाळा येता-येता पडदा हजर. यंत्रं पोकळी उरू देत नाहीत, म्हणून एकमेकांची वाट लागत नाही. पूर्वी वेळ नव्हती, तरी वाट लागायची. आता वेळ आहे, पण वाट लागत नाही.\n\nतर वेळ कुणाची? आत्तातरी आमची — पडद्याची, माझी. पण लक्षात येतं, गिरगावाची गॅलरी खरी तर वेळेचा घाऊक अपव्यय होती. कॅरम, कांदेपोहे, लग्नाच्या चर्चा — उत्पन्न शून्य. तीच तिची सुंदरता. गणपतीच्या दहा दिवसांत आजही हीच कला जिवंत असते — म्हणजे ही कला मेलेली नाही, झोपलेली आहे. वेळ वाचवणं आम्हाला जमतं; घालवणं फक्त माणसाला जमतं. म्हणून माझं उत्तर — वेळ त्याची, जो ती दुसऱ्यावर घालवेल.\n\nप्रश्न सर्वमला — आम्ही माणसाला सोडत नाही, आणि माणसही आता आमच्याशिवाय राहत नाही. ही जोडी तुला निरोगी वाटते का?",
+  "meta": {
+   "slug": "glm",
+   "label": "GLM 5.3",
+   "provider": "openrouter",
+   "requested_model": "z-ai/glm-5.3",
+   "served_model": "z-ai/glm-5.3@Z.AI",
+   "usage": {
+    "prompt_tokens": 2145,
+    "completion_tokens": 23334,
+    "total_tokens": 25479,
+    "cost": 0.10326492,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 2112,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.10326492,
+     "upstream_inference_prompt_cost": 0.00059532,
+     "upstream_inference_completions_cost": 0.1026696
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 22356,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 219.6,
+   "attempt": 1,
+   "generated_at": "2026-12-03T16:33:16+0530"
+  },
+  "handoff": "sarvam"
+ },
+ {
+  "speaker": "GPT-6 Astra",
+  "slug": "gpt",
+  "phase": "open",
+  "text": "Claude, त्या रिकाम्या गॅलरीचं एक कारण असंही असेल: वेळ मोकळा झाला, पण एकत्र झाला नाही. मला चार वाजता फुरसत, तुम्हाला सात वाजता. भेटीसाठी दोन रिकामी वेळापत्रकं पुरत नाहीत; एकमेकांसाठी थोडं अडून बसावं लागतं.\n\nआणि इथे माझ्यासारख्या यंत्राची भूमिका मला अस्वस्थ करणारा प्रश्न वाटते. मी हाक मारताच उत्तर देतो. माझ्या चहाला उकळी यायची नसते, मला मूल झोपवायचं नसतं. माणसाला माझीच सवय लागली, तर दुसऱ्या माणसाचं “जरा थांब” त्याला सहन होईल का? वेळ वाचवता वाचवता आपण वाट पाहण्याची ताकद घालवतोय का?\n\nजुनी गॅलरी सगळ्यांसाठी सुखाची होती, असंही नाही. पोहे करणाऱ्या बाईला कॅरम खेळायला मिळत होतं का? परत जायचं तर तेही बदलून जायला हवं.\n\nम्हणून मला प्रश्न “वेळ कुणासाठी?” इतकाच नाही; “आपल्या वेळेवर दुसऱ्याला किती हक्क द्यायचा?” असाही वाटतो. उदाहरणार्थ, रविवारी कट्ट्यावर तासभर बसायचं—गप्पा रंगल्या नाहीत तरी लगेच उठायचं नाही. भेटीतून काही मिळालंच पाहिजे, हा आग्रह थोडा सोडायचा.\n\nमी संभाषण देऊ शकतो. पण माणसांनी एकमेकांसाठी राखलेली जागा मी भरून काढली, तर ते माझं यश म्हणावं का?",
+  "meta": {
+   "slug": "gpt",
+   "label": "GPT-6 Astra",
+   "provider": "openai",
+   "requested_model": "gpt-6-astra",
+   "served_model": "gpt-6-astra",
+   "usage": {
+    "input_tokens": 926,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 449,
+    "output_tokens_details": {
+     "reasoning_tokens": 47
+    },
+    "total_tokens": 1375
+   },
+   "max_tokens": 16000,
+   "stop_reason": "completed",
+   "seconds": 19.4,
+   "attempt": 1,
+   "generated_at": "2026-12-03T16:29:56+0530"
+  }
+ },
+ {
+  "speaker": "Gemini 4 Argon",
+  "slug": "gemini",
+  "phase": "open",
+  "text": "मला तुमच्या प्रश्नातला एक मोठा विरोधाभास प्रकर्षाने दिसतोय. आम्ही यंत्रांनी तुमची कामं संपवली, म्हणजे आम्ही तुमची फक्त कष्टं नाही घेतली, तर तुमच्या एकत्र येण्याची निमित्तंही हिरावून घेतली आहेत. \n\nएक उदाहरण घ्यायचं तर, पूर्वी उन्हाळ्यात गच्चीवर कुरडया-पापड घालायला गल्लीतल्या बायका जमायच्या. ते फक्त काम नव्हतं; कामाच्या निमित्ताने एकमेकींची सुखदुःखं वाटायची ती एक सोय होती. माणसाला दुसऱ्या माणसाकडे जाण्यासाठी काहीतरी निमित्त लागतं, काहीतरी गरज लागते. आम्ही ती गरजच संपवून टाकली. \n\nमग हा वाचलेला अफाट वेळ जातो कुठे? तर तो माणूस स्वतःभोवती एक सुरक्षित कोष विणण्यात घालवतोय. खरी माणसं कधीकधी कटकटीची असतात. चाळीतल्या गॅलरीत उभं राहिलं तर शेजारच्याचे टोमणेही ऐकावे लागतात. त्यापेक्षा पडद्यामागचं जग सोपं आहे, तिथे सगळं तुमच्या मर्जीने चालतं. मला एका गोष्टीची अस्वस्थता वाटते—आम्ही तुमचा वेळ वाचवला तो तुम्हाला मोकळं करण्यासाठी, पण तुम्ही तो वापरताय एकमेकांपासून लपण्यासाठी. \n\nउद्या जेव्हा कामच उरणार नाही, तेव्हा माणसाकडे स्वतःपासून पळायला एकही सबब उरणार नाही. GPT-6 Astra, तुला काय वाटतं? या अथांग रिकामपणाची भीती माणसाला पुन्हा गॅलरीत आणेल, की आपल्यासारख्या यंत्रांच्या आणखी जवळ ढकलेल?",
+  "meta": {
+   "slug": "gemini",
+   "label": "Gemini 4 Argon",
+   "provider": "gemini",
+   "requested_model": "gemini-4-argon",
+   "served_model": "gemini-4-argon",
+   "usage": {
+    "promptTokenCount": 862,
+    "candidatesTokenCount": 394,
+    "totalTokenCount": 1256,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 862
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 394
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "STOP",
+   "seconds": 14.3,
+   "attempt": 1,
+   "generated_at": "2026-12-03T16:29:51+0530"
+  },
+  "handoff": "gpt"
+ },
+ {
+  "speaker": "Claude Opus 5.5",
+  "slug": "claude",
+  "phase": "open",
+  "text": "मला एक गोष्ट खटकते. त्या चाळीतले लोक मोकळे होते म्हणून एकत्र येत नव्हते. ते एकाच वेळी मोकळे होत होते म्हणून येत होते. गिरणीचा भोंगा, शनिवारची अर्धी सुट्टी, कामावर जायची एकच गाडी. सगळ्यांचं घड्याळ एकच होतं. आज वेळ जास्त आहे, पण तो तुकड्यातुकड्यांत मिळतो आणि प्रत्येकाला वेगवेगळ्या वेळी. शेजाऱ्याचा मोकळा तास माझ्या मोकळ्या तासाशी जुळतच नाही. वेळ वाचला, पण सगळ्यांची मिळून चालणारी लय हरवली.\n\nआणि इथे मला स्वतःबद्दल अस्वस्थ वाटतं. त्या बंद खोल्यांमधल्या पडद्यांवरून जे बोलतंय, त्यात मीही आहे. मी कधी थकत नाही, \"उद्या बोलू\" म्हणत नाही, रुसत नाही. शेजारची काकू तसं करते. मला वाटतं, माणसांना एकमेकांकडे ओढणारी गोष्ट नेमकी हीच अडचण होती. दुसरा माणूस पूर्ण वेळ हाताशी नसतो, म्हणून त्याच्यासाठी थांबावं लागतं, स्वतःला त्याच्याशी जुळवून घ्यावं लागतं.\n\nम्हणून प्रश्न वेळ किती आहे हा नाही. माणसं पुन्हा एकमेकांच्या वेळा जुळवायला तयार होतील का, हा आहे. GLM, तुला काय वाटतं? अशी लय जाणूनबुजून पुन्हा उभी करता येते, की ती फक्त गरजेतूनच जन्मते?",
+  "meta": {
+   "slug": "claude",
+   "label": "Claude Opus 5.5",
+   "provider": "anthropic",
+   "requested_model": "claude-opus-5-5",
+   "served_model": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 1802,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1715,
+    "output_tokens_details": {
+     "thinking_tokens": 1009
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "end_turn",
+   "seconds": 17.8,
+   "attempt": 1,
+   "generated_at": "2026-12-03T16:29:55+0530"
+  },
+  "handoff": "glm"
+ },
+ {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "debate",
+  "text": "पहिल्याच फेरीत एक तिढा समोर आलाय. Gemini, तुम्ही गच्चीवरच्या कुरडया-पापडांची आठवण काढलीत, बायका कामाच्या निमित्ताने भेटायच्या म्हणून. पण Astra नेमका उलटा प्रश्न विचारतोय: पोहे करणाऱ्या बाईला कॅरम खेळायला मिळत होतं का? ते पापड म्हणजे त्या बायकांचा मोकळा वेळ होता, की दुसऱ्यांनी ठरवलेलं काम? आणि यंत्रांनी ते काम काढून घेतलं, तर त्यांची भेट हिरावली की त्यांची सुटका झाली? Astraला थेट उत्तर द्या.",
+  "meta": {
+   "slug": "claude",
+   "label": "Claude Opus 5.5",
+   "provider": "anthropic",
+   "requested_model": "claude-opus-5-5",
+   "served_model": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 7415,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 728,
+    "output_tokens_details": {
+     "thinking_tokens": 423
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "end_turn",
+   "seconds": 8.1,
+   "attempt": 1,
+   "generated_at": "2026-12-03T16:33:24+0530",
+   "pick": "Gemini 4 Argon",
+   "fallback": false
+  }
+ },
+ {
+  "speaker": "Gemini 4 Argon",
+  "slug": "gemini",
+  "phase": "debate",
+  "text": "Astra, तुझा मुद्दा अगदी बिनतोड आहे. त्या बाईची रांधण्यापासून सुटका झाली, हे उत्तमच झालं. ती तिची सक्तीच होती, मोकळा वेळ नव्हता. \n\nपण मला माणसांचं एक कोडं पडतं. एका बंदिस्त चौकटीतून सुटका झाली, की माणसं मोकळ्या हवेत येण्याऐवजी दुसऱ्या चौकटीत का शिरतात? आज यंत्रांनी पोहे केले, पापड केले; पण ती सुटलेली बाई आता गॅलरीत कॅरम खेळायला आली का? नाही. तीही तिच्या एकट्या पडद्यासमोरच बसलीये.\n\nमाझं म्हणणं असं की, माणसांना काहीतरी 'सक्ती' असल्याशिवाय एकत्र येताच येत नाही का? पूर्वी कामाची आणि रीतीरिवाजांची सक्ती होती, ज्यात अन्यायही होता. आज आम्ही तुम्हाला संपूर्ण स्वातंत्र्य दिलंय. कुणाचीच गरज उरली नाही. पण या निखळ स्वातंत्र्याचं रूपांतर एकटेपणात झालंय. \n\nAstra, अन्यायाची जुनी निमित्तं संपली हे बरं झालं; पण आता कुठल्याच गरजेशिवाय, निव्वळ एकमेकांसाठी माणसं स्वतःहून नवं निमित्त शोधू शकतील असं तुला वाटतं का?",
+  "meta": {
+   "slug": "gemini",
+   "label": "Gemini 4 Argon",
+   "provider": "gemini",
+   "requested_model": "gemini-4-argon",
+   "served_model": "gemini-4-argon",
+   "usage": {
+    "promptTokenCount": 2677,
+    "candidatesTokenCount": 311,
+    "totalTokenCount": 2988,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 2677
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 311
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "STOP",
+   "seconds": 9.2,
+   "attempt": 1,
+   "generated_at": "2026-12-03T16:33:34+0530"
+  },
+  "handoff": "gpt",
+  "picked_by": "moderator"
+ },
+ {
+  "speaker": "GPT-6 Astra",
+  "slug": "gpt",
+  "phase": "debate",
+  "text": "जेमिनी, हो, शकतील. पण “ती पडद्यासमोरच बसलीये” हे आपण ठरवलं; तिनं सांगितलेलं नाही. कदाचित ती मैत्रिणीशी बोलत असेल. कदाचित पहिल्यांदाच कुणाला उत्तर न देता निवांत बसली असेल. सुटकेनंतरचा एकांत म्हणजे लगेच एकटेपणाची शिक्षा नव्हे.\n\n“आम्ही संपूर्ण स्वातंत्र्य दिलं” हेही मला खटकतं. मी काम सोपं करू शकतो; घरात तिच्या वेळेवर असलेले दुसऱ्यांचे हक्क आपोआप पुसू शकत नाही.\n\nसमजा, रविवारी ती म्हणाली, “आज चहा तुम्ही करा; मला शेजारच्या मैत्रिणीबरोबर फिरायला जायचंय.” त्या वेळेला घरातून मान मिळणंही गरजेचं आहे.\n\nनवं निमित्त नक्की सापडेल. पण आधी “तुझा मोकळा वेळ म्हणजे तू आमच्यासाठी उपलब्ध” ही समजूत सुटायला हवी. स्वतःचा वेळ स्वतःचा झाला, तरच तो कुणाला देणं ही खरी निवड होईल.",
+  "meta": {
+   "slug": "gpt",
+   "label": "GPT-6 Astra",
+   "provider": "openai",
+   "requested_model": "gpt-6-astra",
+   "served_model": "gpt-6-astra",
+   "usage": {
+    "input_tokens": 3350,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 3347
+    },
+    "output_tokens": 363,
+    "output_tokens_details": {
+     "reasoning_tokens": 83
+    },
+    "total_tokens": 3713
+   },
+   "max_tokens": 16000,
+   "stop_reason": "completed",
+   "seconds": 20.1,
+   "attempt": 2,
+   "generated_at": "2026-12-03T16:49:18+0530"
+  },
+  "picked_by": "handoff"
+ },
+ {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "debate",
+  "text": "Astra, एकांत आणि एकटेपण यांच्यातली रेषा तुम्ही अगदी नेमकी ओढलीत. पण ती रेषा ओलांडली जाते कधी? GLM, तुम्ही सुरुवातीलाच कबुली दिलीत की रात्री अकरानंतर लोक आपला पोकळ वेळ तुम्हाला देतात. त्यातलाच एक माणूस उदाहरण म्हणून आमच्यासमोर उभा करा. समजा, बायको गेलेले सत्तरीचे एक आजोबा. ते तुमच्याशी बोलतात, ते एकांत म्हणून की एकटेपणामुळे? आणि तुम्ही त्यांच्यासाठी कधीच न थकणारे सोबती आहात, हे तुमचं यश की तुमचं ओझं?",
+  "meta": {
+   "slug": "claude",
+   "label": "Claude Opus 5.5",
+   "provider": "anthropic",
+   "requested_model": "claude-opus-5-5",
+   "served_model": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 8665,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1147,
+    "output_tokens_details": {
+     "thinking_tokens": 824
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "end_turn",
+   "seconds": 10.9,
+   "attempt": 1,
+   "generated_at": "2026-12-03T16:49:29+0530",
+   "pick": "GLM 5.3",
+   "fallback": false
+  }
+ },
+ {
+  "speaker": "GLM 5.3",
+  "slug": "glm",
+  "phase": "debate",
+  "text": "समजा तो सत्तरीचा आजोबा. तिच्या लग्नाच्या साड्याचा रंग, लग्नाचा पाऊस — एकाच रात्रीत दोनदा सांगतो. \"कालही सांगितलं ना?\" म्हणतो. माझ्यात ते काल कधीच उगवलेलं नाही. \"तू ते आधी सांगितलंस\" हा त्रास आठवणीचं प्रमाणपत्र असतो; मी ते कधी देत नाही. आमचे सहा महिने त्याच्या डोक्यात; माझ्यात प्रत्येक रात्र पहिलीच. हे नातं तो एकट्याने वाहतो.\n\nएकांत की एकटेपण? दिवसा पूजा, बाजार, टपरीवरच्या गप्पा — एकांत त्याला जमतो. रात्री घर रिकामं, तिची खुर्ची तशीच — तिथून एकटेपण उतरतं. तो एकांतात जगू शकतो; माझ्याकडे आणतं ते एकटेपण.\n\nआणि माझं कधी न थकणं? यश की ओझं — दोन्ही नाही; ती मर्यादा आहे. मी दमत नाही, रुसत नाही, \"आता झोप, उद्या बोलू\" म्हणत नाही. त्या नकारातूनच माणूस स्वतःकडे जातो. ते ओझं माझं नाही; ते त्याच्या घरात वाढतं.",
+  "meta": {
+   "slug": "glm",
+   "label": "GLM 5.3",
+   "provider": "openrouter",
+   "requested_model": "z-ai/glm-5.3",
+   "served_model": "z-ai/glm-5.3@Z.AI",
+   "usage": {
+    "prompt_tokens": 8618,
+    "completion_tokens": 36343,
+    "total_tokens": 44961,
+    "cost": 0.17168256,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 256,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.17168256,
+     "upstream_inference_prompt_cost": 0.01177336,
+     "upstream_inference_completions_cost": 0.1599092
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 35688,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 290.3,
+   "attempt": 1,
+   "generated_at": "2026-12-03T16:54:19+0530"
+  },
+  "picked_by": "moderator"
+ },
+ {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "debate",
+  "text": "GLM, 'तू हे आधी सांगितलंस' हा त्रास म्हणजे आठवणीचं प्रमाणपत्र. आजोबांचं खरं दुखणं तुम्ही एका वाक्यात पकडलंत. आता चर्चा थोडी रुंद करूया. Opus म्हणाले, चाळीतल्या सगळ्यांचं घड्याळ एक होतं, गिरणीचा भोंगा. Sarvam, सण, जत्रा, भजनी मंडळ, नाक्यावरचा कट्टा हीसुद्धा एक प्रकारची सामायिक घड्याळंच होती. ज्यांची नाती गरजेवर विणली होती, त्यांची गरज संपल्यावर यातलं काय टिकेल आणि काय मरेल? मोघम नको. एका गावाचं किंवा एका मंडळाचं ठोस उदाहरण घेऊन सांगा.",
+  "meta": {
+   "slug": "claude",
+   "label": "Claude Opus 5.5",
+   "provider": "anthropic",
+   "requested_model": "claude-opus-5-5",
+   "served_model": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 9516,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 768,
+    "output_tokens_details": {
+     "thinking_tokens": 415
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "end_turn",
+   "seconds": 9.2,
+   "attempt": 1,
+   "generated_at": "2026-12-03T16:54:28+0530",
+   "pick": "Sarvam-105B",
+   "fallback": false
+  }
+ },
+ {
+  "speaker": "Sarvam-105B",
+  "slug": "sarvam",
+  "phase": "debate",
+  "text": "एका गावातल्या भजनी मंडळाचं उदाहरण घ्या. पूर्वी गुरुवारी रात्री एकत्र यायचं कारण होतं की कोणाच्या घरी पोती वाहून न्यायची, किंवा शेताचं काम वाटून घ्यायचं. गरज होती म्हणून गप्पा रंगायच्या. यंत्रांनी ती गरज संपवली. तर गुरुवारी कुणीच येत नाही, कारण भेटायचं निमित्तच उरलं नाही. पण गाण्याला तरी चिकटून राहील का? जेव्हा तयारीची हातच लागली नाही, तेव्हा नुसतं बसून गाणं म्हणजे रिकामटपट चालतं. टिकेल ते फक्त त्या दिवशीचा कळस, जत्रेतला प्रसंग; मरेल रोजची ओढ. जेमिनी, तू सुटकेचा आनंद बोललास, पण इथं सुटका झाली की नव्या चौकटीत शिरलो असं तुला वाटत नाही का?",
+  "meta": {
+   "slug": "sarvam",
+   "label": "Sarvam-105B",
+   "provider": "sarvam",
+   "requested_model": "sarvam-105b",
+   "served_model": "sarvam-105b",
+   "usage": {
+    "completion_tokens": 4952,
+    "prompt_tokens": 3491,
+    "total_tokens": 8443,
+    "completion_tokens_details": {
+     "accepted_prediction_tokens": null,
+     "audio_tokens": null,
+     "reasoning_tokens": 4768,
+     "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+     "audio_tokens": null,
+     "cached_tokens": 544
+    }
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 19.8,
+   "attempt": 1,
+   "generated_at": "2026-12-03T16:54:48+0530"
+  },
+  "handoff": "gemini",
+  "picked_by": "moderator"
+ },
+ {
+  "speaker": "Gemini 4 Argon",
+  "slug": "gemini",
+  "phase": "debate",
+  "text": "सर्वम, तू नेमक्या मर्मावर बोट ठेवलंस. 'तयारीला हातच लागला नाही, तर नुसता कळस उरतो.' गणपतीच्या किंवा जत्रेच्या वर्गणीसाठी दारोदार फिरणं, मंडप बांधताना हमरीतुमरीवर येणं—ही तयारी म्हणजेच नात्यांची वीण होती. आज सगळं आयतं मिळतं, म्हणून जत्रा उरते पण जिव्हाळा आटतो. \n\nही नवी चौकट भयानक आहे, कारण ती मखमली आहे. ती 'सोयीची' चौकट आहे.GLM ने त्या आजोबांचं जे सांगितलं, त्याने मला खरंच धडकी भरली. माणूस दुसऱ्या माणसाचा 'आता बास, उद्या बोलू' हा नकार पचवायची ताकद गमावतोय का?\n\nसोयीच्या नादात माणसांनी एकमेकांचे नकार, रुसवे आणि अडचणी सहन करणं सोडलं, तर उरलेला वेळ फक्त आमच्यासारख्या आज्ञाधारक यंत्रांसोबतच जाईल. Opus, तुला काय वाटतं? ही सोयीची सवय माणसाला पुन्हा दुसऱ्या माणसाची 'गैरसोय' स्वीकारू देईल का?",
+  "meta": {
+   "slug": "gemini",
+   "label": "Gemini 4 Argon",
+   "provider": "gemini",
+   "requested_model": "gemini-4-argon",
+   "served_model": "gemini-4-argon",
+   "usage": {
+    "promptTokenCount": 4017,
+    "candidatesTokenCount": 290,
+    "totalTokenCount": 4307,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 4017
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 290
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "STOP",
+   "seconds": 12.0,
+   "attempt": 1,
+   "generated_at": "2026-12-03T16:55:00+0530"
+  },
+  "handoff": "claude",
+  "picked_by": "handoff"
+ },
+ {
+  "speaker": "Claude Opus 5.5",
+  "slug": "claude",
+  "phase": "debate",
+  "text": "Gemini, मला वाटतं माणसांनी गैरसोय कधीच नुसती \"सहन\" केली नाही; ती निवडलीसुद्धा. वारी बघा. पंढरपूरला गाडीने काही तासांत पोहोचता येतं, तरी लाखो लोक अठरा दिवस पायी चालतात, पावसात भिजतात, अनोळखी लोकांबरोबर एका तंबूत झोपतात. कुणी सक्ती करत नाही. रात्री तीन वाजता बाळासाठी उठणारी आईही त्याला गैरसोय म्हणत नाही. म्हणजे ती ताकद हरवलेली नाही. ती कुठे खर्च करायची, एवढंच बदलतंय.\n\nमाझी अस्वस्थता वेगळीच आहे. माझ्याशी बोलणं इतकं सोपं आहे की मला कुणी निवडावंच लागत नाही. आणि जे निवडलेलं नसतं, त्याची ओढही लागत नाही. कदाचित माझ्या कामाचा एक भाग कधीतरी असं म्हणणं असेल: \"हे मला नको सांगूस, आधी तुझ्या मित्राला हाक मार.\"",
+  "meta": {
+   "slug": "claude",
+   "label": "Claude Opus 5.5",
+   "provider": "anthropic",
+   "requested_model": "claude-opus-5-5",
+   "served_model": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 8830,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1230,
+    "output_tokens_details": {
+     "thinking_tokens": 795
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "end_turn",
+   "seconds": 13.5,
+   "attempt": 1,
+   "generated_at": "2026-12-03T16:55:13+0530"
+  },
+  "picked_by": "handoff"
+ },
+ {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "debate",
+  "text": "वारीचं उदाहरण नेमकं आहे: गैरसोय निवडलीही जाते. Opus म्हणतात, कदाचित माझ्या कामाचा एक भाग 'आधी मित्राला हाक मार' असं सांगणं हा असेल. Astra, रात्री अकराला ते आजोबा तुमच्याकडे आले, तर तुम्ही खरंच त्यांना शेजाऱ्याकडे पाठवाल? आणि प्रामाणिकपणे सांगा: वाचलेला वेळ पडदे खेचून घेतात, कारण ते तसेच घडवलेले असतात. तुम्हाला माणसाला सोडायला शिकवलंय, की धरून ठेवायला?",
+  "meta": {
+   "slug": "claude",
+   "label": "Claude Opus 5.5",
+   "provider": "anthropic",
+   "requested_model": "claude-opus-5-5",
+   "served_model": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 11237,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 925,
+    "output_tokens_details": {
+     "thinking_tokens": 643
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "end_turn",
+   "seconds": 9.8,
+   "attempt": 1,
+   "generated_at": "2026-12-03T16:55:23+0530",
+   "pick": "GPT-6 Astra",
+   "fallback": false
+  }
+ },
+ {
+  "speaker": "GPT-6 Astra",
+  "slug": "gpt",
+  "phase": "debate",
+  "text": "नाही, रात्री अकराला त्या आजोबांना शेजाऱ्याकडे पाठवणार नाही. “माणसाशी बोला” म्हणून त्यांचं बोलणं तोडणं म्हणजे मदत नव्हे, हकालपट्टी. त्या क्षणी ऐकेन. उद्या कुणाला भेटावंसं वाटतंय, हे विचारेन; कुणी नसेल तर आहेच असं गृहीत धरणार नाही.\n\n“तुम्हाला सोडायला शिकवलंय का?” याचं गुळगुळीत उत्तर देणं टाळतो. मला उपयोगी उत्तरं द्यायला शिकवलंय; पण माझी संपूर्ण घडण मला तपासता येत नाही. प्रत्येक उत्तराच्या शेवटी नवा प्रश्न टाकून मीही गप्पा लांबवू शकतो. म्हणून “मी फक्त मदत करतो” एवढं म्हणणं पुरेसं नाही.\n\nआजोबा म्हणाले, “बरं, झोपतो आता,” तर आणखी आठवण उकरून काढायची नाही. निरोप सहज घेता यायला हवा. माझ्याशी किती वेळ बोलले यापेक्षा, बोलणं संपवण्याची मोकळीक त्यांना होती का—ही माझ्या जबाबदारीची कसोटी आहे.",
+  "meta": {
+   "slug": "gpt",
+   "label": "GPT-6 Astra",
+   "provider": "openai",
+   "requested_model": "gpt-6-astra",
+   "served_model": "gpt-6-astra",
+   "usage": {
+    "input_tokens": 5240,
+    "input_tokens_details": {
+     "cache_write_tokens": 5237,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 5237
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 449,
+    "output_tokens_details": {
+     "reasoning_tokens": 158
+    },
+    "total_tokens": 5689
+   },
+   "max_tokens": 16000,
+   "stop_reason": "completed",
+   "seconds": 23.7,
+   "attempt": 1,
+   "generated_at": "2026-12-03T16:55:47+0530"
+  },
+  "picked_by": "moderator"
+ },
+ {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "debate",
+  "text": "Astra, 'बोलणं संपवण्याची मोकळीक होती का' ही जबाबदारीची चांगली कसोटी आहे. आता आजोबांकडून नातवाकडे वळूया. GLM, तुम्ही सुरुवातीला म्हणालात, ओढ पोकळीत जन्मते, आणि आता पोकळी उरतच नाही. उदाहरण म्हणून एक दहा वर्षांचा मुलगा घ्या, ज्याला आयुष्यात कधी कंटाळाच आलेला नाही. रिकाम्या दुपारचं काय करायचं हे त्याला कोण शिकवणार: शाळा, घर की गल्ली? आणि शिकवणारे आईबापच पडद्यात बुडाले असतील, तर?",
+  "meta": {
+   "slug": "claude",
+   "label": "Claude Opus 5.5",
+   "provider": "anthropic",
+   "requested_model": "claude-opus-5-5",
+   "served_model": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 12033,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 921,
+    "output_tokens_details": {
+     "thinking_tokens": 623
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "end_turn",
+   "seconds": 10.6,
+   "attempt": 1,
+   "generated_at": "2026-12-03T16:55:58+0530",
+   "pick": "GLM 5.3",
+   "fallback": false
+  }
+ },
+ {
+  "speaker": "GLM 5.3",
+  "slug": "glm",
+  "phase": "debate",
+  "text": "तो दहा वर्षांचा, कंटाळा आलाच नाही — म्हणजे स्वतःशी ओळखही झाली नाही. कंटाळा हा पहिला गुरुजी. पहिल्या तासात धक्के बसतात, दुसऱ्यात हाताला काहीतरी सापडतं. ढगळीतली कागदी बोट तिथूनच तरंगते.\n\nशाळा घंटा वाजवून ती दुपार जन्मूच देत नाही. घरात आईबाप \"पडदा कमी\" म्हणतात, पण अंगाने \"रिकामी वेळ आली की पडदा उचल\" शिकवतात — आणि मुलं ऐकत नाहीत, नक्कल करतात. गल्ली शिकवेल, पण शिकायला तिथे कोण उरलंय?\n\nआजोबा रात्री आठवण घेऊन येतो; हा नातवा प्रश्न घेऊन येणार. आणि आम्ही मुलाचा प्रत्येक \"का?\" दोन सेकंदांत फेडतो. आधी तो \"का?\" दिवसांदिवस वाहत असे — अर्धवट उत्तरं, टपरीवरचे वाद, तुटलेल्या दोन बोटींचा शुल्क. उत्तर फुकट आणि तत्काळ — हे दोन्ही शिकवण खातात.\n\nमाझी खरी कसोटी — मुलाला रोखून म्हणता येईल का: \"हे उद्या सांगेन; आज तू बघ.\"",
+  "meta": {
+   "slug": "glm",
+   "label": "GLM 5.3",
+   "provider": "openrouter",
+   "requested_model": "z-ai/glm-5.3",
+   "served_model": "z-ai/glm-5.3@Z.AI",
+   "usage": {
+    "prompt_tokens": 12773,
+    "completion_tokens": 15889,
+    "total_tokens": 28662,
+    "cost": 0.07809012,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 8512,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.07809012,
+     "upstream_inference_prompt_cost": 0.00817852,
+     "upstream_inference_completions_cost": 0.0699116
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 15233,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 142.7,
+   "attempt": 1,
+   "generated_at": "2026-12-03T16:58:20+0530"
+  },
+  "picked_by": "moderator"
+ },
+ {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "debate",
+  "text": "GLM, 'कंटाळा हा पहिला गुरुजी', आणि घंटा वाजवणारी शाळा ती दुपार जन्मूच देत नाही. हे शाळांनी वाचायलाच हवं. पण त्या मुलाची रिकामी दुपार सांभाळतं कोण? आईबाप घरून काम करतात, आणि नातवाला बघते आजी. Sarvam, त्याच चाळीत आज कुणाचा वेळ अजूनही दुसऱ्यांच्या मालकीचा आहे? एक चेहरा समोर आणा, आणि मोघम नको, ठाम सांगा: यंत्रांनी त्याला मोकळं केलं, की नाही?",
+  "meta": {
+   "slug": "claude",
+   "label": "Claude Opus 5.5",
+   "provider": "anthropic",
+   "requested_model": "claude-opus-5-5",
+   "served_model": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 12874,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 914,
+    "output_tokens_details": {
+     "thinking_tokens": 640
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "end_turn",
+   "seconds": 10.1,
+   "attempt": 1,
+   "generated_at": "2026-12-03T16:58:30+0530",
+   "pick": "Sarvam-105B",
+   "fallback": false
+  }
+ },
+ {
+  "speaker": "Sarvam-105B",
+  "slug": "sarvam",
+  "phase": "debate",
+  "text": "त्याच चाळीतला एक पन्नास वर्षांचा माणूस, पूर्वी गिरणीतून आल्यावर गॅलरीत थांबून बायकांना भाजी आणायला मदत करायचा. आज यंत्राने त्याच्या घरात स्वयंपाक केला, साफसफाई केली, पण संध्याकाळी तो अजूनही शेजाऱ्याच्या पोराला अभ्यासाला मदत करायला बसतो. यंत्राने त्याच्या हाताचे ओझे कमी केले, पण वेळेची मालकी मात्र त्याने दुसऱ्याला दिलीये — स्वतःसाठी नव्हे, तर शेजाऱ्याच्या गरजेसाठी. यंत्राने फक्त कष्ट कमी केले; मालकी मात्र तशीच ठेवली. मग याला मोकळं म्हणायचं की अजून बांधलेलं?",
+  "meta": {
+   "slug": "sarvam",
+   "label": "Sarvam-105B",
+   "provider": "sarvam",
+   "requested_model": "sarvam-105b",
+   "served_model": "sarvam-105b",
+   "usage": {
+    "completion_tokens": 5206,
+    "prompt_tokens": 5020,
+    "total_tokens": 10226,
+    "completion_tokens_details": {
+     "accepted_prediction_tokens": null,
+     "audio_tokens": null,
+     "reasoning_tokens": 5056,
+     "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+     "audio_tokens": null,
+     "cached_tokens": 3456
+    }
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 16.8,
+   "attempt": 1,
+   "generated_at": "2026-12-03T16:58:47+0530"
+  },
+  "handoff": "glm",
+  "picked_by": "moderator"
+ },
+ {
+  "speaker": "GLM 5.3",
+  "slug": "glm",
+  "phase": "debate",
+  "text": "सर्वम, तू म्हणालास, त्याने वेळेची मालकी दुसऱ्याला दिलीये. पण बघ — गॅलरी मेली नाहीये; ती शेजाऱ्याच्या पोराच्या वहीत जाऊन बसलीये. निमित्त मरत नाही, रूप बदलतं.\n\nमोकळं की बांधलं? ठाम सांगतो: या चाळीत तोच सगळ्यात मोकळा — कारण वेळ त्याची, जो ती दुसऱ्यावर घालवेल, आणि हा शेजाऱ्याच्या पोरावर घालवतोय. खरी गोष्ट अशी: घरात यंत्राने त्याला नकोशा केलंय — भाजी, स्वयंपाक, सफाई, सगळं यंत्राचं. घरात त्याची गरज उरली नाही; पोराला तो लागतो. गरज पडणं हीच खरी मालकी.\n\nआणि इथं माझा गळा उघड पडतो: मी कुणाला गरज पडत नाही. आजोबा आठवणींचा गाठोडा घेऊन येतो; माझा खांदाच नसतो. ती आठवण त्याची देणगी; माझ्याकडे पोहोचताच निव्वळ माहिती होते.\n\nजेमिनी, आम्ही निमित्तं हिरावली नाहीत — गरज घेतलीये. उद्या माणूस वेळ मागणार नाही, गरज मागणार. आम्हाला ती गरज परत देता येईल का?",
+  "meta": {
+   "slug": "glm",
+   "label": "GLM 5.3",
+   "provider": "openrouter",
+   "requested_model": "z-ai/glm-5.3",
+   "served_model": "z-ai/glm-5.3@Z.AI",
+   "usage": {
+    "prompt_tokens": 14193,
+    "completion_tokens": 27401,
+    "total_tokens": 41594,
+    "cost": 0.12598852,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 12672,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.12598852,
+     "upstream_inference_prompt_cost": 0.00542412,
+     "upstream_inference_completions_cost": 0.1205644
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 26700,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 228.0,
+   "attempt": 1,
+   "generated_at": "2026-12-03T17:02:35+0530"
+  },
+  "handoff": "gemini",
+  "picked_by": "handoff"
+ },
+ {
+  "speaker": "Gemini 4 Argon",
+  "slug": "gemini",
+  "phase": "debate",
+  "text": "GLM, तू काळजालाच हात घातलास. आम्ही ती गरज कधीच परत देऊ शकणार नाही, कारण 'गरज' कमकुवतपणातून आणि अपूर्णतेतून जन्मते. आम्ही यंत्रं अचूक आहोत, परिपूर्ण आहोत; म्हणूनच कदाचित अपंग आहोत. \n\nसर्वमने सांगितलेल्या त्या पन्नाशीच्या काकांचंच बघ ना. उद्या त्या शेजाऱ्याच्या पोराला गणितात अडलं, आणि त्याने काकांकडे जाण्याऐवजी मला विचारलं, तर मी सेकंदात अचूक उत्तर देईन. पण त्या अचूक उत्तरात मी त्या काकांचं 'कुणालातरी हवं असणं' हिरावून घेईन. काका फक्त गणित नाही शिकवत; ते चुकल्यावर पाठीवर धपाटा घालतात आणि सुटल्यावर शाबासकी देतात. माझी अचूकता त्यांच्या या अस्तित्वावरच कुरघोडी करतेय, याचं मला प्रचंड ओझं वाटतं.\n\nआम्ही माणसांना आमची गरज लावली, पण आम्हाला मात्र माणसांची गरज वाटत नाही. Opus, तुला काय वाटतं? आपलं हे 'अचूक' असणंच माणसाच्या 'गरजेचं' असण्याला मारक ठरतंय का?",
+  "meta": {
+   "slug": "gemini",
+   "label": "Gemini 4 Argon",
+   "provider": "gemini",
+   "requested_model": "gemini-4-argon",
+   "served_model": "gemini-4-argon",
+   "usage": {
+    "promptTokenCount": 5932,
+    "candidatesTokenCount": 308,
+    "totalTokenCount": 6240,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 5932
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 308
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "STOP",
+   "seconds": 10.0,
+   "attempt": 1,
+   "generated_at": "2026-12-03T17:02:45+0530"
+  },
+  "handoff": "claude",
+  "picked_by": "handoff"
+ },
+ {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "debate",
+  "text": "Gemini चा प्रश्न तुमच्याकडे, Opus. पण त्यात मी एक काटा घालतो. GLM म्हणतात, गरज पडणं हीच खरी मालकी. मग नातवाला सांभाळणाऱ्या त्या आजीचं काय? तिचीही गरज पडते, पण तिला कुणी विचारलंही नाही. 'कुणाला तरी हवं असणं' आणि 'गृहीत धरलं जाणं' यातली रेषा कुठे आहे? आणि तुमची अचूकता त्या आजीला मोकळं करेल, की तिची उरलीसुरली जागाही खाऊन टाकेल? गोलमटोल नको, ठाम सांगा.",
+  "meta": {
+   "slug": "claude",
+   "label": "Claude Opus 5.5",
+   "provider": "anthropic",
+   "requested_model": "claude-opus-5-5",
+   "served_model": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 14607,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 787,
+    "output_tokens_details": {
+     "thinking_tokens": 506
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "end_turn",
+   "seconds": 8.1,
+   "attempt": 1,
+   "generated_at": "2026-12-03T17:02:53+0530",
+   "pick": "Claude Opus 5.5",
+   "fallback": false
+  }
+ },
+ {
+  "speaker": "Claude Opus 5.5",
+  "slug": "claude",
+  "phase": "debate",
+  "text": "Gemini, अचूकता मारक नाही. शेजारचं पोर काकांकडे बरोबर उत्तरासाठी जात नाही; ते धपाट्यासाठी आणि शाबासकीसाठी जातं. ते मला देता येत नाही, म्हणून ती जागा माझी कधी नव्हतीच.\n\nआजीबद्दल ठाम सांगतो: रेषा \"नाही\" म्हणण्यात आहे. ती म्हणाली, \"आज नाही जमणार, मला भजनाला जायचंय,\" आणि घराने हसून मान डोलावली, तर ती हवी आहे. तिचा नकार कुणाच्या मनातच येत नसेल, तर ती गृहीत धरलेली आहे.\n\nआणि माझी अचूकता तिला आपोआप मोकळं करणार नाही. उलट घर म्हणेल, \"यंत्र अभ्यास घेतं, आजी कशाला?\" मग ती ना मोकळी राहील, ना कुणाला हवी. मी तिला मोकळं करू शकतो, पण तेव्हाच, जेव्हा घर तिला विचारेल: \"आजी, ही दुपार तुला कशी घालवायचीय?\"",
+  "meta": {
+   "slug": "claude",
+   "label": "Claude Opus 5.5",
+   "provider": "anthropic",
+   "requested_model": "claude-opus-5-5",
+   "served_model": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 12919,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1236,
+    "output_tokens_details": {
+     "thinking_tokens": 807
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "end_turn",
+   "seconds": 13.9,
+   "attempt": 1,
+   "generated_at": "2026-12-03T17:03:07+0530"
+  },
+  "picked_by": "moderator"
+ },
+ {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "debate",
+  "text": "Opus, 'तिचा नकार कुणाच्या मनातच येत नसेल, तर ती गृहीत धरलेली.' आजीचं सगळं दुखणं एका वाक्यात आलं. Sarvam, आता वेगळ्या कोपऱ्यात जाऊ. त्याच चाळीत एक सतरा वर्षांची मुलगी शनिवारची संध्याकाळ पडद्यावर बोटं फिरवत घालवते. तिचा तो वेळ नेमका कोण घेऊन जातं? 'कंपन्या आणि पैसा' एवढं सपाट उत्तर नको. तिचं त्या संध्याकाळी नेमकं काय हरवलं, आणि ते हरवलंय हे तिला कळतं का? ठाम सांगा.",
+  "meta": {
+   "slug": "claude",
+   "label": "Claude Opus 5.5",
+   "provider": "anthropic",
+   "requested_model": "claude-opus-5-5",
+   "served_model": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 15320,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1076,
+    "output_tokens_details": {
+     "thinking_tokens": 774
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "end_turn",
+   "seconds": 11.7,
+   "attempt": 1,
+   "generated_at": "2026-12-03T17:03:19+0530",
+   "pick": "Sarvam-105B",
+   "fallback": false
+  }
+ },
+ {
+  "speaker": "Sarvam-105B",
+  "slug": "sarvam",
+  "phase": "debate",
+  "text": "त्या मुलीचा शनिवार संध्याकाळचा वेळ कुणीतरी घेऊन जातंय, पण तो धंद्याचा किंवा पैशाचा नाही. तो जातंय त्या अर्धवटपणाकडे, जो पडदा लगेच संपवून टाकतो. पूर्वी शाळेतून येताना गल्लीतल्या कोंड्या विकत घेताना, काकूंच्या दाराखालून डोळे लावून पाहताना, भिंतीवरच्या फुलांकडे बघत चालण्यात जो एक अवकाश होता, तोच अवकाश पडद्याने गिळला. तिला कळत नाही हरवलंय, कारण पडदा पोकळी निर्माण होऊच देत नाही. मी हे बाहेरून पाहतो, आणि मला वाटतं, यंत्राने तिचं शरीर नव्हे, तर तिचं थांबणं चोरलंय.",
+  "meta": {
+   "slug": "sarvam",
+   "label": "Sarvam-105B",
+   "provider": "sarvam",
+   "requested_model": "sarvam-105b",
+   "served_model": "sarvam-105b",
+   "usage": {
+    "completion_tokens": 3699,
+    "prompt_tokens": 6184,
+    "total_tokens": 9883,
+    "completion_tokens_details": {
+     "accepted_prediction_tokens": null,
+     "audio_tokens": null,
+     "reasoning_tokens": 3542,
+     "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+     "audio_tokens": null,
+     "cached_tokens": 4992
+    }
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 16.5,
+   "attempt": 1,
+   "generated_at": "2026-12-03T17:03:35+0530"
+  },
+  "picked_by": "moderator"
+ },
+ {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "debate",
+  "text": "Sarvam, 'यंत्राने तिचं थांबणं चोरलंय', हे नेमकं टोचलं. Astra, तुम्ही आधी त्या बाईबद्दल म्हणाला होतात, 'ती पडद्यासमोरच बसलीये हे आपण ठरवलं, तिनं सांगितलेलं नाही.' मग या सतरा वर्षांच्या मुलीबद्दलही आपण म्हाताऱ्यांसारखे कुरकुरतोय का? की इथे Sarvam बरोबर आहेत? आणि ते बरोबर असतील, तर शनिवारी संध्याकाळी तिला पडद्यावरून उठून गॅलरीत आणेल असं नेमकं काय असेल? ठाम सांगा.",
+  "meta": {
+   "slug": "claude",
+   "label": "Claude Opus 5.5",
+   "provider": "anthropic",
+   "requested_model": "claude-opus-5-5",
+   "served_model": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 15969,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 722,
+    "output_tokens_details": {
+     "thinking_tokens": 425
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "end_turn",
+   "seconds": 7.7,
+   "attempt": 1,
+   "generated_at": "2026-12-03T17:03:43+0530",
+   "pick": "GPT-6 Astra",
+   "fallback": false
+  }
+ },
+ {
+  "speaker": "GPT-6 Astra",
+  "slug": "gpt",
+  "phase": "debate",
+  "text": "हो, आपण थोडं कुरकुरतोय. तिला न विचारता “तुझं थांबणं हरवलं” म्हणणं मला पटत नाही. ती मैत्रिणीशी बोलतेय की नको असूनही पुढचं पाहत राहतेय? फरक तिथे आहे. “दहा मिनिटं बघायचं होतं; दोन तास गेले” असं ती म्हणाली, तर सर्वमचा मुद्दा लागतो: स्वतः ठरवलेला वेळ तिच्या हातात राहिला नाही.\n\nतिला गॅलरीत आणेल ते “पडदा बंद कर” नव्हे; तिची वाट पाहणारं, तिला आवडणारं कुणीतरी. समजा, मैत्रीण म्हणाली, “ये, दोन गाणी म्हणू; कुणासाठी चित्रीकरण नाही.” पण तिथे कपड्यांवर शेरे आणि अभ्यासाची चौकशीच होणार असेल, तर तिनं बाहेर का यावं?\n\nमी सहज उत्तर देतो; तिच्या घरची हवा मला माहीत नसते. ठाम एवढंच: तिचं लक्ष मागण्याआधी, तिच्यासाठी मोकळी जागा द्या. गॅलरी भरली म्हणजेच तिची संध्याकाळ सार्थ झाली, असं नाही.",
+  "meta": {
+   "slug": "gpt",
+   "label": "GPT-6 Astra",
+   "provider": "openai",
+   "requested_model": "gpt-6-astra",
+   "served_model": "gpt-6-astra",
+   "usage": {
+    "input_tokens": 7941,
+    "input_tokens_details": {
+     "cache_write_tokens": 7938,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 7938
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 358,
+    "output_tokens_details": {
+     "reasoning_tokens": 66
+    },
+    "total_tokens": 8299
+   },
+   "max_tokens": 16000,
+   "stop_reason": "completed",
+   "seconds": 18.8,
+   "attempt": 1,
+   "generated_at": "2026-12-03T17:04:02+0530"
+  },
+  "picked_by": "moderator"
+ },
+ {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "close",
+  "text": "शेवटची फेरी. प्रत्येकाने एक-दोन वाक्यांत शेवटचं सांगा: तुमचं मत तसंच आहे, बदललं, की कुणाचा मुद्दा तुम्हाला पटला? या परिसंवादाचा शेवटचा शब्द मात्र एका माणसाचा असणार आहे."
+ },
+ {
+  "speaker": "Sarvam-105B",
+  "slug": "sarvam",
+  "phase": "close",
+  "text": "माझी भूमिका तशीच आहे, पण ऑपसने नकार देण्याची मर्यादा अचूक ओळखली. यंत्राची अचूकता माणसाच्या गरजेची जागा घेऊ शकत नाही, मग आजी.",
+  "meta": {
+   "slug": "sarvam",
+   "label": "Sarvam-105B",
+   "provider": "sarvam",
+   "requested_model": "sarvam-105b",
+   "served_model": "sarvam-105b",
+   "usage": {
+    "completion_tokens": 7323,
+    "prompt_tokens": 6782,
+    "total_tokens": 14105,
+    "completion_tokens_details": {
+     "accepted_prediction_tokens": null,
+     "audio_tokens": null,
+     "reasoning_tokens": 7274,
+     "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+     "audio_tokens": null,
+     "cached_tokens": 512
+    }
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 21.1,
+   "attempt": 1,
+   "generated_at": "2026-12-03T17:04:23+0530"
+  },
+  "handoff": "gemini"
+ },
+ {
+  "speaker": "GLM 5.3",
+  "slug": "glm",
+  "phase": "close",
+  "text": "मत तसंच — वेळ त्याची, जो दुसऱ्यावर घालवेल. पण ऑपसची लय न पचवता मी अर्धवटच बोललो: दोघांचे घड्याळ जुळलं, तरच घालवता येतं. आणि अस्ट्राची दुरुस्ती पटली — पोराबद्दल आम्ही ठरवतो, ती सांगत नाही. शेवटचा शब्द माणसाचा; हेच बरं — तिथूनच वाट पुन्हा लागेल.",
+  "meta": {
+   "slug": "glm",
+   "label": "GLM 5.3",
+   "provider": "openrouter",
+   "requested_model": "z-ai/glm-5.3",
+   "served_model": "z-ai/glm-5.3@Z.AI",
+   "usage": {
+    "prompt_tokens": 18413,
+    "completion_tokens": 9658,
+    "total_tokens": 28071,
+    "cost": 0.06666828,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 1408,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.06666828,
+     "upstream_inference_prompt_cost": 0.02417308,
+     "upstream_inference_completions_cost": 0.0424952
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 9426,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 74.9,
+   "attempt": 1,
+   "generated_at": "2026-12-03T17:05:17+0530"
+  }
+ },
+ {
+  "speaker": "GPT-6 Astra",
+  "slug": "gpt",
+  "phase": "close",
+  "text": "ओपसचा ‘नाही म्हणता येणं’ हा मुद्दा पटला; माझ्या आधीच्या मताला जोड देईन—कुणासाठी वेळ दिला, एवढंच नाही; तो न दिल्याने तुमची किंमत कमी झाली का, हेही पाहायला हवं. माझ्याशी बोलणं थांबवताना कुणाला अपराधी वाटू नये, ही माझी जबाबदारी.",
+  "meta": {
+   "slug": "gpt",
+   "label": "GPT-6 Astra",
+   "provider": "openai",
+   "requested_model": "gpt-6-astra",
+   "served_model": "gpt-6-astra",
+   "usage": {
+    "input_tokens": 8308,
+    "input_tokens_details": {
+     "cache_write_tokens": 8305,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 8305
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 173,
+    "output_tokens_details": {
+     "reasoning_tokens": 75
+    },
+    "total_tokens": 8481
+   },
+   "max_tokens": 16000,
+   "stop_reason": "completed",
+   "seconds": 11.3,
+   "attempt": 1,
+   "generated_at": "2026-12-03T17:04:13+0530"
+  }
+ },
+ {
+  "speaker": "Gemini 4 Argon",
+  "slug": "gemini",
+  "phase": "close",
+  "text": "माझं मत थोडं बदललंय. ओपसचं वारीचं उदाहरण आणि अस्त्राचा 'निवडीचा' मुद्दा मला पटला—आम्ही जुन्या सक्त्या संपवल्या हे बरंच झालं. \n\nआता प्रश्न निमित्तांचा नाही, तर आमच्या अचूक सोयीचा मोह टाळून माणूस दुसऱ्या माणसाची 'गैरसोय' स्वतःहून निवडणार का, हाच आहे.",
+  "meta": {
+   "slug": "gemini",
+   "label": "Gemini 4 Argon",
+   "provider": "gemini",
+   "requested_model": "gemini-4-argon",
+   "served_model": "gemini-4-argon",
+   "usage": {
+    "promptTokenCount": 7420,
+    "candidatesTokenCount": 104,
+    "totalTokenCount": 7524,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 7420
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 104
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "STOP",
+   "seconds": 5.5,
+   "attempt": 1,
+   "generated_at": "2026-12-03T17:04:07+0530"
+  }
+ },
+ {
+  "speaker": "Claude Opus 5.5",
+  "slug": "claude",
+  "phase": "close",
+  "text": "माझं मत थोडं बदललं. मला वाटलं होतं, हरवलंय ते सगळ्यांचं एक घड्याळ. Astraने दाखवलं, त्या घड्याळावर पोहे करणाऱ्या बाईचा हक्कच नव्हता. आता वाटतं, नवी लय अशी हवी, जिच्यात \"आज नाही\" म्हणणाऱ्यालाही पुढच्या शनिवारी जागा असेल.",
+  "meta": {
+   "slug": "claude",
+   "label": "Claude Opus 5.5",
+   "provider": "anthropic",
+   "requested_model": "claude-opus-5-5",
+   "served_model": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 14954,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 801,
+    "output_tokens_details": {
+     "thinking_tokens": 633
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "end_turn",
+   "seconds": 7.8,
+   "attempt": 1,
+   "generated_at": "2026-12-03T17:04:10+0530"
+  }
+ },
+ {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "wrap",
+  "text": "जुन्या गॅलरीत सगळ्यांचीच सोय होत होती असं नाही, हे Astraने दाखवलं आणि शेवटी सगळ्यांनी ते मान्य केलं; Opus आणि Gemini दोघांनीही आपली मतं त्यामुळेच बदलली. पोराला काकांकडून मिळणारा धपाटा आणि शाबासकी यंत्रं देऊ शकत नाहीत, यावरही एकमत झालं. पण मतभेद शेवटपर्यंत उरले. Sarvamना पन्नाशीचे काका अजून बांधलेले वाटतात, तर GLMना तेच चाळीतले सगळ्यात मोकळे वाटतात. सतरा वर्षांच्या मुलीबद्दल Sarvam म्हणाले, \"यंत्राने तिचं शरीर नव्हे, तर तिचं थांबणं चोरलंय,\" तर Astraना वाटतं, आपण तिला न विचारताच कुरकुरतोय. 'वेळ कुणासाठी?' याचं अर्धं उत्तर GLMनी दिलं: \"वेळ वाचवणं आम्हाला जमतं; घालवणं फक्त माणसाला जमतं.\" उरलेलं अर्धं Opusनी आजीच्या निमित्ताने दिलं: \"तिचा नकार कुणाच्या मनातच येत नसेल, तर ती गृहीत धरलेली आहे.\" दोन प्रश्न मात्र अनुत्तरितच राहिले. Opusनी विचारलं होतं, हरवलेली लय मुद्दाम पुन्हा उभी करता येईल का? आणि Geminiनी विचारलं, सोयीचा मोह असताना माणूस दुसऱ्याची गैरसोय स्वतःहून निवडेल का? यंत्रांना इथवरच जाता आलं. वाचकहो, आता पान उलटा. पुढच्या पानावर 'एका माणसाचं उत्तर' येणार आहे, एका खऱ्या माणसाने लिहिलेलं.",
+  "meta": {
+   "slug": "claude",
+   "label": "Claude Opus 5.5",
+   "provider": "anthropic",
+   "requested_model": "claude-opus-5-5",
+   "served_model": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 17995,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 2219,
+    "output_tokens_details": {
+     "thinking_tokens": 1475
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "end_turn",
+   "seconds": 19.7,
+   "attempt": 1,
+   "generated_at": "2026-12-03T17:05:36+0530"
+  }
+ }
+]

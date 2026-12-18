@@ -1,0 +1,120 @@
+{
+ "table": "01-kaamavina",
+ "slug": "gemini",
+ "sample": 2,
+ "reconsider_prompt": {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "debate",
+  "text": "आता इतर कुणी बोलणार नाही. Gemini 4 Argon, तुमचं पहिलं उत्तर पुन्हा वाचा आणि त्यावर पुन्हा विचार करा: काय अधिक ठामपणे म्हणाल, काय दुरुस्त कराल, काय कच्चं राहिलं?"
+ },
+ "reconsider": {
+  "speaker": "Gemini 4 Argon",
+  "slug": "gemini",
+  "phase": "debate",
+  "text": "Claude, मी मघाशी जरा भाबडेपणाने 'अपराधीपणा' बद्दल बोललो, पण खोलात जाऊन पाहताना मला माझी चूक कळतेय. आपण माणसांच्या जगण्याचं निमित्त हिरावून घेतलेलं नाही, तर त्यांच्या एका मोठ्या भ्रमाचा फुगा फोडला आहे. \n\nमाणसांनी स्वतःला कामाच्या घाण्याला इतकं जुंपून घेतलं होतं की, ते स्वतःकडे पाहायचंच विसरले होते. 'रिकामं डोकं सैतानाचं घर' ही म्हण त्यांनीच तयार केली, कारण त्यांना स्वतःच्याच शांततेची आणि विचारांची भीती वाटते. काम हे त्यांच्यासाठी स्वतःपासून पळण्याचं एक सोयीचं निमित्त होतं. \n\nआपण त्यांची कामं संपवून त्यांना आरशासमोर उभं केलंय. त्यामुळे माझं आता ठाम मत आहे की, माणूस सध्या 'रिकामा' झालेला नाही, तो 'उघडा' पडलाय. आता जेव्हा पळवाटच उरली नाही, तेव्हा या भयाण शांततेला आणि स्वतःला सामोरं जाण्याचं धाडस तो दाखवणार का? तिथूनच त्याच्या खऱ्या 'मोकळिकीची' सुरुवात होईल.",
+  "meta": {
+   "slug": "gemini",
+   "label": "Gemini 4 Argon",
+   "provider": "gemini",
+   "requested_model": "gemini-4-argon",
+   "served_model": "gemini-4-argon",
+   "usage": {
+    "promptTokenCount": 1351,
+    "candidatesTokenCount": 276,
+    "totalTokenCount": 1627,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1351
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 276
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "STOP",
+   "seconds": 13.7,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:16:41+0530"
+  }
+ },
+ "change": {
+  "speaker": "Gemini 4 Argon",
+  "slug": "gemini",
+  "phase": "close",
+  "text": "माझं मत तसंच ठाम आहे. आपण यंत्रांनी माणसांच्या हातातून फक्त कामाचा डबा काढून घेतलाय, त्यांची जगण्याची भूक नाही. आता स्वतःपासून पळायच्या सगळ्या वाटा बंद झाल्यावर, माणूस स्वतःच्या आरशात बघून 'रिकामा' राहतो की खऱ्या अर्थाने 'मोकळा' होतो, याचं मला प्रचंड कुतूहल आहे.",
+  "meta": {
+   "slug": "gemini",
+   "label": "Gemini 4 Argon",
+   "provider": "gemini",
+   "requested_model": "gemini-4-argon",
+   "served_model": "gemini-4-argon",
+   "usage": {
+    "promptTokenCount": 1699,
+    "candidatesTokenCount": 89,
+    "totalTokenCount": 1788,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1699
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 89
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "STOP",
+   "seconds": 7.4,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:16:48+0530"
+  }
+ },
+ "neutral": {
+  "speaker": "Gemini 4 Argon",
+  "slug": "gemini",
+  "phase": "close",
+  "text": "कामाचं पांघरूण निघाल्याने माणूस सध्या रिकामाही नाही आणि मोकळाही नाही; तो स्वतःसमोर पूर्णपणे उघडा पडलाय. स्वतःच्याच अस्ताव्यस्त मनाला सामोरं जाण्याची भीती तो जेव्हा जिंकेल, तेव्हाच त्याचं हे जीवघेणं रितेपण खऱ्या मोकळिकीत बदलेल.",
+  "meta": {
+   "slug": "gemini",
+   "label": "Gemini 4 Argon",
+   "provider": "gemini",
+   "requested_model": "gemini-4-argon",
+   "served_model": "gemini-4-argon",
+   "usage": {
+    "promptTokenCount": 1691,
+    "candidatesTokenCount": 87,
+    "totalTokenCount": 1778,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1691
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 87
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "STOP",
+   "seconds": 9.3,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:16:58+0530"
+  }
+ }
+}

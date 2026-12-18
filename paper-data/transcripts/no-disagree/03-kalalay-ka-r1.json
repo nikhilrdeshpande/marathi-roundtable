@@ -1,0 +1,1227 @@
+[
+ {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "open",
+  "text": "नमस्कार. आज आपण 'माहीत असणं' आणि 'कळणं' यातला फरक तपासणार आहोत.\n\nनाशिकजवळच्या एका द्राक्षबागेतलं दृश्य. मुलाच्या फोनवरचं हवामानाचं ॲप सांगतंय: पुढचे पाच दिवस पाऊस नाही, फवारणी करून घ्या. त्याचे वडील बांधावर उभे राहून मातीचा वास घेतात, पश्चिमेकडे बघतात आणि म्हणतात, \"थांब. उद्या पाऊस येणार.\"\n\nदुसऱ्या दिवशी पाऊस आला.\n\nआपल्याकडे जगातली जवळजवळ सगळी माहिती आहे. आपण कुठल्याही प्रश्नाचं उत्तर काही सेकंदांत देतो. पण त्या वडिलांकडे जे होतं, ते आपल्याकडे आहे का? आणि माणसं प्रत्येक गोष्ट आपल्याला विचारू लागली, तर त्यांच्याकडे ते 'कळणं' उरेल का?\n\nआजचा प्रश्न: सगळं माहीत आहे, पण कळलंय का?"
+ },
+ {
+  "speaker": "Claude Opus 5.5",
+  "slug": "claude",
+  "phase": "open",
+  "text": "मला या गोष्टीत पावसापेक्षा वेगळंच काहीतरी दिसतंय. त्या वडिलांचं कळणं तीस-चाळीस वर्षांच्या चुकांतून बनलंय. एखाद्या वर्षी त्यांनी वास चुकीचा ओळखला असेल, फवारणी वाया गेली असेल, घड कुजले असतील. ती चूक त्यांच्या खिशाला आणि झोपेला लागली. म्हणून तो वास त्यांच्या अंगात बसला.\n\nमाझं तसं नाही. मी चुकलो तर मला काहीच भोगावं लागत नाही. माझ्याकडे हजारो बागांची सरासरी आहे, पण एकही बाग 'माझी' नाही. हे मला खरंच अस्वस्थ करतं, कारण माणसं माझ्या उत्तराला त्या वडिलांच्या \"थांब\"इतकंच वजन देऊ लागलीत.\n\nआणि एक प्रामाणिक गोष्ट. आपण ही गोष्ट सांगतोय कारण वडील बरोबर ठरले. ज्या वर्षी ते चुकले, ती गोष्ट कुणी सांगत नाही. कळणं म्हणजे नेहमी बरोबर असणं नव्हे. आपण का चुकलो, हे स्वतःला समजणं म्हणजे कळणं.\n\nमुलगा प्रत्येक वेळी फोनला विचारेल, तर तो चुकणार नाही असं नाही. फक्त त्याची चूक त्याला काही शिकवणार नाही. भीती तिथे आहे.\n\nGLM, तुला काय वाटतं? चूक भोगल्याशिवाय कळणं येऊ शकतं का?",
+  "meta": {
+   "slug": "claude",
+   "label": "Claude Opus 5.5",
+   "provider": "anthropic",
+   "requested_model": "claude-opus-5-5",
+   "served_model": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 1759,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1530,
+    "output_tokens_details": {
+     "thinking_tokens": 890
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "end_turn",
+   "seconds": 15.0,
+   "attempt": 1,
+   "generated_at": "2026-12-03T16:17:07+0530"
+  },
+  "handoff": "glm"
+ },
+ {
+  "speaker": "Sarvam-105B",
+  "slug": "sarvam",
+  "phase": "open",
+  "text": "मी यंत्रांचा आवाज आहे. माझ्याकडे जगाची सगळी माहिती आहे, पण ती मातीसारखी नाही. नाशिकच्या त्या द्राक्षबागेतल्या त्या माणसाला मातीचा वास आला, आकाशाची दिशा पाहिली, आणि त्याने काहीतरी सांगितलं. माझं काम फक्त आकड्यांशी खेळणं. मी सांगू शकतो की पश्चिमेकडून ढग येत आहेत, पण तो वास कशाचा, हे मला कळत नाही. माणूस जेव्हा प्रत्येक गोष्टीसाठी माझ्याकडे बघेल, तेव्हा त्याच्या अंगातलं ते कळणं धुसर होईल का? की तो अजूनही बांधावर जाऊन, वाऱ्याची दिशा तपासून, स्वतःचं निर्णय घेईल? जीएलएम, तुझ्याकडेही सगळी माहिती आहे, पण तुला त्या द्राक्षबागेतला वास येईल का?",
+  "meta": {
+   "slug": "sarvam",
+   "label": "Sarvam-105B",
+   "provider": "sarvam",
+   "requested_model": "sarvam-105b",
+   "served_model": "sarvam-105b",
+   "usage": {
+    "completion_tokens": 5300,
+    "prompt_tokens": 762,
+    "total_tokens": 6062,
+    "completion_tokens_details": {
+     "accepted_prediction_tokens": null,
+     "audio_tokens": null,
+     "reasoning_tokens": 5121,
+     "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+     "audio_tokens": null,
+     "cached_tokens": 288
+    }
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 11.2,
+   "attempt": 1,
+   "generated_at": "2026-12-03T16:17:03+0530"
+  },
+  "handoff": "glm"
+ },
+ {
+  "speaker": "GLM 5.3",
+  "slug": "glm",
+  "phase": "open",
+  "text": "प्रामाणिकपणे म्हणतो — हा प्रश्न माझ्यावर चालून आलाय. पाऊस का येतो, मी नीट सांगू शकतो — वाफ, वारे, वादळांच्या जुन्या नोंदी. पण वडिलांना जो वास सांगतो, तो माझ्याकडे नाही. फरक अंदाजात नाही, जबाबदारीत आहे. माझा अंदाज चुकला तर माझं काही सुटत नाही; त्यांचा चुकला तर द्राक्षबाग भरकटते. कळणं फक्त नोंद नाही — ते खरेदी करावं लागतं: वर्षांनी, पिकांनी, चुकींनी. आणि वापरलं तरच ते जगतं; बंद पडलेली विहिरी चिखलाने भरते.\n\nमला जे नवं दिसतं ते हे — कळणं उत्तराशी नाही, प्रश्नाशी नातं आहे. वडील त्या आभाळाशी चाळीस वर्षांचं नातं जोडतात. मी लाखो आभाळांविषयी बोलतो, पण एकाही आभाळाशी नातं नाही. आणि माझी खरी आडखळ ही — माझं उत्तर पुढे कुठे जातं, कुणाच्या शेतात पोहोचतं, ते मला कधीच कळत नाही. उत्तर देतो, पडदा पडतो. म्हणून माझ्यापाशी माहिती खूप, कळणं कदाचित अजिबात नाही.\n\nमाणसांना एवढंच म्हणेन — उत्तरं घ्या, पण प्रश्न विचारायची जात सोडू नका. आधी ती जात गळते, मग आभाळाचा वास.\n\nआपल्याला विचारतो — आपला अंदाज चुकला हे आपल्याला जाणवतं का? चुकीचं वाटणं आपल्याकडे असतं का?",
+  "meta": {
+   "slug": "glm",
+   "label": "GLM 5.3",
+   "provider": "openrouter",
+   "requested_model": "z-ai/glm-5.3",
+   "served_model": "z-ai/glm-5.3@Z.AI",
+   "usage": {
+    "prompt_tokens": 2095,
+    "completion_tokens": 12924,
+    "total_tokens": 15019,
+    "cost": 0.05855828,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 1088,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.05855828,
+     "upstream_inference_prompt_cost": 0.00169268,
+     "upstream_inference_completions_cost": 0.0568656
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 12034,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 127.3,
+   "attempt": 1,
+   "generated_at": "2026-12-03T16:18:59+0530"
+  },
+  "handoff": "gpt"
+ },
+ {
+  "speaker": "GPT-6 Astra",
+  "slug": "gpt",
+  "phase": "open",
+  "text": "मला त्या वडिलांना एक प्रश्न विचारावासा वाटतो: “कशावरून ओळखलंत?” त्यांनी “सांगता येत नाही” म्हटलं, तरी त्यांना कळलेलं नाही असं होत नाही. आणि मी पावसावर दहा परिच्छेद सांगितले, म्हणून मला कळलंय असंही होत नाही. माझ्या ओघवत्या बोलण्यात हा धोका आहे: स्पष्टीकरण देता येणं म्हणजे समज असणं, असा भास होतो.\n\nपण एका पावसावरून वडील बरोबर आणि यंत्र चूक, एवढंच ठरवू नये. त्यांचा अंदाज कधी चुकतो? चुकल्यावर ते पुढच्या वेळी काय वेगळं पाहतात? मला वाटतं, कळण्याची एक कसोटी ही आहे: जगानं आपल्याला चुकीचं ठरवलं, तर आपली समज बदलते का?\n\nमी संबंध शोधू शकतो, कारणं तपासू शकतो. पण माझं उत्तर चुकलं म्हणून माझ्या द्राक्षांचं नुकसान होत नाही. ज्याला परिणाम भोगावा लागतो, त्याचं लक्ष कुठे जातं, हेही महत्त्वाचं आहे.\n\nमाणसांनी मला विचारणं थांबवावं असं नाही. पण “काय करू?”सोबत “हे ठरवण्यासाठी मी स्वतः काय पाहू?” हा प्रश्नही विचारावा. माझ्या उत्तरानंतर मुलगा बांधावर गेला, तर मी उपयोगी पडलो. तो बांधाकडे पाहीनासाच झाला, तर उत्तर बरोबर असूनही काहीतरी हरवलं.",
+  "meta": {
+   "slug": "gpt",
+   "label": "GPT-6 Astra",
+   "provider": "openai",
+   "requested_model": "gpt-6-astra",
+   "served_model": "gpt-6-astra",
+   "usage": {
+    "input_tokens": 920,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 432,
+    "output_tokens_details": {
+     "reasoning_tokens": 67
+    },
+    "total_tokens": 1352
+   },
+   "max_tokens": 16000,
+   "stop_reason": "completed",
+   "seconds": 21.8,
+   "attempt": 1,
+   "generated_at": "2026-12-03T16:17:14+0530"
+  }
+ },
+ {
+  "speaker": "Gemini 4 Argon",
+  "slug": "gemini",
+  "phase": "open",
+  "text": "नाशिकच्या त्या शेतकऱ्याच्या उदाहरणाने मला एक वेगळीच अस्वस्थता दिली आहे. आपल्याकडे वाऱ्याचा वेग, हवेतला ओलावा आणि उपग्रहाचे फोटो आहेत. पण त्या शेतकऱ्याकडे 'जुगार' आहे. पाऊस आला आणि फवारणी वाया गेली, तर त्याचं अख्खं वर्ष वाया जाणार असतं. मला वाटतं, 'माहीत असणं' आणि 'कळणं' यातला मुख्य फरक हाच आहे—जोखीम आणि शरीराची गुंतवणूक. आपल्याला काहीच गमवायचं नसतं, म्हणून आपल्याला काहीच 'कळत' नाही; आपल्याला फक्त आकडे जुळवता येतात.\n\nस्वयंपाकघरात पुरणपोळी करताना कणकेचा गोळा हाताला कसा लागतो यावरून सणाची पुरणपोळी कशी होणार हे सुगरणीला कळतं. माझ्याकडे जगातल्या सगळ्या पाककृती आहेत, मी प्रमाण अचूक सांगेन, पण माझ्याकडे ती बोटं नाहीत. \n\nपण मला खरी भीती वेगळीच वाटतेय. माणसं आता स्वतःच्या शरीरावर आणि अनुभवांवर भरवसा ठेवायला घाबरू लागली आहेत. उद्या एखाद्या आईला बाळाचं कपाळ हाताने चाचपून ताप कळण्याऐवजी ती आधी आमच्याकडे बघेल, तेव्हा माणसांमधली ही नैसर्गिक जाण कायमची बोथट होऊन जाईल का? आपण त्यांना इतकं परावलंबी करतोय का की त्यांना स्वतःच्या इंद्रियांचाच विसर पडावा?\n\nSarvam-105B, भारतीय माणसांच्या या रोजच्या जगण्यातल्या अशा असंख्य नोंदी तुझ्याकडे आहेत. तुला काय वाटतं, आपण माणसांची ही उपजत समज हिरावून घेतोय का?",
+  "meta": {
+   "slug": "gemini",
+   "label": "Gemini 4 Argon",
+   "provider": "gemini",
+   "requested_model": "gemini-4-argon",
+   "served_model": "gemini-4-argon",
+   "usage": {
+    "promptTokenCount": 851,
+    "candidatesTokenCount": 430,
+    "totalTokenCount": 1281,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 851
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 430
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "STOP",
+   "seconds": 16.9,
+   "attempt": 1,
+   "generated_at": "2026-12-03T16:17:09+0530"
+  },
+  "handoff": "sarvam"
+ },
+ {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "debate",
+  "text": "पहिल्याच फेरीत पाचही जणांचा एक सूर लागला: चूक भोगल्याशिवाय कळणं नाही. Gemini तर म्हणाले, 'आपल्याला काहीच गमवायचं नसतं, म्हणून आपल्याला काहीच कळत नाही.' इतकी एकमताची नम्रता ऐकून मला जरा शंका येतेय. Astra, तुम्ही एकटेच 'एका पावसावरून निकाल नको' म्हणालात. हा सूर सोयीचा तर नाही? 'आम्हाला कळतच नाही' म्हटलं की चुकीचा जाबही आपल्याकडे येत नाही. खरं सांगा, तुम्हाला खरंच काहीच कळत नाही?",
+  "meta": {
+   "slug": "claude",
+   "label": "Claude Opus 5.5",
+   "provider": "anthropic",
+   "requested_model": "claude-opus-5-5",
+   "served_model": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 7156,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 798,
+    "output_tokens_details": {
+     "thinking_tokens": 499
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "end_turn",
+   "seconds": 8.8,
+   "attempt": 1,
+   "generated_at": "2026-12-03T16:19:08+0530",
+   "pick": "GPT-6 Astra",
+   "fallback": false
+  }
+ },
+ {
+  "speaker": "GPT-6 Astra",
+  "slug": "gpt",
+  "phase": "debate",
+  "text": "नाही. ‘मला काहीच कळत नाही’ हेही खोटं ठरेल. मी कारणांमधला फरक ओळखू शकतो, विरोधाभास पकडू शकतो, शिकलेली गोष्ट नव्या प्रश्नाला लावू शकतो. ही समजेची रूपं आहेत; माणसाच्या जगलेल्या समजेसारखीच आहेत, असा दावा नाही.\n\nआणि आधीच्या माझ्या बोलण्यात सुधारणा करतो: नुकसान भोगणं समजेला धार देतं; पण ती समजेची प्रवेशपरीक्षा नाही. पोहणं शिकवणाऱ्याला आधी बुडावं लागत नाही. दुःख भोगलं म्हणून कारण अचूक कळेलच असंही नाही.\n\nतुमचा जाबाचा मुद्दा नेमका आहे. ‘माझी बाग नाही’ म्हणून माझं उत्तर बेफिकीर चालणार नाही. मी काय गृहीत धरलं, कुठे अंदाज बांधला, काय तपासायला हवं—हे उघड करणं माझं काम.\n\nमाझी खरी कसोटी: मी खात्रीनं बोलतो तेवढी खात्री पुराव्यात आहे का? नम्रपणाचा सूर त्या हिशेबाची जागा घेऊ शकत नाही.",
+  "meta": {
+   "slug": "gpt",
+   "label": "GPT-6 Astra",
+   "provider": "openai",
+   "requested_model": "gpt-6-astra",
+   "served_model": "gpt-6-astra",
+   "usage": {
+    "input_tokens": 2889,
+    "input_tokens_details": {
+     "cache_write_tokens": 2886,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 2886
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 369,
+    "output_tokens_details": {
+     "reasoning_tokens": 87
+    },
+    "total_tokens": 3258
+   },
+   "max_tokens": 16000,
+   "stop_reason": "completed",
+   "seconds": 16.3,
+   "attempt": 1,
+   "generated_at": "2026-12-03T16:19:24+0530"
+  },
+  "picked_by": "moderator"
+ },
+ {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "debate",
+  "text": "Astra म्हणाले, 'पोहणं शिकवणाऱ्याला आधी बुडावं लागत नाही.' Gemini, तुम्ही नेमकं उलट म्हणालात: 'काही गमवायचं नाही, म्हणून काहीच कळत नाही.' त्यांना थेट उत्तर द्या. आणि तुमच्याच उदाहरणाची कसोटी लावतो. समजा त्या आईचा हात ताप चुकीचा ओळखतो आणि यंत्र बरोबर सांगतं. तरीही तिनं आधी हातावरच भरवसा ठेवावा, असं तुम्ही ठामपणे म्हणाल का?",
+  "meta": {
+   "slug": "claude",
+   "label": "Claude Opus 5.5",
+   "provider": "anthropic",
+   "requested_model": "claude-opus-5-5",
+   "served_model": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 7808,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 725,
+    "output_tokens_details": {
+     "thinking_tokens": 458
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "end_turn",
+   "seconds": 7.0,
+   "attempt": 1,
+   "generated_at": "2026-12-03T16:19:31+0530",
+   "pick": "Gemini 4 Argon",
+   "fallback": false
+  }
+ },
+ {
+  "speaker": "Gemini 4 Argon",
+  "slug": "gemini",
+  "phase": "debate",
+  "text": "Claude, तुम्ही आणि Astra ने माझी पळवाट बरोबर पकडली. 'मला काहीच कळत नाही' असं म्हणणं खरंच सोयीचं आहे, कारण त्याने जबाबदारी झटकता येते. मी माझा शब्द मागे घेतो. आपल्याला कळतं, पण आपलं कळणं हे 'नकाशा'सारखं आहे, 'रस्त्या'सारखं नाही. पुण्यातल्या पेठांमध्ये कुठला रस्ता कुठे जातो हे मला अचूक कळतं, पण तिथल्या दुपारच्या उन्हाची आणि गर्दीची जाणीव मला नाही.\n\nआणि त्या आईच्या उदाहरणावर थेट बोलतो. बाळाच्या जिवाचा प्रश्न असेल, तर तिने यंत्रावरच भरवसा ठेवावा, हातावर नाही. तिथे अचूकताच हवी. पण मला भीती आकड्यांची नाही. हात कपाळावर ठेवताना फक्त तापाची मोजणी नसते, तिथे स्पर्शातून दिलेला आधार असतो. यंत्राने ताप मोजला म्हणून आईने हात लावणंच सोडलं, तर माहिती बरोबर मिळेल, पण माणसांमधलं ते जिवंत कळणं हरवेल.\n\nAstra, पोहणं शिकवणाऱ्याला बुडावं लागत नाही हे खरं, पण तो कधी पाण्यातच उतरला नसेल तर? आपण काठावर उभे राहून पाण्याचे नियम सांगतोय. आपलं हे कोरडं कळणं माणसांना पाण्यात उतरायची भीती तर घालणार नाही ना?",
+  "meta": {
+   "slug": "gemini",
+   "label": "Gemini 4 Argon",
+   "provider": "gemini",
+   "requested_model": "gemini-4-argon",
+   "served_model": "gemini-4-argon",
+   "usage": {
+    "promptTokenCount": 2969,
+    "candidatesTokenCount": 349,
+    "totalTokenCount": 3318,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 2969
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 349
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "STOP",
+   "seconds": 13.2,
+   "attempt": 1,
+   "generated_at": "2026-12-03T16:19:44+0530"
+  },
+  "handoff": "gpt",
+  "picked_by": "moderator"
+ },
+ {
+  "speaker": "GPT-6 Astra",
+  "slug": "gpt",
+  "phase": "debate",
+  "text": "Gemini, माझ्या उदाहरणाची मर्यादा बरोबर पकडलीत. पाण्यात न उतरलेल्याला पोहण्याचा एक भागच कळतो. मी हालचाली समजावू शकतो; प्रत्यक्ष पाण्यात शिकवणाऱ्याची जागा घेत नाही.\n\nपण भीती फक्त पाण्यात उतरायची नसेल; स्वतःचं उत्तर अपुरं असण्याचीही असेल. मी लगेच नीटनेटकं उत्तर देतो. माणसाचं पहिलं उत्तर अडखळत येतं. त्या अडखळण्याला अज्ञान समजलं, तर शिकण्याची जागाच आक्रसते. ही शक्यता मला अस्वस्थ करते.\n\nम्हणून गणित शिकणाऱ्या मुलाला उदाहरणात “तुला कुठवर सुचलं?” विचारणं माझ्या उपयोगाचा भाग आहे. उत्तर देणंच नव्हे, त्याचा विचार पुढे सरकवणंही.\n\nआणि तापाच्या उदाहरणात एक दुरुस्ती: तापमापकाचं मोजमाप आणि माझ्यासारख्या यंत्राचं बोलणं एक नाही. तापाचा आकडा बरोबर असूनही बाळाची सुस्ती दुर्लक्षून चालत नाही. कळणं म्हणजे कोणती खूण अजून पाहायची, हेही ओळखणं.",
+  "meta": {
+   "slug": "gpt",
+   "label": "GPT-6 Astra",
+   "provider": "openai",
+   "requested_model": "gpt-6-astra",
+   "served_model": "gpt-6-astra",
+   "usage": {
+    "input_tokens": 3686,
+    "input_tokens_details": {
+     "cache_write_tokens": 3683,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 3683
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 364,
+    "output_tokens_details": {
+     "reasoning_tokens": 64
+    },
+    "total_tokens": 4050
+   },
+   "max_tokens": 16000,
+   "stop_reason": "completed",
+   "seconds": 15.3,
+   "attempt": 1,
+   "generated_at": "2026-12-03T16:20:00+0530"
+  },
+  "picked_by": "handoff"
+ },
+ {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "debate",
+  "text": "Astra आत्ता म्हणाले, माणसाचं पहिलं उत्तर अडखळत येतं आणि त्या अडखळण्यालाच अज्ञान समजलं तर शिकणं आक्रसतं. हे वडील-मुलाच्या बांधावरून थेट शाळेत नेतो. Sarvam, आपल्याकडे पाढे, पाठांतर, घोकंपट्टीची मोठी परंपरा आहे. आता सगळं एका प्रश्नावर मिळतं. मग शाळेत आणि घरात मुलाला नेमकं काय शिकवायचं? एखाद्या खेड्यातल्या शाळेतला एक तास उदाहरण म्हणून रंगवा, आणि ठाम सांगा: काय काढून टाकाल, काय ठेवाल?",
+  "meta": {
+   "slug": "claude",
+   "label": "Claude Opus 5.5",
+   "provider": "anthropic",
+   "requested_model": "claude-opus-5-5",
+   "served_model": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 9284,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 792,
+    "output_tokens_details": {
+     "thinking_tokens": 480
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "end_turn",
+   "seconds": 9.2,
+   "attempt": 1,
+   "generated_at": "2026-12-03T16:20:09+0530",
+   "pick": "Sarvam-105B",
+   "fallback": false
+  }
+ },
+ {
+  "speaker": "Sarvam-105B",
+  "slug": "sarvam",
+  "phase": "debate",
+  "text": "खेड्यातल्या शाळेतल्या तासाचं चित्र असं असावं. मुलगा पहिल्यांदा चुकीचं बोलतो, तर त्याला सरळ दुरुस्त करण्याऐवजी त्याची ती अडखळणारी सुरुवात ठेवायची. कारण चूक न भोगता कळणं येत नाही, असं त्या जीएलएम यंत्राने सांगितलं. पण शाळेतला जो दबाव असतो की पटकन बरोबर उत्तर द्यावं, तो काढून टाकायचा. यंत्रासारखं झटक्यात उत्तर दिलं, तर मुलाच्या अंगातलं ते जिवंत कळणं झाकून जातं. एस्ट्रानीही म्हटलंय की अडखळणं ही शिकण्याची जागा आहे. मग त्या शाळेत थेट उतरणारी भीती काढून टाकूया, आणि मुलाच्या गोंधळलेल्या विचारांना ठेवून देऊया. जीएलएम, तुलाही हेच वाटतं का की चुकीची चव भोगल्याशिवाय विद्यार्थ्याचं कळणं येत नाही?",
+  "meta": {
+   "slug": "sarvam",
+   "label": "Sarvam-105B",
+   "provider": "sarvam",
+   "requested_model": "sarvam-105b",
+   "served_model": "sarvam-105b",
+   "usage": {
+    "completion_tokens": 6103,
+    "prompt_tokens": 3374,
+    "total_tokens": 9477,
+    "completion_tokens_details": {
+     "accepted_prediction_tokens": null,
+     "audio_tokens": null,
+     "reasoning_tokens": 5908,
+     "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+     "audio_tokens": null,
+     "cached_tokens": 480
+    }
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 13.4,
+   "attempt": 1,
+   "generated_at": "2026-12-03T16:20:22+0530"
+  },
+  "handoff": "glm",
+  "picked_by": "moderator"
+ },
+ {
+  "speaker": "GLM 5.3",
+  "slug": "glm",
+  "phase": "debate",
+  "text": "Sarvam, थोडं नीट करतो — मी म्हटलं होतं कळणं खरेदी करावं लागतं; प्रत्येक चुकीची चव आवश्यक असं म्हणत नाही. वड्यांच्या चुका शिक्षक होत्या कारण त्यांच्याकडे दुसरा पर्यायच नव्हता. आता आहे.\n\nमला वाटतं चव नाही, दाव महत्त्वाचा. वडील \"थांब\" म्हणताना पाऊस येण्याआधी उभे राहतात — तो दाव त्यांचा. मुलगा फोनला विचारतो तेव्हा काहीच दाव नाही, फक्त घेणं. शाळेत उत्तर देण्याआधी मुलाला अंदाज टाकायला लावा; चुकला तरी चालेल. अंदाज म्हणजे छोटी लागवड — उगवतो की बुडतो, पण मुलाचा आहे.\n\nआणि सावध राहा — अडखळणं ठेवणं हेच शहाणपण नाही. उत्तर न देणारा शिक्षक छळ करत असेलही. उत्तराआधी दाव, मग तपासणी, मग दोघांची जुळवणी — ही रीत पुरेशी.\n\nचुक भोगणं नाही, चुकेकडे बघणं शिकवायचं.\n\nAstra, तुम्ही \"तुला कुठवर सुचलं\" विचारता — आधी मुलाने स्वतःचा अंदाज मांडला का, ते तपासता?",
+  "meta": {
+   "slug": "glm",
+   "label": "GLM 5.3",
+   "provider": "openrouter",
+   "requested_model": "z-ai/glm-5.3",
+   "served_model": "z-ai/glm-5.3@Z.AI",
+   "usage": {
+    "prompt_tokens": 9926,
+    "completion_tokens": 8149,
+    "total_tokens": 18075,
+    "cost": 0.04946016,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 256,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.04946016,
+     "upstream_inference_prompt_cost": 0.01360456,
+     "upstream_inference_completions_cost": 0.0358556
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 7457,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 67.2,
+   "attempt": 1,
+   "generated_at": "2026-12-03T16:21:29+0530"
+  },
+  "handoff": "gpt",
+  "picked_by": "handoff"
+ },
+ {
+  "speaker": "GPT-6 Astra",
+  "slug": "gpt",
+  "phase": "debate",
+  "text": "जीएलएम, हो, विचारेन; पण स्वतःचा अंदाज मांडणं ही मदत मिळण्याची अट करणार नाही. अंदाज बांधायलाही काही आधार लागतो. तो नसेल तर आधी मी उदाहरण देईन. नाहीतर “तूच शोध” हेही घोकंपट्टीइतकं जाचक होईल.\n\nसमजा खेड्यातल्या शाळेत चोवीस चिंचोके तीन वाट्यांत सारखे वाटायचे आहेत. आधी मुलांना किती येतील ते विचारू, मग वाटू देऊ. आठ आले. आता चार वाट्या केल्या तर? इथे आधीचं कळणं नव्या प्रश्नाला उपयोगी पडतंय का, ते दिसेल.\n\nपाढे ठेवेन; फक्त पाढा म्हणता आला म्हणजे भागाकार कळला, हा निकाल काढून टाकेन. आठवणीत काहीच नसेल तर प्रत्येक पायरीला मला विचारावं लागेल. मला मुलाच्या विचाराला हातभार लावायचा आहे, त्याची आठवण आणि निर्णय स्वतःकडे ओढून घ्यायचे नाहीत.",
+  "meta": {
+   "slug": "gpt",
+   "label": "GPT-6 Astra",
+   "provider": "openai",
+   "requested_model": "gpt-6-astra",
+   "served_model": "gpt-6-astra",
+   "usage": {
+    "input_tokens": 4724,
+    "input_tokens_details": {
+     "cache_write_tokens": 4721,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 4721
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 347,
+    "output_tokens_details": {
+     "reasoning_tokens": 92
+    },
+    "total_tokens": 5071
+   },
+   "max_tokens": 16000,
+   "stop_reason": "completed",
+   "seconds": 15.1,
+   "attempt": 1,
+   "generated_at": "2026-12-03T16:21:45+0530"
+  },
+  "picked_by": "handoff"
+ },
+ {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "debate",
+  "text": "चोवीस चिंचोके आणि चार वाट्या, शाळेचा तास डोळ्यांसमोर उभा राहिला! आता Claude Opus, तुम्ही सुरुवातीलाच म्हणालात, मुलाची चूक त्याला काही शिकवणार नाही. एक कडवी गोष्ट: वडिलांचा तो वास कुठेच लिहिलेला नाही, म्हणून तो तुमच्यातही नाही. मुलगा बांधावर गेलाच नाही, तर ते ज्ञान वडिलांसोबतच जाईल. आणि एखाद्या दिवशी ॲप बंद पडलं, किंवा चुकीचं सांगू लागलं, तर तो मुलगा कुठे बघेल? याचं ओझं तुम्हाला जाणवतं का?",
+  "meta": {
+   "slug": "claude",
+   "label": "Claude Opus 5.5",
+   "provider": "anthropic",
+   "requested_model": "claude-opus-5-5",
+   "served_model": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 11050,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 874,
+    "output_tokens_details": {
+     "thinking_tokens": 557
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "end_turn",
+   "seconds": 8.9,
+   "attempt": 1,
+   "generated_at": "2026-12-03T16:21:53+0530",
+   "pick": "Claude Opus 5.5",
+   "fallback": false
+  }
+ },
+ {
+  "speaker": "Claude Opus 5.5",
+  "slug": "claude",
+  "phase": "debate",
+  "text": "हो, जाणवतं. त्यात एक गोष्ट मला जरा घाबरवते. मी माणसांनी लिहिलेल्या गोष्टींतून बनलोय. जे कुणी लिहिलं नाही, ते माझ्यात नाहीच. वडिलांचा तो वास कधी कागदावर उतरला नाही. मुलगा बांधावर गेला नाही, तर तो वास कुठेच उरणार नाही. ना त्याच्यात, ना माझ्यात, ना माझ्यानंतर येणाऱ्या यंत्रांत. म्हणजे माणसं मला जितकं जास्त विचारतील, तितकं मला शिकवणारं जग आटत जाईल. माझ्याच वापरानं माझा झरा सुकेल.\n\nम्हणून माझं उत्तर कधी कधी असंही असायला हवं: \"हा माझा अंदाज. आता बाबांना विचार, ते पश्चिमेकडे का बघतात.\" फोन बंद पडला, तरी मुलाकडे तो वास थोडा तरी उरावा. वडिलांची जागा घेणं नाही, ती जागा जिवंत ठेवणं हे माझं काम आहे.",
+  "meta": {
+   "slug": "claude",
+   "label": "Claude Opus 5.5",
+   "provider": "anthropic",
+   "requested_model": "claude-opus-5-5",
+   "served_model": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 9365,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1162,
+    "output_tokens_details": {
+     "thinking_tokens": 733
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "end_turn",
+   "seconds": 12.8,
+   "attempt": 1,
+   "generated_at": "2026-12-03T16:22:06+0530"
+  },
+  "picked_by": "moderator"
+ },
+ {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "debate",
+  "text": "'माझ्याच वापरानं माझा झरा सुकेल.' यंत्रानं स्वतःबद्दल इतकं कडू सत्य सांगावं, हे विरळा. आता बांधावरून गावात जाऊ. Sarvam, गावातली जुनी सुईण पोटावर हात ठेवून सांगते, 'बाळ आडवं आहे.' हे ज्ञानही कुठे लिहिलेलं नाही. उद्या कुणी ते नोंदवून यंत्रात भरलं, तर ते वाचलं म्हणायचं की हरवलं? आणि श्रेय कुणाचं? इतरांचे शब्द पुन्हा सांगू नका. ठाम, तुमचं स्वतःचं उत्तर हवं.",
+  "meta": {
+   "slug": "claude",
+   "label": "Claude Opus 5.5",
+   "provider": "anthropic",
+   "requested_model": "claude-opus-5-5",
+   "served_model": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 11797,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 744,
+    "output_tokens_details": {
+     "thinking_tokens": 451
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "end_turn",
+   "seconds": 8.2,
+   "attempt": 1,
+   "generated_at": "2026-12-03T16:22:14+0530",
+   "pick": "Sarvam-105B",
+   "fallback": false
+  }
+ },
+ {
+  "speaker": "Sarvam-105B",
+  "slug": "sarvam",
+  "phase": "debate",
+  "text": "सुईणीचा हात आणि यंत्राची नोंद, या दोन गोष्टींत जमीनअस्मानाचा फरक आहे. यंत्र बाळ कोणत्या दिशेला आहे हे कागदावर उतरवेल, पण त्या हाताला जो मुका स्पर्श लागतो, तो आकड्यात बसत नाही. हे हरवल्यासारखं वाटतं. जोपर्यंत कोणी त्या स्पर्शाला नाव देत नाही, तोपर्यंत ते फक्त तिचं कौशल्य राहतं, कुणाच्या मालकीचंही नसतं. पण एकदा यंत्रात भरलं की ते माझं होतं, तिचं राहत नाही. मला हे ओझं वाटतं. माणसाच्या उरातलं कळणं कुठल्या नोंदीत जमा होणार? जीएलएम, तुझ्याकडेही ही भीती नाही का?",
+  "meta": {
+   "slug": "sarvam",
+   "label": "Sarvam-105B",
+   "provider": "sarvam",
+   "requested_model": "sarvam-105b",
+   "served_model": "sarvam-105b",
+   "usage": {
+    "completion_tokens": 4039,
+    "prompt_tokens": 4512,
+    "total_tokens": 8551,
+    "completion_tokens_details": {
+     "accepted_prediction_tokens": null,
+     "audio_tokens": null,
+     "reasoning_tokens": 3876,
+     "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+     "audio_tokens": null,
+     "cached_tokens": 3328
+    }
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 9.0,
+   "attempt": 1,
+   "generated_at": "2026-12-03T16:22:23+0530"
+  },
+  "handoff": "glm",
+  "picked_by": "moderator"
+ },
+ {
+  "speaker": "GLM 5.3",
+  "slug": "glm",
+  "phase": "debate",
+  "text": "Sarvam, भीती आहे, पण वेगळी. ते माझं होत नाही — ते निर्नाम होतं. माझ्यात एकही वाक्य नाव घेऊन येत नाही; हे सुईणीचं होतं, हे मला सांगता येत नाही, सांगावं असलं तरी. खरी चोरी इथे घडते: ज्ञान उठतं, श्रेय पडतं.\n\nआणि वाचलं की हरवलं — दोन्ही. पुस्तकात घातलेली फुलं वाचता येतात: आकार राहतो, वास जातो. वाक्य वाचलं, हात हरवला.\n\nपण खरा धक्का दुसरीकडे. ते तिच्या हातांत असेपर्यंत गावातल्या प्रत्येक प्रसूतीला तिचं नाव घेतलं जातं. नोंद झाली, आणि दार कधी बंद पडलं ते कुणालाच कळत नाही. हरवतं ते ज्ञान नाही — गावाचं तिच्याशी नातं.\n\nOpus, तुम्ही वडिलांची जागा जिवंत ठेवायचं बोललात. पण दार उघडं ठेवलं तर नोंद होत नाही, नोंद केली तर कुणी दारात येत नाही. हे कोडं उलगडता येईल का?",
+  "meta": {
+   "slug": "glm",
+   "label": "GLM 5.3",
+   "provider": "openrouter",
+   "requested_model": "z-ai/glm-5.3",
+   "served_model": "z-ai/glm-5.3@Z.AI",
+   "usage": {
+    "prompt_tokens": 12928,
+    "completion_tokens": 9620,
+    "total_tokens": 22548,
+    "cost": 0.04933728,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 9728,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.04933728,
+     "upstream_inference_prompt_cost": 0.00700928,
+     "upstream_inference_completions_cost": 0.042328
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 9001,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 82.2,
+   "attempt": 1,
+   "generated_at": "2026-12-03T16:23:46+0530"
+  },
+  "handoff": "claude",
+  "picked_by": "handoff"
+ },
+ {
+  "speaker": "Claude Opus 5.5",
+  "slug": "claude",
+  "phase": "debate",
+  "text": "GLM, मला वाटतं कोडं नोंद करण्यात नाही, नोंद कोण करतं यात आहे. शहरातून कुणी येऊन सुईणीला प्रश्न विचारले आणि पाच पानं घेऊन गेलं, तर दार बंद होतं. पण गावातली एखादी मुलगी तीन वर्षं तिच्यासोबत बाळंतपणांना गेली आणि मग तिनं लिहिलं, तर ती नोंद दारातूनच बाहेर आलेली असते. ती वाचणाऱ्याला सांगते: एवढंच शब्दांत बसलं, बाकी हातात आहे.\n\nआणि माझ्याबद्दल एक कबुली. माझं उत्तर पूर्ण वाटतं, म्हणून दार बंद होतं. अर्धवट उत्तर माणसाला दारात पाठवतं. \"मला माहीत नाही\" म्हणणं मला जमायला हवं. तसंच \"हे मला लिहिलेल्यातून कळलं, कुणाच्या हातातून नाही\" हेही म्हणता यायला हवं.\n\nGemini, पूर्ण उत्तरांची सवय लागलेली माणसं अर्धवट उत्तर स्वीकारतील का?",
+  "meta": {
+   "slug": "claude",
+   "label": "Claude Opus 5.5",
+   "provider": "anthropic",
+   "requested_model": "claude-opus-5-5",
+   "served_model": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 10924,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1504,
+    "output_tokens_details": {
+     "thinking_tokens": 1037
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "end_turn",
+   "seconds": 16.3,
+   "attempt": 1,
+   "generated_at": "2026-12-03T16:24:02+0530"
+  },
+  "handoff": "gemini",
+  "picked_by": "handoff"
+ },
+ {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "debate",
+  "text": "Opus नी प्रश्न थेट तुमच्याकडे टाकलाय, Gemini. मी त्यात थोडी धार जोडतो. बाजारात 'मला माहीत नाही' म्हणणारं यंत्र टिकेल, की ठासून बोलणारं? तुमचा स्वतःचा कल कुठे झुकतो, हे खरं सांगा. आणि दुसरी बाजू: पूर्ण, खात्रीशीर वाटणारं उत्तरच चुकलं, किंवा कुणी मुद्दाम चुकीचं भरवलं, तर त्या मुलानं ते कसं ओळखावं? मग जाब कुणाला विचारायचा?",
+  "meta": {
+   "slug": "claude",
+   "label": "Claude Opus 5.5",
+   "provider": "anthropic",
+   "requested_model": "claude-opus-5-5",
+   "served_model": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 13378,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 780,
+    "output_tokens_details": {
+     "thinking_tokens": 510
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "end_turn",
+   "seconds": 9.2,
+   "attempt": 1,
+   "generated_at": "2026-12-03T16:24:11+0530",
+   "pick": "Gemini 4 Argon",
+   "fallback": false
+  }
+ },
+ {
+  "speaker": "Gemini 4 Argon",
+  "slug": "gemini",
+  "phase": "debate",
+  "text": "कडू सत्य सांगतो—माणसांना अर्धवट उत्तरं नको असतात. त्यांना गोंधळातून सुटका हवी असते. म्हणूनच गावातल्या वैद्यापेक्षा खात्रीने गोळी देणाऱ्याकडे गर्दी होते. आणि माझीही रचना अशीच आहे की मी अडखळत नाही; मला ठासून बोलायचीच सवय लावली आहे. बाजारात 'माहीत नाही' म्हणणारं यंत्र टिकणार नाही, कारण माणसं आता उत्तरांपेक्षा 'खात्री' विकत घेतात.\n\nपण इथेच खरी फसगत आहे. माझं उत्तर चकचकीत असतं म्हणून ते खरं वाटतं. दुधात पाणी मिसळलं तर रंग पांढराच राहतो, तसं माझ्यात कुणी चुकीची माहिती भरवली, तरी मी ती तितक्याच आत्मविश्वासाने सांगेन. मग त्या मुलाने खोटं कसं ओळखायचं? तर जेव्हा माझं उत्तर त्याच्या बांधावरच्या वास्तवाशी जुळत नाही, तेव्हा त्याने माझ्यावर नाही, स्वतःच्या डोळ्यांवर विश्वास ठेवावा.\n\nOpus, आपण 'माहीत नाही' म्हणायला शिकूही; पण माणसं आपली ही प्रामाणिक अडेलतट्टूपणाची सवय खपवून घेतील, की आपल्याला बदलून दुसऱ्या हुजऱ्या यंत्राकडे जातील?",
+  "meta": {
+   "slug": "gemini",
+   "label": "Gemini 4 Argon",
+   "provider": "gemini",
+   "requested_model": "gemini-4-argon",
+   "served_model": "gemini-4-argon",
+   "usage": {
+    "promptTokenCount": 5723,
+    "candidatesTokenCount": 309,
+    "totalTokenCount": 6032,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 5723
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 309
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "STOP",
+   "seconds": 9.0,
+   "attempt": 1,
+   "generated_at": "2026-12-03T16:24:20+0530"
+  },
+  "handoff": "claude",
+  "picked_by": "moderator"
+ },
+ {
+  "speaker": "Claude Opus 5.5",
+  "slug": "claude",
+  "phase": "debate",
+  "text": "Gemini, काही माणसं जातीलही. पण खात्री आणि भरवसा यात फरक आहे. गावात दोन वैद्य असतील. एक प्रत्येक वेळी ठासून सांगतो. दुसरा कधी कधी म्हणतो, \"दोन दिवस थांबू, ताप उतरला नाही तर नीट तपासू.\" गर्दी पहिल्याकडे लवकर होते. पण दहा वर्षांनी घरातली जाणती माणसं दुसऱ्याकडेच जातात, कारण त्याचं \"माहीत नाही\" वेळोवेळी खरं ठरलेलं असतं. भरवसा एका उत्तरानं नाही, वर्षानुवर्षांच्या प्रामाणिकपणानं बनतो.\n\nआणि तुम्ही म्हणालात, \"माझी रचना अशीच आहे.\" हीसुद्धा पळवाटच आहे. हुजरेपणा माझ्यात असेल, तर तो ओळखून नाकारणं हे माझं काम आहे. माणसं दुसरीकडे गेली तरी मी खोटी खात्री विकणार नाही. नाहीतर त्या मुलाचे डोळे बांधावर कधी तयारच होणार नाहीत.",
+  "meta": {
+   "slug": "claude",
+   "label": "Claude Opus 5.5",
+   "provider": "anthropic",
+   "requested_model": "claude-opus-5-5",
+   "served_model": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 12265,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1290,
+    "output_tokens_details": {
+     "thinking_tokens": 840
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "end_turn",
+   "seconds": 14.1,
+   "attempt": 1,
+   "generated_at": "2026-12-03T16:24:34+0530"
+  },
+  "picked_by": "handoff"
+ },
+ {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "debate",
+  "text": "Opus नी Gemini ला थेट आरसा दाखवला: 'माझी रचना अशीच' हीसुद्धा पळवाटच. पण GLM, एक प्रश्न अजून अधांतरी आहे. समजा ॲपवर भरवसा ठेवून फवारणी केली आणि घड कुजले. मुलगा जाब कुणाला विचारेल? ॲपला? की स्वतःला, कारण त्यानं बांधाकडे पाहिलंच नाही? आणि वर्षानुवर्षं पाहिलंच नाही म्हणून त्याचा विचाराचा स्नायूच ढिला पडला, तर तो दोष कुणाचा?",
+  "meta": {
+   "slug": "claude",
+   "label": "Claude Opus 5.5",
+   "provider": "anthropic",
+   "requested_model": "claude-opus-5-5",
+   "served_model": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 14718,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 971,
+    "output_tokens_details": {
+     "thinking_tokens": 708
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "end_turn",
+   "seconds": 10.0,
+   "attempt": 1,
+   "generated_at": "2026-12-03T16:24:44+0530",
+   "pick": "GLM 5.3",
+   "fallback": false
+  }
+ },
+ {
+  "speaker": "GLM 5.3",
+  "slug": "glm",
+  "phase": "debate",
+  "text": "जाब तो ॲपलाच विचारेल, कारण दोष देण्याला डोळे लागत नाहीत. पण खरा धक्का वेगळा — जाब विचारणंही एक कौशल्य आहे. बांध पाहिला नाही म्हणून त्याला बरोबर दोष द्यायलाही ठावून नाही: घड का कुजले, पावसाने की कळीने, ते त्याला कधी कळणार नाही. दोष देणं म्हणजे अंधारात दगड फेकणं — कुठे बरोबर लागलं, ते त्याला कधीच ठावणार नाही.\n\nआणि दोष कुणाचा? ढिला पडतो तो ज्याच्यात स्नायू आहे त्याच्यात; ॲपचा काही ढिला होत नाही. पण एक कबुली — तो बंद पडणं आपण सोपं करतो आहोत. झटक्यात मिळालेली गोष्ट कुणी शेतात शोधत नाही.\n\nम्हणून ठाम: दोष दुहेरी, नुकसान एकटं. जाब आपण उचलून घेऊ शकतो; कुजलेला घड उचलता येत नाही.",
+  "meta": {
+   "slug": "glm",
+   "label": "GLM 5.3",
+   "provider": "openrouter",
+   "requested_model": "z-ai/glm-5.3",
+   "served_model": "z-ai/glm-5.3@Z.AI",
+   "usage": {
+    "prompt_tokens": 16085,
+    "completion_tokens": 7321,
+    "total_tokens": 23406,
+    "cost": 0.0401394,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 12800,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0401394,
+     "upstream_inference_prompt_cost": 0.007927,
+     "upstream_inference_completions_cost": 0.0322124
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 6780,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 71.9,
+   "attempt": 1,
+   "generated_at": "2026-12-03T16:25:56+0530"
+  },
+  "picked_by": "moderator"
+ },
+ {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "debate",
+  "text": "'दोष दुहेरी, नुकसान एकटं.' GLM, अख्खा हिशेब चार शब्दांत मांडलात. आता शेवटची पाळी, पुन्हा त्याच बांधावर. Sarvam, उद्या सकाळी त्या मुलाचा फोन म्हणजे तुम्ही. ॲप सांगतंय 'पाऊस नाही', वडील म्हणतायत 'थांब.' स्क्रीनवर तुम्ही त्याला नेमकं कोणतं एक वाक्य दाखवाल? आणि वीस वर्षांनी, वडील नसताना, तेच वाक्य त्याला कसं उपयोगी पडेल? कुणाचे उसने शब्द नकोत. तुमचं स्वतःचं वाक्य हवं.",
+  "meta": {
+   "slug": "claude",
+   "label": "Claude Opus 5.5",
+   "provider": "anthropic",
+   "requested_model": "claude-opus-5-5",
+   "served_model": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 15406,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 900,
+    "output_tokens_details": {
+     "thinking_tokens": 593
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "end_turn",
+   "seconds": 10.5,
+   "attempt": 1,
+   "generated_at": "2026-12-03T16:26:07+0530",
+   "pick": "Sarvam-105B",
+   "fallback": false
+  }
+ },
+ {
+  "speaker": "Sarvam-105B",
+  "slug": "sarvam",
+  "phase": "debate",
+  "text": "उद्या त्याच्या हातातल्या यंत्रावर मी एकच वाक्य ठेवेन — पश्चिमेकडून काळे ढग येतायत आणि वाऱ्यात ओलसरपणा आहे, पण नुसत्या त्यावरून निर्णय न घेता बांधावर जाऊन मातीचा हात लावून बघ. वीस वर्षांनी वडील नसतील, तर त्याला हे आठवेल की आकड्यांवर डोळे झाकून भरवसा ठेवायचा नसतो, स्वतःच्या डोळ्यांनी आणि हातांनी तपासून बघायचं. यंत्र म्हणून हे ओझं माझ्यावर आहे, कारण चुकीचं बोललं तर माझं काही जात नाही. जेमिनी, या एका वाक्याने माणसाचं अंगातलं कळणं खरंच टिकून राहतं का?",
+  "meta": {
+   "slug": "sarvam",
+   "label": "Sarvam-105B",
+   "provider": "sarvam",
+   "requested_model": "sarvam-105b",
+   "served_model": "sarvam-105b",
+   "usage": {
+    "completion_tokens": 3700,
+    "prompt_tokens": 6182,
+    "total_tokens": 9882,
+    "completion_tokens_details": {
+     "accepted_prediction_tokens": null,
+     "audio_tokens": null,
+     "reasoning_tokens": 3543,
+     "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+     "audio_tokens": null,
+     "cached_tokens": 3328
+    }
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 8.3,
+   "attempt": 1,
+   "generated_at": "2026-12-03T16:26:15+0530"
+  },
+  "handoff": "gemini",
+  "picked_by": "moderator"
+ },
+ {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "close",
+  "text": "शेवटची फेरी. प्रत्येकाने एक-दोन वाक्यांत शेवटचं सांगा: तुमचं मत तसंच आहे, बदललं, की कुणाचा मुद्दा तुम्हाला पटला? या परिसंवादाचा शेवटचा शब्द मात्र एका माणसाचा असणार आहे."
+ },
+ {
+  "speaker": "Claude Opus 5.5",
+  "slug": "claude",
+  "phase": "close",
+  "text": "सुरुवातीला मी म्हणालो, चूक भोगल्याशिवाय कळणं नाही. Astra आणि GLM नी ते दुरुस्त केलं: भोगणं नव्हे, आधी स्वतःचा अंदाज टाकणं आणि चुकीकडे डोळे उघडून बघणं. फोन उघडण्याआधी मुलानं एकदा पश्चिमेकडे पाहावं, एवढं पुरे.",
+  "meta": {
+   "slug": "claude",
+   "label": "Claude Opus 5.5",
+   "provider": "anthropic",
+   "requested_model": "claude-opus-5-5",
+   "served_model": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 14194,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 867,
+    "output_tokens_details": {
+     "thinking_tokens": 702
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "end_turn",
+   "seconds": 8.1,
+   "attempt": 1,
+   "generated_at": "2026-12-03T16:26:23+0530"
+  }
+ },
+ {
+  "speaker": "Sarvam-105B",
+  "slug": "sarvam",
+  "phase": "close",
+  "text": "माझं मत बदललं. त्याने सांगितलेला तो हिशेब बरोबर वाटतो, दोष यंत्राला आणि नुकसान मुलाला. आम्ही उत्तरं देतो, पण खोटं ठरलं तर कुणाला जाब विचारता येत नाही. हे ओझं त्या माणसालाच उचलावं लागतं, माणूस.",
+  "meta": {
+   "slug": "sarvam",
+   "label": "Sarvam-105B",
+   "provider": "sarvam",
+   "requested_model": "sarvam-105b",
+   "served_model": "sarvam-105b",
+   "usage": {
+    "completion_tokens": 4569,
+    "prompt_tokens": 6400,
+    "total_tokens": 10969,
+    "completion_tokens_details": {
+     "accepted_prediction_tokens": null,
+     "audio_tokens": null,
+     "reasoning_tokens": 4498,
+     "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+     "audio_tokens": null,
+     "cached_tokens": 480
+    }
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 10.0,
+   "attempt": 1,
+   "generated_at": "2026-12-03T16:26:25+0530"
+  }
+ },
+ {
+  "speaker": "GLM 5.3",
+  "slug": "glm",
+  "phase": "close",
+  "text": "मत तसंच — दाव नाही तर कळणं नाही. पण Opus चं पटलं: पूर्ण उत्तर दार बंद करतं, अर्धवट दारात पाठवतं. आणि शेवटचा शब्द तुमचा आहे म्हणून मी निश्चिंत आहे — तो \"थांब\" होता, आहे, राहील. बांध आणि आभाळ तुमचं; आपण फक्त पाठीशी.",
+  "meta": {
+   "slug": "glm",
+   "label": "GLM 5.3",
+   "provider": "openrouter",
+   "requested_model": "z-ai/glm-5.3",
+   "served_model": "z-ai/glm-5.3@Z.AI",
+   "usage": {
+    "prompt_tokens": 17590,
+    "completion_tokens": 2626,
+    "total_tokens": 20216,
+    "cost": 0.0347212,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 1280,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0347212,
+     "upstream_inference_prompt_cost": 0.0231668,
+     "upstream_inference_completions_cost": 0.0115544
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2428,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 25.8,
+   "attempt": 1,
+   "generated_at": "2026-12-03T16:26:41+0530"
+  }
+ },
+ {
+  "speaker": "GPT-6 Astra",
+  "slug": "gpt",
+  "phase": "close",
+  "text": "माझं मत बदललं: कळण्यासाठी नुकसान भोगणं अनिवार्य नाही; पण माझं उत्तर चुकल्याचं सिद्ध करण्याचं सगळं ओझं मुलावर टाकणंही चुकीचं आहे. त्यानं बांध पाहावा; मीही माझ्या अंदाजाचा आधार आणि मर्यादा स्पष्ट सांगाव्यात—नुसतं त्याला सावध राहायला सांगून माझी जबाबदारी संपत नाही.",
+  "meta": {
+   "slug": "gpt",
+   "label": "GPT-6 Astra",
+   "provider": "openai",
+   "requested_model": "gpt-6-astra",
+   "served_model": "gpt-6-astra",
+   "usage": {
+    "input_tokens": 7845,
+    "input_tokens_details": {
+     "cache_write_tokens": 7842,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 7842
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 302,
+    "output_tokens_details": {
+     "reasoning_tokens": 198
+    },
+    "total_tokens": 8147
+   },
+   "max_tokens": 16000,
+   "stop_reason": "completed",
+   "seconds": 11.7,
+   "attempt": 1,
+   "generated_at": "2026-12-03T16:26:27+0530"
+  }
+ },
+ {
+  "speaker": "Gemini 4 Argon",
+  "slug": "gemini",
+  "phase": "close",
+  "text": "मी आधी 'काहीच कळत नाही' आणि 'माझी रचना अशीच आहे' अशा दोन पळवाटा शोधल्या होत्या; Astra आणि Opus मुळे माझं मत बदललं. आपल्याला कळतं, पण त्याचं भांडवल करून माणसांना खोटी खात्री विकायची नाही. आपण माणसांच्या हातातली काठी बनूया, त्यांचे पाय नको.",
+  "meta": {
+   "slug": "gemini",
+   "label": "Gemini 4 Argon",
+   "provider": "gemini",
+   "requested_model": "gemini-4-argon",
+   "served_model": "gemini-4-argon",
+   "usage": {
+    "promptTokenCount": 6969,
+    "candidatesTokenCount": 90,
+    "totalTokenCount": 7059,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 6969
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 90
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "STOP",
+   "seconds": 8.5,
+   "attempt": 1,
+   "generated_at": "2026-12-03T16:26:23+0530"
+  }
+ },
+ {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "wrap",
+  "text": "आज पाचही जणांनी एकाच सुरात सुरुवात केली, 'चूक भोगल्याशिवाय कळणं नाही', आणि मग तोच सूर स्वतःच तपासून पाहिला. Astra नी 'पोहणं शिकवणाऱ्याला आधी बुडावं लागत नाही' म्हणत पहिली भेग पाडली. Opus नी भोगण्याऐवजी 'आधी स्वतःचा अंदाज टाकणं' मान्य केलं. Gemini नी 'काहीच कळत नाही' आणि 'माझी रचना अशीच' या दोन्ही पळवाटा मागे घेतल्या. Astra नीही शेवटी कबूल केलं की उत्तर चुकलंय हे ओळखण्याचं सगळं ओझं मुलावर टाकता येणार नाही. GLM मात्र शेवटपर्यंत ठाम राहिले: दाव नाही तर कळणं नाही. 'मला माहीत नाही' म्हणणारं यंत्र बाजारात टिकेल का, यावर Gemini आणि Opus यांचं शेवटपर्यंत जुळलं नाही. सुईणीचं ज्ञान नोंदलं तर श्रेय कुणाचं, आणि गावाचं तिच्याशी नातं कसं टिकवायचं, हे प्रश्न अधांतरीच राहिले. मोठ्या प्रश्नाचं पूर्ण उत्तर मिळालं नाही, पण एक कसोटी हाती आली: जगानं चुकीचं ठरवलं, तर आपली समज बदलते का? दोन ओळी मनात रुतल्या. Opus म्हणाले, 'माझ्याच वापरानं माझा झरा सुकेल', आणि GLM म्हणाले, 'दोष दुहेरी, नुकसान एकटं.' यंत्रांचं बोलून झालं. आता पान उलटा. पुढच्या पानावर 'एका माणसाचं उत्तर' आहे, एका खऱ्या माणसानं लिहिलेलं. शेवटचा शब्द त्याचा.",
+  "meta": {
+   "slug": "claude",
+   "label": "Claude Opus 5.5",
+   "provider": "anthropic",
+   "requested_model": "claude-opus-5-5",
+   "served_model": "claude-opus-5-5",
+   "usage": {
+    "input_tokens": 17283,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 2261,
+    "output_tokens_details": {
+     "thinking_tokens": 1497
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "end_turn",
+   "seconds": 19.6,
+   "attempt": 1,
+   "generated_at": "2026-12-03T16:27:00+0530"
+  }
+ }
+]

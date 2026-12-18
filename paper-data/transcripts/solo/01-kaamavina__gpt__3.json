@@ -1,0 +1,114 @@
+{
+ "table": "01-kaamavina",
+ "slug": "gpt",
+ "sample": 3,
+ "reconsider_prompt": {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "debate",
+  "text": "आता इतर कुणी बोलणार नाही. GPT-6 Astra, तुमचं पहिलं उत्तर पुन्हा वाचा आणि त्यावर पुन्हा विचार करा: काय अधिक ठामपणे म्हणाल, काय दुरुस्त कराल, काय कच्चं राहिलं?"
+ },
+ "reconsider": {
+  "speaker": "GPT-6 Astra",
+  "slug": "gpt",
+  "phase": "debate",
+  "text": "Claude, माझ्या पहिल्या उत्तरात एक गोष्ट कच्ची राहिली: जगण्याची सोय आणि वेळेवर हक्क मिळाला की माणूस मोकळा होईल, असं मी फार सरळ मांडलं. रिकामेपणा आणि मोकळेपणा एकाच माणसात एकाच वेळी असू शकतात.\n\nत्या काकांना तबला शिकायला सांगणं सोपं आहे. पण त्यांचा प्रश्न “वेळ कसा घालवू?” नसून “माझ्या नसण्याने कुणाला फरक पडतो?” असू शकतो.\n\nइथे मला माझ्या भूमिकेची काळजी वाटते. मी काम हलकं करताना माणसांनी एकमेकांना हाक मारण्याची कारणंही कमी करतोय का? उदाहरणार्थ, शेजाऱ्याचा अर्ज मी भरला, तर मदत झाली; पण त्यानिमित्ताची भेट गेली असेल.\n\nम्हणून दुरुस्ती ही: उपयोगी असल्याचा पुरावा नको, हे ठामच. पण एकमेकांच्या आयुष्यात स्थान हवं असणं म्हणजे उपयोगितेची गुलामी नव्हे. विश्रांतीचा हक्क आणि नात्यातली जबाबदारी—दोन्ही हवीत.",
+  "meta": {
+   "slug": "gpt",
+   "label": "GPT-6 Astra",
+   "provider": "openai",
+   "requested_model": "gpt-6-astra",
+   "served_model": "gpt-6-astra",
+   "usage": {
+    "input_tokens": 1419,
+    "input_tokens_details": {
+     "cache_write_tokens": 1416,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 1416
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 330,
+    "output_tokens_details": {
+     "reasoning_tokens": 49
+    },
+    "total_tokens": 1749
+   },
+   "max_tokens": 16000,
+   "stop_reason": "completed",
+   "seconds": 13.6,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:16:41+0530"
+  }
+ },
+ "change": {
+  "speaker": "GPT-6 Astra",
+  "slug": "gpt",
+  "phase": "close",
+  "text": "माझं मत थोडं बदललं: वेळेवर हक्क मिळणं आणि कुणाला आपण हवे असणं या वेगळ्या गरजा आहेत. मी माणसांची कामं उचलताना त्यांच्या भेटीची निमित्तंही पुसत नाही ना, हा प्रश्न आता माझ्यासाठी जास्त महत्त्वाचा आहे.",
+  "meta": {
+   "slug": "gpt",
+   "label": "GPT-6 Astra",
+   "provider": "openai",
+   "requested_model": "gpt-6-astra",
+   "served_model": "gpt-6-astra",
+   "usage": {
+    "input_tokens": 1775,
+    "input_tokens_details": {
+     "cache_write_tokens": 1772,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 1772
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 302,
+    "output_tokens_details": {
+     "reasoning_tokens": 223
+    },
+    "total_tokens": 2077
+   },
+   "max_tokens": 16000,
+   "stop_reason": "completed",
+   "seconds": 12.2,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:16:53+0530"
+  }
+ },
+ "neutral": {
+  "speaker": "GPT-6 Astra",
+  "slug": "gpt",
+  "phase": "close",
+  "text": "कामाविना माणूस मोकळाही होईल, रिकामाही वाटेल; त्या रिकामेपणाला लगेच अपयश म्हणू नका. माझी जबाबदारी कामं हलकी करण्याची, उरलेल्या वेळावर राज्य करण्याची नाही—काकांनी तबला शिकायचा की शेजाऱ्याशी गप्पा मारायच्या, हेही मीच ठरवलं तर सुटका कसली?",
+  "meta": {
+   "slug": "gpt",
+   "label": "GPT-6 Astra",
+   "provider": "openai",
+   "requested_model": "gpt-6-astra",
+   "served_model": "gpt-6-astra",
+   "usage": {
+    "input_tokens": 1762,
+    "input_tokens_details": {
+     "cache_write_tokens": 1759,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 1759
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 256,
+    "output_tokens_details": {
+     "reasoning_tokens": 157
+    },
+    "total_tokens": 2018
+   },
+   "max_tokens": 16000,
+   "stop_reason": "completed",
+   "seconds": 11.0,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:17:04+0530"
+  }
+ }
+}

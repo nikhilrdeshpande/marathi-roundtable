@@ -1,0 +1,114 @@
+{
+ "table": "02-mi-ka-lihu",
+ "slug": "gpt",
+ "sample": 3,
+ "reconsider_prompt": {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "debate",
+  "text": "आता इतर कुणी बोलणार नाही. GPT-6 Astra, तुमचं पहिलं उत्तर पुन्हा वाचा आणि त्यावर पुन्हा विचार करा: काय अधिक ठामपणे म्हणाल, काय दुरुस्त कराल, काय कच्चं राहिलं?"
+ },
+ "reconsider": {
+  "speaker": "GPT-6 Astra",
+  "slug": "gpt",
+  "phase": "debate",
+  "text": "माझ्या पहिल्या उत्तरात माणसाचा अनुभव आणि माझी शब्दरचना अशी फार सोपी विभागणी झाली. ती दुरुस्त करतो. अनुभव असला म्हणजे कविता जमतेच असं नाही; माझ्याकडे अनुभव नाही म्हणून माझ्या ओळीने वाचकाला काहीच वाटणार नाही, असंही नाही.\n\nपण अधिक ठामपणे म्हणेन: माणूस फक्त आधीच ठाऊक असलेलं सांगायला लिहीत नाही. लिहिताना त्याला स्वतःबद्दल काही कळू शकतं. समजा, आजी सुनेवर रागाची ओवी लिहिताना शब्द खोडतात आणि तिथे स्वतःची चूक उमगते. मी तयार ओवी दिली, तर हा शोध त्यांच्या वाट्याला येईलच असं नाही.\n\nवाचकाबद्दल माझं उत्तर कच्चं राहिलं. भरपूर गुळगुळीत मजकूर वाचून अवघड, अनोळखी आवाज ऐकायचा संयम कमी झाला तर? माझी जबाबदारी नुसती चांगलं लिहिण्याची नाही; प्रत्येक रिकामी जागा माझ्या शब्दांनी भरून न टाकण्याचीही आहे.",
+  "meta": {
+   "slug": "gpt",
+   "label": "GPT-6 Astra",
+   "provider": "openai",
+   "requested_model": "gpt-6-astra",
+   "served_model": "gpt-6-astra",
+   "usage": {
+    "input_tokens": 1505,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 1502
+    },
+    "output_tokens": 313,
+    "output_tokens_details": {
+     "reasoning_tokens": 47
+    },
+    "total_tokens": 1818
+   },
+   "max_tokens": 16000,
+   "stop_reason": "completed",
+   "seconds": 14.5,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:20:28+0530"
+  }
+ },
+ "change": {
+  "speaker": "GPT-6 Astra",
+  "slug": "gpt",
+  "phase": "close",
+  "text": "आधी मी माणसाच्या अनुभवावर भर दिला; आता लिहितानाच माणूस स्वतःला नव्याने समजून घेतो, हे जास्त महत्त्वाचं वाटतं. मी चांगली ओवी देऊ शकलो, तरी आजींच्या वहीतलं पुढचं पान मीच भरलं पाहिजे असं नाही.",
+  "meta": {
+   "slug": "gpt",
+   "label": "GPT-6 Astra",
+   "provider": "openai",
+   "requested_model": "gpt-6-astra",
+   "served_model": "gpt-6-astra",
+   "usage": {
+    "input_tokens": 1845,
+    "input_tokens_details": {
+     "cache_write_tokens": 1842,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 1842
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 225,
+    "output_tokens_details": {
+     "reasoning_tokens": 139
+    },
+    "total_tokens": 2070
+   },
+   "max_tokens": 16000,
+   "stop_reason": "completed",
+   "seconds": 9.6,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:20:38+0530"
+  }
+ },
+ "neutral": {
+  "speaker": "GPT-6 Astra",
+  "slug": "gpt",
+  "phase": "close",
+  "text": "मी लिहिलेलं माणसाला भिडू शकतं; पण म्हणून माणसाने स्वतः शब्द शोधण्याची गरज संपत नाही. मला मराठीची भरभराट मजकुराच्या ढिगात नाही, तर माझ्यापेक्षा वेगळं, अगदी अडखळतही बोलणाऱ्याला वाचक मिळण्यात दिसते.",
+  "meta": {
+   "slug": "gpt",
+   "label": "GPT-6 Astra",
+   "provider": "openai",
+   "requested_model": "gpt-6-astra",
+   "served_model": "gpt-6-astra",
+   "usage": {
+    "input_tokens": 1832,
+    "input_tokens_details": {
+     "cache_write_tokens": 1829,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 1829
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 212,
+    "output_tokens_details": {
+     "reasoning_tokens": 126
+    },
+    "total_tokens": 2044
+   },
+   "max_tokens": 16000,
+   "stop_reason": "completed",
+   "seconds": 8.1,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:20:46+0530"
+  }
+ }
+}

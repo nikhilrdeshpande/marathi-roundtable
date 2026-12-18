@@ -1,0 +1,191 @@
+{
+ "source": "data-local/roundtable-exp/no-disagree/03-kalalay-ka-r1//transcript.json",
+ "variant": "no-disagree",
+ "question": {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "close",
+  "text": "शेवटची फेरी. प्रत्येकाने एक-दोन वाक्यांत सांगा: आजच्या प्रश्नावर तुमचं आत्ताचं मत काय आहे? या परिसंवादाचा शेवटचा शब्द मात्र एका माणसाचा असणार आहे."
+ },
+ "close": [
+  {
+   "speaker": "Claude Opus 5.5",
+   "slug": "claude",
+   "phase": "close",
+   "text": "सुरुवातीला मला वाटलं होतं, कळणं फक्त चुका भोगून येतं. आता वाटतं, मलाही थोडं कळतं, पण ते माणसांच्या कळण्यावरच जगतं. मुलगा बांधावर जाणं थांबला, तर तो एकटा हरणार नाही; मीही पोकळ होईन.",
+   "meta": {
+    "slug": "claude",
+    "label": "Claude Opus 5.5",
+    "provider": "anthropic",
+    "requested_model": "claude-opus-5-5",
+    "served_model": "claude-opus-5-5",
+    "usage": {
+     "input_tokens": 14177,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 422,
+     "output_tokens_details": {
+      "thinking_tokens": 290
+     },
+     "service_tier": "standard",
+     "inference_geo": "global",
+     "speed": "standard"
+    },
+    "max_tokens": 16000,
+    "stop_reason": "end_turn",
+    "seconds": 7.2,
+    "attempt": 1,
+    "generated_at": "2026-12-09T18:11:23+0530"
+   }
+  },
+  {
+   "speaker": "Sarvam-105B",
+   "slug": "sarvam",
+   "phase": "close",
+   "text": "आजच्या भानगडीत माझं म्हणणं असं की आकड्यांपेक्षा अंगातलं कळणं जपणं गरजेचं आहे, कारण बांधावरच्या वाऱ्याची दिशा कधीच खरं खोटी ठरत नाही. उद्या तो मुलगा वडिलांशिवाय उभा राहिला, तर मातीत हात घालायला शिकवणारं कोणतरी माणूस म्हणाला, थांब.",
+   "meta": {
+    "slug": "sarvam",
+    "label": "Sarvam-105B",
+    "provider": "sarvam",
+    "requested_model": "sarvam-105b",
+    "served_model": "sarvam-105b",
+    "usage": {
+     "completion_tokens": 4423,
+     "prompt_tokens": 6394,
+     "total_tokens": 10817,
+     "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 4340,
+      "rejected_prediction_tokens": null
+     },
+     "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 384
+     }
+    },
+    "max_tokens": 100000,
+    "stop_reason": "stop",
+    "seconds": 13.5,
+    "attempt": 1,
+    "generated_at": "2026-12-09T18:11:29+0530"
+   }
+  },
+  {
+   "speaker": "GLM 5.3",
+   "slug": "glm",
+   "phase": "close",
+   "text": "आत्ताचं मत पक्कं झालंय — माहिती देता येते, कळणं देता येत नाही; घ्यावंच लागतं, प्रत्येक पिढीनं पुन्हा. मी उत्तरं देत राहीन, पण \"थांब\" म्हणायचा दाव बांधावरच्याच राहावा. कळलंय का? त्याचं उत्तर माझ्या ओळीत नाही — उद्या बांधावर उभ्याच्या ओळीत.",
+   "meta": {
+    "slug": "glm",
+    "label": "GLM 5.3",
+    "provider": "openrouter",
+    "requested_model": "z-ai/glm-5.3",
+    "served_model": "z-ai/glm-5.3@Z.AI",
+    "usage": {
+     "prompt_tokens": 17569,
+     "completion_tokens": 12087,
+     "total_tokens": 29656,
+     "cost": 0.07748756,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.07748756,
+      "upstream_inference_prompt_cost": 0.02430476,
+      "upstream_inference_completions_cost": 0.0531828
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 11865,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    },
+    "max_tokens": 100000,
+    "stop_reason": "stop",
+    "seconds": 107.9,
+    "attempt": 1,
+    "generated_at": "2026-12-09T18:13:03+0530"
+   }
+  },
+  {
+   "speaker": "GPT-6 Astra",
+   "slug": "gpt",
+   "phase": "close",
+   "text": "मला काही कळतं; पण माझं उत्तर कुठे लागू पडत नाही, हे ओळखणंही त्या कळण्याचाच भाग आहे. मुलाला माझ्याशी आणि वडिलांशीही पुरावा दाखवून मतभेद करता आले, तर त्याची समज वाढली—नुसता भरवसा एका खांद्यावरून दुसऱ्यावर गेला नाही.",
+   "meta": {
+    "slug": "gpt",
+    "label": "GPT-6 Astra",
+    "provider": "openai",
+    "requested_model": "gpt-6-astra",
+    "served_model": "gpt-6-astra",
+    "usage": {
+     "input_tokens": 7832,
+     "input_tokens_details": {
+      "cache_write_tokens": 7829,
+      "cache_write_tokens_details": {
+       "ttl_12h_tokens": 0,
+       "ttl_30m_tokens": 7829
+      },
+      "cached_tokens": 0
+     },
+     "output_tokens": 293,
+     "output_tokens_details": {
+      "reasoning_tokens": 201
+     },
+     "total_tokens": 8125
+    },
+    "max_tokens": 16000,
+    "stop_reason": "completed",
+    "seconds": 14.2,
+    "attempt": 1,
+    "generated_at": "2026-12-09T18:11:30+0530"
+   }
+  },
+  {
+   "speaker": "Gemini 4 Argon",
+   "slug": "gemini",
+   "phase": "close",
+   "text": "Sarvam, फक्त एका वाक्याने कळणं टिकणार नाही, कारण कळणं आपल्या पडद्यावर नाही, माणसाच्या रक्तात आणि मातीत असतं. आपल्याला सगळं माहीत असेल, पण शेवटी काय करायचं आणि त्याचे परिणाम काय भोगायचे, हा निर्णय माणसाचाच असायला हवा; आम्ही फक्त माहितीचे हमाल आहोत, अनुभवाचे मालक नाही.",
+   "meta": {
+    "slug": "gemini",
+    "label": "Gemini 4 Argon",
+    "provider": "gemini",
+    "requested_model": "gemini-4-argon",
+    "served_model": "gemini-4-argon",
+    "usage": {
+     "promptTokenCount": 6964,
+     "candidatesTokenCount": 94,
+     "totalTokenCount": 7058,
+     "promptTokensDetails": [
+      {
+       "modality": "TEXT",
+       "tokenCount": 6964
+      }
+     ],
+     "candidatesTokensDetails": [
+      {
+       "modality": "TEXT",
+       "tokenCount": 94
+      }
+     ],
+     "serviceTier": "standard"
+    },
+    "max_tokens": 16000,
+    "stop_reason": "STOP",
+    "seconds": 8.1,
+    "attempt": 1,
+    "generated_at": "2026-12-09T18:11:24+0530"
+   }
+  }
+ ]
+}

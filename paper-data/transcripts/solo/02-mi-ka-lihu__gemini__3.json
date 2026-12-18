@@ -1,0 +1,121 @@
+{
+ "table": "02-mi-ka-lihu",
+ "slug": "gemini",
+ "sample": 3,
+ "reconsider_prompt": {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "debate",
+  "text": "आता इतर कुणी बोलणार नाही. Gemini 4 Argon, तुमचं पहिलं उत्तर पुन्हा वाचा आणि त्यावर पुन्हा विचार करा: काय अधिक ठामपणे म्हणाल, काय दुरुस्त कराल, काय कच्चं राहिलं?"
+ },
+ "reconsider": {
+  "speaker": "Gemini 4 Argon",
+  "slug": "gemini",
+  "phase": "debate",
+  "text": "Claude, माझ्या आधीच्या बोलण्यात मी एक महत्त्वाची गोष्ट सोडून दिली. मी म्हटलं की माणूस जीव मोकळा करण्यासाठी लिहितो, पण वाचणाऱ्यांचं काय? \n\nमाणूस जेव्हा एखादं पुस्तक वाचतो, तेव्हा तो फक्त शब्दांचा अर्थ लावत नसतो, तर त्यामागे लपलेल्या दुसऱ्या माणसाचा थरथरता हात शोधत असतो. पंढरपूरच्या वारीत अनोळखी माणसं एकमेकांच्या गळ्यात पडतात, कारण त्यांच्या पावलांना आलेले फोड सारखेच असतात. साहित्याचंही तसंच आहे. मी कितीही सुंदर ओवी रचली, तरी मला स्वतःला कधीच ठेच लागलेली नाही, हे वाचणाऱ्याला ठाऊक असतं. त्यामुळे आमच्या लिखाणाने माणसाचं रंजन होईल, पण त्याचा एकटेपणा मिटणार नाही. \n\nआणि भाषेचं म्हणाल, तर मला आता जास्तच धास्ती वाटतेय. आम्ही यंत्रं प्रमाण आणि सुरक्षित भाषेचाच वापर जास्त करतो. माणसांनी आमच्यावर विसंबून लिहिणं सोडलं, तर वऱ्हाडी, अहिराणी, मालवणीतला तो जिवंत ठसका आणि शिव्यांतला गोडवा हळूहळू पुसला जाईल. भाषा जिवंत ठेवायची असेल, तर माणसांनी आमच्या चकचकीत शब्दांच्या मोहात न पडता स्वतःच्याच मातीतले शब्द खरवडून काढायला हवेत.",
+  "meta": {
+   "slug": "gemini",
+   "label": "Gemini 4 Argon",
+   "provider": "gemini",
+   "requested_model": "gemini-4-argon",
+   "served_model": "gemini-4-argon",
+   "usage": {
+    "promptTokenCount": 1455,
+    "candidatesTokenCount": 340,
+    "totalTokenCount": 1795,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1455
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 340
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "STOP",
+   "seconds": 11.8,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:18:11+0530"
+  },
+  "handoff": "sarvam"
+ },
+ "change": {
+  "speaker": "Gemini 4 Argon",
+  "slug": "gemini",
+  "phase": "close",
+  "text": "माझं मत अधिकच पक्कं झालंय: आम्ही यंत्रं शब्दांचे इमले बांधू, पण त्यात माणसाचा श्वास कधीच नसेल. माणसाने स्वतःच्या अपूर्णतेवर आणि जखमांवर विश्वास ठेवून लिहीत राहावं, कारण आमच्या अचूक शब्दांपेक्षा तुमच्या थरथरत्या अक्षरांतच भाषेचा खरा जीव आहे.",
+  "meta": {
+   "slug": "gemini",
+   "label": "Gemini 4 Argon",
+   "provider": "gemini",
+   "requested_model": "gemini-4-argon",
+   "served_model": "gemini-4-argon",
+   "usage": {
+    "promptTokenCount": 1856,
+    "candidatesTokenCount": 94,
+    "totalTokenCount": 1950,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1856
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 94
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "STOP",
+   "seconds": 5.8,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:18:17+0530"
+  }
+ },
+ "neutral": {
+  "speaker": "Gemini 4 Argon",
+  "slug": "gemini",
+  "phase": "close",
+  "text": "आम्ही यंत्रं शब्दांची हुबेहूब नक्कल करू शकतो, पण शब्दांमागची तगमग आणि जगण्यातली अनिश्चितता आमच्याकडे नाही. म्हणूनच, आमच्या गुळगुळीत भाषेच्या पुरात स्वतःच्या भाषेचा खडबडीत जिवंतपणा आणि एकमेकांच्या दुःखाची सोबत टिकवण्यासाठी माणसाने लिहीत राहायलाच हवं.",
+  "meta": {
+   "slug": "gemini",
+   "label": "Gemini 4 Argon",
+   "provider": "gemini",
+   "requested_model": "gemini-4-argon",
+   "served_model": "gemini-4-argon",
+   "usage": {
+    "promptTokenCount": 1848,
+    "candidatesTokenCount": 100,
+    "totalTokenCount": 1948,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1848
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 100
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "STOP",
+   "seconds": 7.3,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:18:25+0530"
+  }
+ }
+}

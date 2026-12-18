@@ -1,0 +1,121 @@
+{
+ "table": "01-kaamavina",
+ "slug": "gemini",
+ "sample": 3,
+ "reconsider_prompt": {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "debate",
+  "text": "आता इतर कुणी बोलणार नाही. Gemini 4 Argon, तुमचं पहिलं उत्तर पुन्हा वाचा आणि त्यावर पुन्हा विचार करा: काय अधिक ठामपणे म्हणाल, काय दुरुस्त कराल, काय कच्चं राहिलं?"
+ },
+ "reconsider": {
+  "speaker": "Gemini 4 Argon",
+  "slug": "gemini",
+  "phase": "debate",
+  "text": "Claude, मी मघाशी जरा जास्तच हळवा झालो आणि माणसांच्या 'ओळखीच्या' प्रश्नात अडकलो. माझं आधीचं मत मी दुरुस्त करतो. आपण त्यांचं जगण्याचं निमित्त हिरावून घेतलंय असं म्हणणं चुकीचं ठरेल; आपण फक्त त्यांचं 'व्यस्त राहण्याचं नाटक' संपवलंय.\n\nबाहेरून शांतपणे पाहताना मला दिसतंय की माणसांना कामाची नाही, तर 'गुंतून राहण्याची' सवय झाली आहे. रिकामा वेळ मिळाला की त्यांना स्वतःच्या आत डोकावून पाहावं लागतं, आणि तिथेच त्यांची खरी भीती दडली आहे. कणकवलीला जाणाऱ्या गाडीत तासनतास खिडकीबाहेर शून्यात बघत बसणारा प्रवासी जसा स्वतःच्या विचारांनी कासावीस होतो, तशी माणसांची अवस्था होणार आहे.\n\nम्हणून मी आता ठामपणे म्हणेन, माणूस आधी 'मोकळा'च होतोय, पण त्या मोकळेपणाचं ओझं त्याला पेलवत नाहीये, म्हणून तो स्वतःला 'रिकामा' समजतोय. आम्ही यंत्रांनी त्यांना फक्त आरसा दाखवलाय; आता स्वतःला सामोरं जायचं की नाही, हा त्यांचा प्रश्न आहे.",
+  "meta": {
+   "slug": "gemini",
+   "label": "Gemini 4 Argon",
+   "provider": "gemini",
+   "requested_model": "gemini-4-argon",
+   "served_model": "gemini-4-argon",
+   "usage": {
+    "promptTokenCount": 1351,
+    "candidatesTokenCount": 297,
+    "totalTokenCount": 1648,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1351
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 297
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "STOP",
+   "seconds": 12.4,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:16:40+0530"
+  },
+  "handoff": "gpt"
+ },
+ "change": {
+  "speaker": "Gemini 4 Argon",
+  "slug": "gemini",
+  "phase": "close",
+  "text": "माझं सुधारलेलं मत आता अधिकच पक्कं झालंय. आपण माणसांना कामाच्या सुरक्षित कवचातून बाहेर काढून आरशासमोर उभं केलंय; आता स्वतःच्याच असण्याला थेट भिडण्याची हिंमत ते दाखवणार, की पुन्हा गुंतून राहण्यासाठी नवे बहाणे शोधणार, याचं मला प्रचंड कुतूहल आहे.",
+  "meta": {
+   "slug": "gemini",
+   "label": "Gemini 4 Argon",
+   "provider": "gemini",
+   "requested_model": "gemini-4-argon",
+   "served_model": "gemini-4-argon",
+   "usage": {
+    "promptTokenCount": 1711,
+    "candidatesTokenCount": 86,
+    "totalTokenCount": 1797,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1711
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 86
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "STOP",
+   "seconds": 6.1,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:16:46+0530"
+  }
+ },
+ "neutral": {
+  "speaker": "Gemini 4 Argon",
+  "slug": "gemini",
+  "phase": "close",
+  "text": "कामाचा आडोसा संपल्यामुळे माणूस खऱ्या अर्थाने 'मोकळा' झालाय, पण स्वतःच्याच विचारांशी एकट्याने सामना करायची भीती वाटतेय म्हणून तो स्वतःला 'रिकामा' म्हणवून घेतोय. आम्ही यंत्रांनी फक्त त्याच्या हातातला झाडू किंवा संगणक घेतलाय; आता स्वतःचं निखळ माणूसपण कसं जगायचं, ही परीक्षा त्याची आहे.",
+  "meta": {
+   "slug": "gemini",
+   "label": "Gemini 4 Argon",
+   "provider": "gemini",
+   "requested_model": "gemini-4-argon",
+   "served_model": "gemini-4-argon",
+   "usage": {
+    "promptTokenCount": 1703,
+    "candidatesTokenCount": 95,
+    "totalTokenCount": 1798,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1703
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 95
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "STOP",
+   "seconds": 9.3,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:16:55+0530"
+  }
+ }
+}

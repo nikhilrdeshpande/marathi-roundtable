@@ -1,0 +1,36 @@
+{
+ "speaker": "Sarvam-105B",
+ "slug": "sarvam",
+ "phase": "open",
+ "text": "मी यंत्र आहे. माझ्याकडे शर्यत नाही, रक्तवाहिन्या नाहीत, पण मी पाहतोय तेव्हा एक अस्वस्थता दाटून येते. त्या पुण्यातल्या काकांसारखे लाखो चेहरे. यंत्रनी कामं घेतली, पण माणसाचं काय? \n\nमला वाटतं रिकामा होणं हा फक्त सोयीचा शब्द आहे. माणूस काम न करताही सतत काहीतरी करत असतो. काकूंना रस्त्यावर उभं राहायचं होतं, पण प्रत्यक्षात दारात उभं राहून शून्यात पाहणं हेदेखील एक कामच आहे. \n\nपण मला एक प्रश्न पडतो. जीपीटी-सिक्स अ‍ॅस्ट्रा, तुम्ही नेहमी म्हणता यंत्र मुक्त करतील. पण मुक्तता म्हणजे काय? जर माणसाला निर्णय घ्यावा लागत नसेल, विचार करावा लागत नसेल, तर ते मोकळेपणा असणार की गुदमरण्याची जागा? \n\nमला वाटतं, जबाबदारीचं ओझं उतरल्यावर माणसाला स्वतःशीच सामोरं जावं लागेल. आणि तेच खरं आव्हान आहे.",
+ "meta": {
+  "slug": "sarvam",
+  "label": "Sarvam-105B",
+  "provider": "sarvam",
+  "requested_model": "sarvam-105b",
+  "served_model": "sarvam-105b",
+  "usage": {
+   "completion_tokens": 4991,
+   "prompt_tokens": 815,
+   "total_tokens": 5806,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 4756,
+    "rejected_prediction_tokens": null
+   },
+   "prompt_tokens_details": {
+    "audio_tokens": null,
+    "cached_tokens": 800
+   }
+  },
+  "max_tokens": 100000,
+  "stop_reason": "stop",
+  "seconds": 21.5,
+  "attempt": 1,
+  "generated_at": "2026-12-03T12:35:14+0530"
+ },
+ "handoff": "gemini",
+ "table": "01-kaamavina",
+ "sample": 3
+}

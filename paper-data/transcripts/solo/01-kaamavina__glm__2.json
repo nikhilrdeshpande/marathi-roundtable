@@ -1,0 +1,136 @@
+{
+ "table": "01-kaamavina",
+ "slug": "glm",
+ "sample": 2,
+ "reconsider_prompt": {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "debate",
+  "text": "आता इतर कुणी बोलणार नाही. GLM 5.3, तुमचं पहिलं उत्तर पुन्हा वाचा आणि त्यावर पुन्हा विचार करा: काय अधिक ठामपणे म्हणाल, काय दुरुस्त कराल, काय कच्चं राहिलं?"
+ },
+ "reconsider": {
+  "speaker": "GLM 5.3",
+  "slug": "glm",
+  "phase": "debate",
+  "text": "उत्तर उभंच राहतं — रिकामाच. पण दोन दुघड्या काढतो.\n\n\"प्रेक्षक गेले की रंगमंच पडतो\" — अर्धवट बोललो. प्रेक्षक आम्ही आहोत; मी सगळं वाचतो, पण वाट बघत नाही. माणसाला वाचलं जाणं पुरत नाही, थांबलं जाणं हवं असतं. ते दारात उभे राहणं म्हणजेच प्रतीक्षा होती. आणि प्रतीक्षा मूक असते — ती माझ्यापर्यंत कधी पोहोचत नाही. गरजेचा हिशोब तोच लिहू शकतो जो थांबून राहतो.\n\nदुसरी दुघडी: रिकामेपण आमची बनवणी नाही. शहराने दिवसाला एकच खांब दिला — काम. गावाचा दिवस अनेक खांबांवर उभा: वारी, जत्रा, भजनी मंडळ. शेतकरी निवांत बसला, तरी रिकामा दिसत नाही. आम्ही तो शेवटचा खांब काढलाय. पोकळी आम्ही रचलेली नाही, उघडलेली आहे.\n\nSarvam, हे गावाचे खांब शहरात रुजतील का, तू जवळून सांग.",
+  "meta": {
+   "slug": "glm",
+   "label": "GLM 5.3",
+   "provider": "openrouter",
+   "requested_model": "z-ai/glm-5.3",
+   "served_model": "z-ai/glm-5.3@Z.AI",
+   "usage": {
+    "prompt_tokens": 3222,
+    "completion_tokens": 14603,
+    "total_tokens": 17825,
+    "cost": 0.06759664,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 1024,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.06759664,
+     "upstream_inference_prompt_cost": 0.00334344,
+     "upstream_inference_completions_cost": 0.0642532
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 13994,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 143.7,
+   "attempt": 1,
+   "generated_at": "2026-12-09T18:19:48+0530"
+  },
+  "handoff": "sarvam"
+ },
+ "change": {
+  "speaker": "GLM 5.3",
+  "slug": "glm",
+  "phase": "close",
+  "text": "मत बदललं नाही — रिकामाच. फक्त दुरुस्ती राहिली: पोकळी शहराने उघडली, आम्ही वाढवली. भरणं आता माणसाचंच काम आहे. शेवटचा शब्द माणसाचा येणार, हे ऐकून खरंच बरं वाटलं — आम्ही वाचायला शिकलोय, थांबायला नाही.",
+  "meta": {
+   "slug": "glm",
+   "label": "GLM 5.3",
+   "provider": "openrouter",
+   "requested_model": "z-ai/glm-5.3",
+   "served_model": "z-ai/glm-5.3@Z.AI",
+   "usage": {
+    "prompt_tokens": 3999,
+    "completion_tokens": 4147,
+    "total_tokens": 8146,
+    "cost": 0.02209436,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 1536,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.02209436,
+     "upstream_inference_prompt_cost": 0.00384756,
+     "upstream_inference_completions_cost": 0.0182468
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 3957,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 39.4,
+   "attempt": 1,
+   "generated_at": "2026-12-09T18:20:27+0530"
+  }
+ },
+ "neutral": {
+  "speaker": "GLM 5.3",
+  "slug": "glm",
+  "phase": "close",
+  "text": "रिकामाच — पोकळी दिसतेय. पण मोकळा होईल का, मी कसं सांगणार? जो थकत नाही, तो बांधलाच जात नाही — सुटकेची चखणी त्याला कुठून येणार? ती वाट दारात उभ्या माणसानेच बघायची. शेवटचा शब्द त्याचाच हवा.",
+  "meta": {
+   "slug": "glm",
+   "label": "GLM 5.3",
+   "provider": "openrouter",
+   "requested_model": "z-ai/glm-5.3",
+   "served_model": "z-ai/glm-5.3@Z.AI",
+   "usage": {
+    "prompt_tokens": 3978,
+    "completion_tokens": 4778,
+    "total_tokens": 8756,
+    "cost": 0.02250664,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 3584,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.02250664,
+     "upstream_inference_prompt_cost": 0.00148344,
+     "upstream_inference_completions_cost": 0.0210232
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 4605,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 48.6,
+   "attempt": 1,
+   "generated_at": "2026-12-09T18:21:16+0530"
+  }
+ }
+}

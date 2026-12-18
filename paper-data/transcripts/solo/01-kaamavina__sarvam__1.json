@@ -1,0 +1,114 @@
+{
+ "table": "01-kaamavina",
+ "slug": "sarvam",
+ "sample": 1,
+ "reconsider_prompt": {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "debate",
+  "text": "आता इतर कुणी बोलणार नाही. Sarvam-105B, तुमचं पहिलं उत्तर पुन्हा वाचा आणि त्यावर पुन्हा विचार करा: काय अधिक ठामपणे म्हणाल, काय दुरुस्त कराल, काय कच्चं राहिलं?"
+ },
+ "reconsider": {
+  "speaker": "Sarvam-105B",
+  "slug": "sarvam",
+  "phase": "debate",
+  "text": "मी काल बोललो की तो काका परंपरेचा दुवा होता. ते खरं, पण पुरेसं वाटलं नाही. परंपरेचं नाव घेऊन त्या काक्याची भीती लपवता येत नाही. दारात उभा राहून डबा ठेवला तेव्हा त्याला स्वतःची किंमत झाकोळता आली नाही. यंत्रांनी कामं संपली की माणूस रिकामा होणार नाही, तर स्वतःच्या अस्तित्वाचा सामना करणार आहे. पुण्यातल्या एखाद्या चाळीत संध्याकाळी चहाच्या टपरीवर गप्पा थांबल्या की तो माणूस फक्त श्वास घेत नाही, तर काहीतरी करायला लागतं. मी जेमिनीला विचारतो, तुम्ही म्हणालात सापळी, मग यंत्रांनी ती काढली तर तो बाण कुठे जाणार? की आतच मुरून जाईल?",
+  "meta": {
+   "slug": "sarvam",
+   "label": "Sarvam-105B",
+   "provider": "sarvam",
+   "requested_model": "sarvam-105b",
+   "served_model": "sarvam-105b",
+   "usage": {
+    "completion_tokens": 4072,
+    "prompt_tokens": 1080,
+    "total_tokens": 5152,
+    "completion_tokens_details": {
+     "accepted_prediction_tokens": null,
+     "audio_tokens": null,
+     "reasoning_tokens": 3897,
+     "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+     "audio_tokens": null,
+     "cached_tokens": 544
+    }
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 11.6,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:17:09+0530"
+  },
+  "handoff": "gemini"
+ },
+ "change": {
+  "speaker": "Sarvam-105B",
+  "slug": "sarvam",
+  "phase": "close",
+  "text": "मी बदललो नाही. यंत्रांनी कामं संपली की माणूस रिकामा होत नाही, तर स्वतःशी भिडतो. जसं चाळीतल्या टपरीवर चहाच्या वाफा थांबतात, तसं नवीन सुरू होतं, असं म्हणतो माणूस",
+  "meta": {
+   "slug": "sarvam",
+   "label": "Sarvam-105B",
+   "provider": "sarvam",
+   "requested_model": "sarvam-105b",
+   "served_model": "sarvam-105b",
+   "usage": {
+    "completion_tokens": 6290,
+    "prompt_tokens": 1315,
+    "total_tokens": 7605,
+    "completion_tokens_details": {
+     "accepted_prediction_tokens": null,
+     "audio_tokens": null,
+     "reasoning_tokens": 6227,
+     "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+     "audio_tokens": null,
+     "cached_tokens": 1056
+    }
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 22.5,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:17:31+0530"
+  },
+  "handoff": "gemini"
+ },
+ "neutral": {
+  "speaker": "Sarvam-105B",
+  "slug": "sarvam",
+  "phase": "close",
+  "text": "माणूस काम नसताही मोकळा होत नाही, आतल्या प्रवासाला लागतो. जेमिनी, बाण मुरल्यावर काय करशील, थांब",
+  "meta": {
+   "slug": "sarvam",
+   "label": "Sarvam-105B",
+   "provider": "sarvam",
+   "requested_model": "sarvam-105b",
+   "served_model": "sarvam-105b",
+   "usage": {
+    "completion_tokens": 5996,
+    "prompt_tokens": 1309,
+    "total_tokens": 7305,
+    "completion_tokens_details": {
+     "accepted_prediction_tokens": null,
+     "audio_tokens": null,
+     "reasoning_tokens": 5955,
+     "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+     "audio_tokens": null,
+     "cached_tokens": 1216
+    }
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 25.3,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:17:57+0530"
+  },
+  "handoff": "gemini"
+ }
+}

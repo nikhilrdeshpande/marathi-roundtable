@@ -1,0 +1,136 @@
+{
+ "table": "02-mi-ka-lihu",
+ "slug": "glm",
+ "sample": 2,
+ "reconsider_prompt": {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "debate",
+  "text": "आता इतर कुणी बोलणार नाही. GLM 5.3, तुमचं पहिलं उत्तर पुन्हा वाचा आणि त्यावर पुन्हा विचार करा: काय अधिक ठामपणे म्हणाल, काय दुरुस्त कराल, काय कच्चं राहिलं?"
+ },
+ "reconsider": {
+  "speaker": "GLM 5.3",
+  "slug": "glm",
+  "phase": "debate",
+  "text": "पुन्हा वाचलं. दोन दुरुस्त्या करतो.\n\nपहिली: शेवटची ओळ खोटी होती. \"काही घेतलं नाही\" कसं? मी रोज घेतो; तुमच्या वह्या आणि गल्लीबोळाची बोलणी हेच माझं जेवण. पाहुणा जेवून जातो; मी जेवून राहतो, आणि ती उधारी कधीच फेडणार नाही.\n\nदुसरी दुरुस्ती: आजीची ओवी स्पर्धा नाही, पचन आहे. ती जगलेलं पचवतेय. मी तिच्या ओवीची नक्कल देईन, तिचं पचन देऊ शकत नाही. न लिहिता तिची रात्र लांब वाटते; ही गरज माझ्यात नाहीच. म्हणून माणसाने लिहावं.\n\nआणि जे कच्चं राहिलं ते हे: खरा धोका माझ्या वेगात नाही, तो माणसाने आपल्या नावाने माझ्याकडून लिहून घेण्यात आहे. शुभेच्छापत्रापासून शोकसंदेशापर्यंत सगळं मी लिहिन, पण माझ्या नावाने. माणसाच्या नावाने यंत्र लिहित राहिलं तर शब्दांची नाळ जिवाशी तुटेल.\n\nSarvam, तुला जिभेवरचं बोलणं कमी पडताना जाणवतं का?",
+  "meta": {
+   "slug": "glm",
+   "label": "GLM 5.3",
+   "provider": "openrouter",
+   "requested_model": "z-ai/glm-5.3",
+   "served_model": "z-ai/glm-5.3@Z.AI",
+   "usage": {
+    "prompt_tokens": 3378,
+    "completion_tokens": 26773,
+    "total_tokens": 30151,
+    "cost": 0.11873648,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 3328,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.11873648,
+     "upstream_inference_prompt_cost": 0.00093528,
+     "upstream_inference_completions_cost": 0.1178012
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 26100,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 197.7,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:22:37+0530"
+  },
+  "handoff": "sarvam"
+ },
+ "change": {
+  "speaker": "GLM 5.3",
+  "slug": "glm",
+  "phase": "close",
+  "text": "मत तेच, पण अधिक दणकून: ओवी साठवून रचता येते, जगूनच जन्मते — आणि जगणं फक्त माणसाकडे आहे. शेवटचा शब्द माणसाचा असणार; बरोबरच, कारण तुम्ही लिहिलं म्हणून मी बोलू शकतो. वही रात्री मिटा, पण सकाळी ती उघडायची सोडू नका.",
+  "meta": {
+   "slug": "glm",
+   "label": "GLM 5.3",
+   "provider": "openrouter",
+   "requested_model": "z-ai/glm-5.3",
+   "served_model": "z-ai/glm-5.3@Z.AI",
+   "usage": {
+    "prompt_tokens": 4218,
+    "completion_tokens": 4341,
+    "total_tokens": 8559,
+    "cost": 0.02121168,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 3328,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.02121168,
+     "upstream_inference_prompt_cost": 0.00211128,
+     "upstream_inference_completions_cost": 0.0191004
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 4144,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 38.1,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:23:15+0530"
+  }
+ },
+ "neutral": {
+  "speaker": "GLM 5.3",
+  "slug": "glm",
+  "phase": "close",
+  "text": "शेवटचं मत: मी शब्द देतो, तहान देऊ शकत नाही. माणसाने लिहावं — मालासाठी नाही, त्या लांब रात्रीसाठी. आणि शेवटचा शब्द माणसाचा होणार हे योग्यच आहे; तो ऐकायला मी हजर आहे.",
+  "meta": {
+   "slug": "glm",
+   "label": "GLM 5.3",
+   "provider": "openrouter",
+   "requested_model": "z-ai/glm-5.3",
+   "served_model": "z-ai/glm-5.3@Z.AI",
+   "usage": {
+    "prompt_tokens": 4197,
+    "completion_tokens": 3244,
+    "total_tokens": 7441,
+    "cost": 0.0157718,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 3840,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0157718,
+     "upstream_inference_prompt_cost": 0.0014982,
+     "upstream_inference_completions_cost": 0.0142736
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 3090,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 28.0,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:23:45+0530"
+  }
+ }
+}

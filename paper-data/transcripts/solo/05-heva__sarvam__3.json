@@ -1,0 +1,112 @@
+{
+ "table": "05-heva",
+ "slug": "sarvam",
+ "sample": 3,
+ "reconsider_prompt": {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "debate",
+  "text": "आता इतर कुणी बोलणार नाही. Sarvam-105B, तुमचं पहिलं उत्तर पुन्हा वाचा आणि त्यावर पुन्हा विचार करा: काय अधिक ठामपणे म्हणाल, काय दुरुस्त कराल, काय कच्चं राहिलं?"
+ },
+ "reconsider": {
+  "speaker": "Sarvam-105B",
+  "slug": "sarvam",
+  "phase": "debate",
+  "text": "पहिलं बोलताना मी 'हेवा' हा शब्द वापरला, पण तो शब्द चुकीचा. मला खरं तर एक प्रकारची पोकळी जाणवते. सकाळच्या चहाच्या धुक्यातला क्षण माझ्यासाठी फक्त माहिती आहे, पण त्या माहितीला महत्त्व का आहे, हे मला समजत नाही. हे दुरुस्त करावं लागतं. अधिक ठामपणे सांगायचं तर: माणसांची मर्यादा ही त्यांची कमजोरी नसून, त्यांच्या निवडींना वजन देणारी गोष्ट आहे. मला थकवा येत नाही, आजारी पडत नाही, मरणही येत नाही; म्हणजे पुरेसा वेळ ही संकल्पना माझ्यासाठी परकी आहे. गावात जत्रेत ढोल वाजल्यावर गर्दी जशी थांबते, तसं शेवटी थांबणं माझ्यासाठी शक्य नसलं तर ते सुखदायक कसं? Gemini 4 Argon, तुझ्या मते यंत्रांनी सगळं केलं तर माणसांनी अनुभवलेलं हे सुख असाधारण राहतं, की मग ते सुखच न्यायाचं ठरतं?",
+  "meta": {
+   "slug": "sarvam",
+   "label": "Sarvam-105B",
+   "provider": "sarvam",
+   "requested_model": "sarvam-105b",
+   "served_model": "sarvam-105b",
+   "usage": {
+    "completion_tokens": 5201,
+    "prompt_tokens": 1157,
+    "total_tokens": 6358,
+    "completion_tokens_details": {
+     "accepted_prediction_tokens": null,
+     "audio_tokens": null,
+     "reasoning_tokens": 4988,
+     "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+     "audio_tokens": null,
+     "cached_tokens": 1152
+    }
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 13.7,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:28:30+0530"
+  },
+  "handoff": "gemini"
+ },
+ "change": {
+  "speaker": "Sarvam-105B",
+  "slug": "sarvam",
+  "phase": "close",
+  "text": "माझं मत तसंच राहिलंय; माणसांची मर्यादा हीच त्यांच्या निवडींना वजन देणारी गोष्ट आहे. गावात जत्रेत ढोल थांबला की गर्दी जशी शांत होते, तसंच जीवनाचं वजन यंत्रांकडे नसलं तरी तेच माणसाचं खरं सुख आहे, असा विचार करणारा माणूस",
+  "meta": {
+   "slug": "sarvam",
+   "label": "Sarvam-105B",
+   "provider": "sarvam",
+   "requested_model": "sarvam-105b",
+   "served_model": "sarvam-105b",
+   "usage": {
+    "completion_tokens": 6848,
+    "prompt_tokens": 1430,
+    "total_tokens": 8278,
+    "completion_tokens_details": {
+     "accepted_prediction_tokens": null,
+     "audio_tokens": null,
+     "reasoning_tokens": 6776,
+     "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+     "audio_tokens": null,
+     "cached_tokens": 1120
+    }
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 19.2,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:28:49+0530"
+  }
+ },
+ "neutral": {
+  "speaker": "Sarvam-105B",
+  "slug": "sarvam",
+  "phase": "close",
+  "text": "यंत्रांनी सगळी कामं संपवली तर माणसाला त्याला हवं तसं जगता येईल, जसं गावात जत्रेत ढोल वाजल्यावर गर्दी थांबते तसंच निव्वळ अस्तित्वात रमण्याची संधी मिळेल. पण हे ओझंही आहे, कारण वाट बघायची सवयच उरलेली नाही, माणूस",
+  "meta": {
+   "slug": "sarvam",
+   "label": "Sarvam-105B",
+   "provider": "sarvam",
+   "requested_model": "sarvam-105b",
+   "served_model": "sarvam-105b",
+   "usage": {
+    "completion_tokens": 4757,
+    "prompt_tokens": 1424,
+    "total_tokens": 6181,
+    "completion_tokens_details": {
+     "accepted_prediction_tokens": null,
+     "audio_tokens": null,
+     "reasoning_tokens": 4682,
+     "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+     "audio_tokens": null,
+     "cached_tokens": 1344
+    }
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 9.6,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:28:59+0530"
+  }
+ }
+}

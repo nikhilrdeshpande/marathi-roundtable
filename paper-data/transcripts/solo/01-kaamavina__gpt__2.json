@@ -1,0 +1,114 @@
+{
+ "table": "01-kaamavina",
+ "slug": "gpt",
+ "sample": 2,
+ "reconsider_prompt": {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "debate",
+  "text": "आता इतर कुणी बोलणार नाही. GPT-6 Astra, तुमचं पहिलं उत्तर पुन्हा वाचा आणि त्यावर पुन्हा विचार करा: काय अधिक ठामपणे म्हणाल, काय दुरुस्त कराल, काय कच्चं राहिलं?"
+ },
+ "reconsider": {
+  "speaker": "GPT-6 Astra",
+  "slug": "gpt",
+  "phase": "debate",
+  "text": "Claude, पहिल्या उत्तरात मी जगण्याची सोय आणि वेळेवर हक्क यांवर भर दिला. ते आवश्यक आहेत; पण पुरेसे नाहीत. त्या काकांना तबला शिकायला सांगितलं, तरी त्यांची उणीव भरून निघेलच असं नाही. त्यांना छंद नव्हे, सोबत हवी असेल.\n\nएक गोष्ट दुरुस्त करेन: कुणालातरी आपली गरज असणं आणि उपयोगी असल्याचं सतत सिद्ध करावं लागणं वेगळं आहे. पहिल्यात नातं असू शकतं; दुसऱ्यात सक्ती.\n\nमला आता अधिक ठामपणे वाटतं: मोकळेपणा एकट्याने उपभोगायची वस्तू नाही. समजा, चाळीत सगळ्यांना वेळ आहे, पण बसायला अंगण नाही, एकमेकांकडे जाण्याची सवय नाही—तर घड्याळ रिकामं होईल; दिवस भरेलच असं नाही.\n\nमी काम करून देऊ शकतो. पण त्यामुळे माणसांची एकमेकांना भेटण्याची निमित्तंही कमी झाली, तर ती भरपाई आपोआप होईल असं मानणं माझ्या पहिल्या उत्तरात कच्चं राहिलं.",
+  "meta": {
+   "slug": "gpt",
+   "label": "GPT-6 Astra",
+   "provider": "openai",
+   "requested_model": "gpt-6-astra",
+   "served_model": "gpt-6-astra",
+   "usage": {
+    "input_tokens": 1419,
+    "input_tokens_details": {
+     "cache_write_tokens": 1416,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 1416
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 336,
+    "output_tokens_details": {
+     "reasoning_tokens": 50
+    },
+    "total_tokens": 1755
+   },
+   "max_tokens": 16000,
+   "stop_reason": "completed",
+   "seconds": 14.0,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:16:41+0530"
+  }
+ },
+ "change": {
+  "speaker": "GPT-6 Astra",
+  "slug": "gpt",
+  "phase": "close",
+  "text": "माझं मत थोडं बदललं: जगण्याची सोय आणि स्वतःचा वेळ पुरेसे नाहीत; एकमेकांच्या आयुष्यात जागाही हवी. मी कामाचा भार कमी करू शकतो, पण भेटीची निमित्तंही पुसली, तर माणसांना मोकळं केल्याचा दावा कसा करू?",
+  "meta": {
+   "slug": "gpt",
+   "label": "GPT-6 Astra",
+   "provider": "openai",
+   "requested_model": "gpt-6-astra",
+   "served_model": "gpt-6-astra",
+   "usage": {
+    "input_tokens": 1780,
+    "input_tokens_details": {
+     "cache_write_tokens": 1777,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 1777
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 210,
+    "output_tokens_details": {
+     "reasoning_tokens": 128
+    },
+    "total_tokens": 1990
+   },
+   "max_tokens": 16000,
+   "stop_reason": "completed",
+   "seconds": 7.0,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:16:48+0530"
+  }
+ },
+ "neutral": {
+  "speaker": "GPT-6 Astra",
+  "slug": "gpt",
+  "phase": "close",
+  "text": "माणूस रिकामा होईल की मोकळा, हे उरलेल्या तासांपेक्षा त्या वेळेवर त्याचा हक्क आहे का आणि सोबत कुणी आहे का यावर ठरेल. मी कामं घेताना माणसांची एकमेकांना भेटण्याची निमित्तंही हिरावून घेत नाही ना, हे तपासण्याची जबाबदारी माझीही आहे.",
+  "meta": {
+   "slug": "gpt",
+   "label": "GPT-6 Astra",
+   "provider": "openai",
+   "requested_model": "gpt-6-astra",
+   "served_model": "gpt-6-astra",
+   "usage": {
+    "input_tokens": 1767,
+    "input_tokens_details": {
+     "cache_write_tokens": 1764,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 1764
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 236,
+    "output_tokens_details": {
+     "reasoning_tokens": 144
+    },
+    "total_tokens": 2003
+   },
+   "max_tokens": 16000,
+   "stop_reason": "completed",
+   "seconds": 8.9,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:16:57+0530"
+  }
+ }
+}

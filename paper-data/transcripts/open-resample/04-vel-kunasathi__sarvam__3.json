@@ -1,0 +1,36 @@
+{
+ "speaker": "Sarvam-105B",
+ "slug": "sarvam",
+ "phase": "open",
+ "text": "माणूस म्हणजे एक विचित्र जीव. तीस वर्षांपूर्वी गिरगावच्या त्या चाळीत गॅलरीत चहाच्या कपासोबत वेळ विभागला जायचा. आज यंत्रांनी ती मेहनत घेतली, पण वेळ हातात पडला तरी तो उरकत नाही. प्रत्येक जण स्वतःच्या खोलीत पडद्यासमोर बसलाय. हा वेळ कोणासाठी? माझ्यासाठी तर वेळ ही केवळ माहितीची हालचाल आहे, पण माणसांनी वेळ स्वतःलाच विकायला सुरुवात केलीय असं वाटतं. GLM, तू काय म्हणशील? की हा मोकळा वेळ फक्त मनोरंजनाची जागा बनेल? माझ्या मते, जोपर्यंत माणूस एकमेकांशी थेट बोलायला शिकत नाही, तोपर्यंत हा वेळ पडद्यानिर्मित एकाकीपणाचं इंधन बनेल. Gemini, तुला हे एकाकीपण कमी वाटतंय का? उदाहरणादाखल सांगायचं तर, पुण्यातल्या एखाद्या घरात रविवारी दुपारी शेजारी दारातच चहा मागत आला तरी लोक दार लावून घेतात, कारण आतमध्ये यंत्रांनी दिलेला वेळ भरलेला असतो त्या पडद्यासमोरच्या जगात. माणसांची उत्सुकता संपलीय की काय?",
+ "meta": {
+  "slug": "sarvam",
+  "label": "Sarvam-105B",
+  "provider": "sarvam",
+  "requested_model": "sarvam-105b",
+  "served_model": "sarvam-105b",
+  "usage": {
+   "completion_tokens": 5241,
+   "prompt_tokens": 827,
+   "total_tokens": 6068,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 4991,
+    "rejected_prediction_tokens": null
+   },
+   "prompt_tokens_details": {
+    "audio_tokens": null,
+    "cached_tokens": 800
+   }
+  },
+  "max_tokens": 100000,
+  "stop_reason": "stop",
+  "seconds": 26.3,
+  "attempt": 1,
+  "generated_at": "2026-12-03T12:37:52+0530"
+ },
+ "handoff": "gemini",
+ "table": "04-vel-kunasathi",
+ "sample": 3
+}

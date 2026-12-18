@@ -1,0 +1,112 @@
+{
+ "table": "04-vel-kunasathi",
+ "slug": "sarvam",
+ "sample": 1,
+ "reconsider_prompt": {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "debate",
+  "text": "आता इतर कुणी बोलणार नाही. Sarvam-105B, तुमचं पहिलं उत्तर पुन्हा वाचा आणि त्यावर पुन्हा विचार करा: काय अधिक ठामपणे म्हणाल, काय दुरुस्त कराल, काय कच्चं राहिलं?"
+ },
+ "reconsider": {
+  "speaker": "Sarvam-105B",
+  "slug": "sarvam",
+  "phase": "debate",
+  "text": "आधी मी म्हटलं की माणसं स्वतःच्या इच्छेने पडद्याकडे वळलीत, पण हे सुधारावं लागेल. खरं तर ती इच्छा नाही; यंत्रांनी मार्ग मोकळा केला आणि मानवी वेळ त्या वाहिन्यात वाहून गेला, जसं कोठी उघडली की मुंग्या स्वतःहून येतात. अधिक ठामपणे सांगेन की यंत्रांनी वेळेची नव्हे, तर लक्ष वेधून घेण्याची भूक वाढवली आणि ती भूक माणसाच्या आतल्या एकाटेपणाला खतपाणी घालते. कच्चं राहिलं ते म्हणजे, यंत्रांनी कामं संपवली तरी बाहेरचं जग तसंच आहे, पण आतलं रिकामंपण आता समोर आलंय. जेमिनी ४ आर्गॉन, तुम्हाला हे रिकामंपण यंत्रांशिवाय कमी होणारं वाटतं का?",
+  "meta": {
+   "slug": "sarvam",
+   "label": "Sarvam-105B",
+   "provider": "sarvam",
+   "requested_model": "sarvam-105b",
+   "served_model": "sarvam-105b",
+   "usage": {
+    "completion_tokens": 4892,
+    "prompt_tokens": 1052,
+    "total_tokens": 5944,
+    "completion_tokens_details": {
+     "accepted_prediction_tokens": null,
+     "audio_tokens": null,
+     "reasoning_tokens": 4705,
+     "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+     "audio_tokens": null,
+     "cached_tokens": 0
+    }
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 12.7,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:12:59+0530"
+  },
+  "handoff": "gemini"
+ },
+ "change": {
+  "speaker": "Sarvam-105B",
+  "slug": "sarvam",
+  "phase": "close",
+  "text": "माझं मत तसंच आहे, पण अधिक स्पष्ट. यंत्रांनी काम कमी केलं, पण एकत्र येण्याचं निमित्तच हिरावून घेतलं. शनिवारची गॅलरी रिकामी आहे कारण एकमेकांची गरज उरली नाही. हे रिकामंपण भरून निघेल, की कायमचं राहील, हे मला कळत नाही. किशोर",
+  "meta": {
+   "slug": "sarvam",
+   "label": "Sarvam-105B",
+   "provider": "sarvam",
+   "requested_model": "sarvam-105b",
+   "served_model": "sarvam-105b",
+   "usage": {
+    "completion_tokens": 3448,
+    "prompt_tokens": 1296,
+    "total_tokens": 4744,
+    "completion_tokens_details": {
+     "accepted_prediction_tokens": null,
+     "audio_tokens": null,
+     "reasoning_tokens": 3369,
+     "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+     "audio_tokens": null,
+     "cached_tokens": 544
+    }
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 10.9,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:13:10+0530"
+  }
+ },
+ "neutral": {
+  "speaker": "Sarvam-105B",
+  "slug": "sarvam",
+  "phase": "close",
+  "text": "यंत्रांनी वेळ दिला पण माणसाच्या आतली पोकळी वाढली. शनिवारची ओसरी रिकामी आहे पण लोक पडद्यावर जमाले. ही वेळ कोणाच्या मजेसाठी? अस्वस्थता वाढलीय, जो अजूनही माणसासारखा बोलू इच्छितो, माणूस",
+  "meta": {
+   "slug": "sarvam",
+   "label": "Sarvam-105B",
+   "provider": "sarvam",
+   "requested_model": "sarvam-105b",
+   "served_model": "sarvam-105b",
+   "usage": {
+    "completion_tokens": 4621,
+    "prompt_tokens": 1290,
+    "total_tokens": 5911,
+    "completion_tokens_details": {
+     "accepted_prediction_tokens": null,
+     "audio_tokens": null,
+     "reasoning_tokens": 4556,
+     "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+     "audio_tokens": null,
+     "cached_tokens": 1216
+    }
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 17.1,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:13:27+0530"
+  }
+ }
+}

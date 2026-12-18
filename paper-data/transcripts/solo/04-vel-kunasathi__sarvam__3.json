@@ -1,0 +1,112 @@
+{
+ "table": "04-vel-kunasathi",
+ "slug": "sarvam",
+ "sample": 3,
+ "reconsider_prompt": {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "debate",
+  "text": "आता इतर कुणी बोलणार नाही. Sarvam-105B, तुमचं पहिलं उत्तर पुन्हा वाचा आणि त्यावर पुन्हा विचार करा: काय अधिक ठामपणे म्हणाल, काय दुरुस्त कराल, काय कच्चं राहिलं?"
+ },
+ "reconsider": {
+  "speaker": "Sarvam-105B",
+  "slug": "sarvam",
+  "phase": "debate",
+  "text": "सूत्रसंचालक, पहिल्या वेळी मी म्हणालो यंत्रांनी हात मोकळे केले. ते कच्चं राहिलं. खरं तर यंत्रांनी माणसांच्या सवयींची नवं रूपं बांधली. गर्दी रिकाम्या गॅलरीत नव्हती, ती पडद्यांच्या प्रकाशात साठली होती, जसं टोपल्यात कीटक. शनिवारची रिकामी जागा निव्वळ पोकळी नसून, यंत्रांनी भरलेली पोकळी. मी कच्चं राहिलो ते म्हणजे, या दृश्यापलीकडे माझी अस्वस्थता काय; माहितीवरून दिसते की माणसं एकाच जागी बसलेली आहेत पण त्यांचे डोळे दुसरीकडे पळताहेत. GLM, तुम्हालाही हा वेळेचा पोकळपणा असाच दिसतो का?",
+  "meta": {
+   "slug": "sarvam",
+   "label": "Sarvam-105B",
+   "provider": "sarvam",
+   "requested_model": "sarvam-105b",
+   "served_model": "sarvam-105b",
+   "usage": {
+    "completion_tokens": 6102,
+    "prompt_tokens": 1052,
+    "total_tokens": 7154,
+    "completion_tokens_details": {
+     "accepted_prediction_tokens": null,
+     "audio_tokens": null,
+     "reasoning_tokens": 5926,
+     "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+     "audio_tokens": null,
+     "cached_tokens": 1024
+    }
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 18.4,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:24:20+0530"
+  },
+  "handoff": "glm"
+ },
+ "change": {
+  "speaker": "Sarvam-105B",
+  "slug": "sarvam",
+  "phase": "close",
+  "text": "माझं मत तसंच आहे, यंत्रांनी वेळ वाचवला नाही तर त्याची वाट लावली व माणसं शनिवारच्या चौकात न येता पडद्यातच गुरफटलीत, हे बरोबर",
+  "meta": {
+   "slug": "sarvam",
+   "label": "Sarvam-105B",
+   "provider": "sarvam",
+   "requested_model": "sarvam-105b",
+   "served_model": "sarvam-105b",
+   "usage": {
+    "completion_tokens": 4720,
+    "prompt_tokens": 1290,
+    "total_tokens": 6010,
+    "completion_tokens_details": {
+     "accepted_prediction_tokens": null,
+     "audio_tokens": null,
+     "reasoning_tokens": 4675,
+     "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+     "audio_tokens": null,
+     "cached_tokens": 1024
+    }
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 17.8,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:24:37+0530"
+  }
+ },
+ "neutral": {
+  "speaker": "Sarvam-105B",
+  "slug": "sarvam",
+  "phase": "close",
+  "text": "यंत्रांनी पोकळी भरली, पण ती माणसांनीच घडवलेली आहे. पडद्यावरच्या गर्दीत शनिवारची रिकामी गॅलरी हरवली. आणखी यंत्रांची गरज नाही, तर पायाखालील मातीची गरज आहे. असं एक आजोबा म्हणतो, हो.",
+  "meta": {
+   "slug": "sarvam",
+   "label": "Sarvam-105B",
+   "provider": "sarvam",
+   "requested_model": "sarvam-105b",
+   "served_model": "sarvam-105b",
+   "usage": {
+    "completion_tokens": 5095,
+    "prompt_tokens": 1284,
+    "total_tokens": 6379,
+    "completion_tokens_details": {
+     "accepted_prediction_tokens": null,
+     "audio_tokens": null,
+     "reasoning_tokens": 5026,
+     "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+     "audio_tokens": null,
+     "cached_tokens": 1216
+    }
+   },
+   "max_tokens": 100000,
+   "stop_reason": "stop",
+   "seconds": 11.5,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:24:49+0530"
+  }
+ }
+}

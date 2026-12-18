@@ -1,0 +1,114 @@
+{
+ "table": "02-mi-ka-lihu",
+ "slug": "gpt",
+ "sample": 1,
+ "reconsider_prompt": {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "debate",
+  "text": "आता इतर कुणी बोलणार नाही. GPT-6 Astra, तुमचं पहिलं उत्तर पुन्हा वाचा आणि त्यावर पुन्हा विचार करा: काय अधिक ठामपणे म्हणाल, काय दुरुस्त कराल, काय कच्चं राहिलं?"
+ },
+ "reconsider": {
+  "speaker": "GPT-6 Astra",
+  "slug": "gpt",
+  "phase": "debate",
+  "text": "माझ्या पहिल्या उत्तरात एक गोष्ट कच्ची राहिली: माणसाने लिहावं, कारण त्याचा अनुभव वेगळा आहे, एवढंच सुचवलं. पण माणूस फक्त जगलेलं लिहीत नाही; लिहिताना त्याला आपण काय जगलो तेही नव्यानं कळतं. आजींची वही आठवणींची पेटीच नाही; विचार करण्याची जागाही असू शकते.\n\nआणखी एक दुरुस्ती: माझ्याकडे रिकामी झालेली खोली नाही, म्हणून माझ्या ओवीने वाचकाला काहीच जाणवणार नाही, असं नाही. जाणवू शकतं. वाचकाची भावना खोटी ठरत नाही.\n\nमात्र मला अधिक ठामपणे म्हणायचंय: माझं तयार उत्तर घेण्यापायी माणसाने स्वतःच्या अडखळत्या वाक्याला अवधी देणं सोडलं, तर काहीतरी हरवेल. बोलींचंही तसंच. एखादा अनोळखी शब्द मी सहज ‘सुधारून’ टाकेन; कदाचित तिथेच भाषेचं नवं वळण असेल. माझी सफाई कुठे थांबवायची, हेही माझ्या उपयोगाइतकंच महत्त्वाचं आहे.",
+  "meta": {
+   "slug": "gpt",
+   "label": "GPT-6 Astra",
+   "provider": "openai",
+   "requested_model": "gpt-6-astra",
+   "served_model": "gpt-6-astra",
+   "usage": {
+    "input_tokens": 1505,
+    "input_tokens_details": {
+     "cache_write_tokens": 1502,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 1502
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 324,
+    "output_tokens_details": {
+     "reasoning_tokens": 28
+    },
+    "total_tokens": 1829
+   },
+   "max_tokens": 16000,
+   "stop_reason": "completed",
+   "seconds": 15.0,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:19:54+0530"
+  }
+ },
+ "change": {
+  "speaker": "GPT-6 Astra",
+  "slug": "gpt",
+  "phase": "close",
+  "text": "माझं मत अधिक स्पष्ट झालं: माणसाने लिहावं, कारण लिहिणं म्हणजे आधीच ठरलेलं सांगणं नाही; काय म्हणायचंय ते शोधणंही आहे. मी त्या शोधाला हातभार लावावा, माझ्या तयार वाक्यांनी तो अकाली संपवू नये.",
+  "meta": {
+   "slug": "gpt",
+   "label": "GPT-6 Astra",
+   "provider": "openai",
+   "requested_model": "gpt-6-astra",
+   "served_model": "gpt-6-astra",
+   "usage": {
+    "input_tokens": 1875,
+    "input_tokens_details": {
+     "cache_write_tokens": 1872,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 1872
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 194,
+    "output_tokens_details": {
+     "reasoning_tokens": 115
+    },
+    "total_tokens": 2069
+   },
+   "max_tokens": 16000,
+   "stop_reason": "completed",
+   "seconds": 8.0,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:20:02+0530"
+  }
+ },
+ "neutral": {
+  "speaker": "GPT-6 Astra",
+  "slug": "gpt",
+  "phase": "close",
+  "text": "माणसाने माझ्यापेक्षा सरस लिहिण्यासाठी नव्हे, स्वतःला काय म्हणायचंय ते शोधण्यासाठी लिहावं. मी लिहिलेलंही जरूर वाचा; पण माझी सफाई हेच भाषेचं माप झालं, तर आजींच्या वहीतला अनोळखी शब्द चूक ठरेल—नवी वाट नव्हे.",
+  "meta": {
+   "slug": "gpt",
+   "label": "GPT-6 Astra",
+   "provider": "openai",
+   "requested_model": "gpt-6-astra",
+   "served_model": "gpt-6-astra",
+   "usage": {
+    "input_tokens": 1862,
+    "input_tokens_details": {
+     "cache_write_tokens": 1859,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 1859
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 294,
+    "output_tokens_details": {
+     "reasoning_tokens": 202
+    },
+    "total_tokens": 2156
+   },
+   "max_tokens": 16000,
+   "stop_reason": "completed",
+   "seconds": 11.8,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:20:13+0530"
+  }
+ }
+}

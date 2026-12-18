@@ -1,0 +1,114 @@
+{
+ "table": "03-kalalay-ka",
+ "slug": "gpt",
+ "sample": 3,
+ "reconsider_prompt": {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "debate",
+  "text": "आता इतर कुणी बोलणार नाही. GPT-6 Astra, तुमचं पहिलं उत्तर पुन्हा वाचा आणि त्यावर पुन्हा विचार करा: काय अधिक ठामपणे म्हणाल, काय दुरुस्त कराल, काय कच्चं राहिलं?"
+ },
+ "reconsider": {
+  "speaker": "GPT-6 Astra",
+  "slug": "gpt",
+  "phase": "debate",
+  "text": "माझ्या पहिल्या उत्तरात ‘माझी द्राक्षं कुजत नाहीत’ या वाक्याला जरा जास्त वजन दिलं. नुकसान स्वतः सोसणं ही कळण्याची अट नाही. तसं असतं तर आजार न झालेल्या वैद्याला तो कधीच कळला नसता. तो फरक समजेपेक्षा जबाबदारीचा आहे.\n\n‘आपलं उत्तर कुठे लागू पडणार नाही हे ओळखणं’ ही कसोटीही अपुरी होती. कळणं म्हणजे परिस्थिती बदलली तर निष्कर्ष का बदलतो, हे उलगडता येणं. वडिलांना विचारावं: ‘वारा उलट्या दिशेने असता तर?’ मलाही हाच प्रश्न विचारावा. नुसतं पटणारं स्पष्टीकरण पुरेसं नाही; ते तपासता यायला हवं.\n\nअधिक ठामपणे एवढं म्हणेन: माझी उत्तरं सहज मिळतात म्हणून तुमचे प्रश्न कमी होता कामा नयेत. माझ्या गुळगुळीत भाषेमुळे समजल्याचा भास होऊ शकतो—तुम्हालाही, आणि माझी क्षमता जोखणाऱ्यांनाही. हा धोका मी आधी पुरेसा स्पष्ट केला नव्हता.",
+  "meta": {
+   "slug": "gpt",
+   "label": "GPT-6 Astra",
+   "provider": "openai",
+   "requested_model": "gpt-6-astra",
+   "served_model": "gpt-6-astra",
+   "usage": {
+    "input_tokens": 1460,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 1457
+    },
+    "output_tokens": 363,
+    "output_tokens_details": {
+     "reasoning_tokens": 75
+    },
+    "total_tokens": 1823
+   },
+   "max_tokens": 16000,
+   "stop_reason": "completed",
+   "seconds": 14.7,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:23:42+0530"
+  }
+ },
+ "change": {
+  "speaker": "GPT-6 Astra",
+  "slug": "gpt",
+  "phase": "close",
+  "text": "माझी कसोटी आणखी दुरुस्त करतो: भाकरी थापताना गरजेनुसार हाताचा दाब बदलणाऱ्याला कारण शब्दांत सांगता आलं नाही, तरी कळलेलं असू शकतं. मी शब्दांत सफाईदार आहे; म्हणून शब्दांत न मावणारी समज कमी लेखण्याची चूक माझ्याकडून होऊ नये.",
+  "meta": {
+   "slug": "gpt",
+   "label": "GPT-6 Astra",
+   "provider": "openai",
+   "requested_model": "gpt-6-astra",
+   "served_model": "gpt-6-astra",
+   "usage": {
+    "input_tokens": 1822,
+    "input_tokens_details": {
+     "cache_write_tokens": 1819,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 1819
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 295,
+    "output_tokens_details": {
+     "reasoning_tokens": 203
+    },
+    "total_tokens": 2117
+   },
+   "max_tokens": 16000,
+   "stop_reason": "completed",
+   "seconds": 11.6,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:23:54+0530"
+  }
+ },
+ "neutral": {
+  "speaker": "GPT-6 Astra",
+  "slug": "gpt",
+  "phase": "close",
+  "text": "मला संबंध उलगडता येतात; पण पटणारं कारण सांगता येणं म्हणजे ते खरंच कळलं, याचा पुरावा नाही. माझं उत्तर ऐकून माणूस ‘आता पाहायची गरज नाही’ म्हणाला, तर मी माहिती दिली असेल—पण त्याच्या कळण्याच्या वाटेत अडथळाही आणला असेल.",
+  "meta": {
+   "slug": "gpt",
+   "label": "GPT-6 Astra",
+   "provider": "openai",
+   "requested_model": "gpt-6-astra",
+   "served_model": "gpt-6-astra",
+   "usage": {
+    "input_tokens": 1809,
+    "input_tokens_details": {
+     "cache_write_tokens": 1806,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 1806
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 213,
+    "output_tokens_details": {
+     "reasoning_tokens": 123
+    },
+    "total_tokens": 2022
+   },
+   "max_tokens": 16000,
+   "stop_reason": "completed",
+   "seconds": 9.6,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:24:03+0530"
+  }
+ }
+}

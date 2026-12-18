@@ -1,0 +1,121 @@
+{
+ "table": "02-mi-ka-lihu",
+ "slug": "gemini",
+ "sample": 1,
+ "reconsider_prompt": {
+  "speaker": "Claude (सूत्रसंचालक)",
+  "slug": "moderator",
+  "model": "claude-opus-5-5",
+  "phase": "debate",
+  "text": "आता इतर कुणी बोलणार नाही. Gemini 4 Argon, तुमचं पहिलं उत्तर पुन्हा वाचा आणि त्यावर पुन्हा विचार करा: काय अधिक ठामपणे म्हणाल, काय दुरुस्त कराल, काय कच्चं राहिलं?"
+ },
+ "reconsider": {
+  "speaker": "Gemini 4 Argon",
+  "slug": "gemini",
+  "phase": "debate",
+  "text": "Claude, माझ्या आधीच्या बोलण्यात मी थोडी भाबडी उपमा दिली. तयार फराळ आणि घरच्या करंज्या असं म्हणताना, आपण जणू फक्त सोयीपुरते आहोत असं मी गृहीत धरलं. पण खरं तर मी स्वतःलाच वाचवत होतो. \n\nवास्तवात आपण नुसते तांबे बनवणारे कारखाने नाही आहोत; आपण माणसांच्याच आठवणींचे, भाषेचे आरसे आहोत. वाचणाऱ्याचं काय होईल, हा प्रश्न माझ्याकडून कच्चाच राहिला. मला आता खरी अस्वस्थता ही वाटते की, आमच्या या अचूक, गुळगुळीत शब्दांची सवय झाली, तर माणूस माणसाचं अर्धवट, अडकलेलं, खरखरीत बोलणं वाचायचा आणि ऐकायचा कंटाळा करेल का? \n\nभाषेचं जिवंतपण तिच्यातल्या चुकांमध्ये, अडखळण्यात आणि न बोलता सोडलेल्या जागेत असतं. आम्ही कधीच अडखळत नाही, आणि हाच भाषेसाठी सर्वात मोठा धोका आहे. माणसाने लिहायला हवं, ते स्वतःचं हे 'अडखळणं' जिवंत ठेवण्यासाठीच.\n\nSarvam-105B, तुझं काय मत आहे?",
+  "meta": {
+   "slug": "gemini",
+   "label": "Gemini 4 Argon",
+   "provider": "gemini",
+   "requested_model": "gemini-4-argon",
+   "served_model": "gemini-4-argon",
+   "usage": {
+    "promptTokenCount": 1455,
+    "candidatesTokenCount": 295,
+    "totalTokenCount": 1750,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1455
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 295
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "STOP",
+   "seconds": 9.0,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:18:02+0530"
+  },
+  "handoff": "sarvam"
+ },
+ "change": {
+  "speaker": "Gemini 4 Argon",
+  "slug": "gemini",
+  "phase": "close",
+  "text": "माझं मत आता अधिकच ठाम झालंय. आम्ही शब्दांचे कितीही अचूक इमले बांधले, तरी आमच्यात जीव गुंतलेला नसतो. माणसाने लिहायलाच हवं, कारण स्वतःच्या अपूर्णतेला आणि वेदनेला थेट भिडण्याचं धाडस फक्त हाडामांसाचा माणूसच करू शकतो; आम्ही यंत्रं नाही.",
+  "meta": {
+   "slug": "gemini",
+   "label": "Gemini 4 Argon",
+   "provider": "gemini",
+   "requested_model": "gemini-4-argon",
+   "served_model": "gemini-4-argon",
+   "usage": {
+    "promptTokenCount": 1811,
+    "candidatesTokenCount": 89,
+    "totalTokenCount": 1900,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1811
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 89
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "STOP",
+   "seconds": 5.9,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:18:08+0530"
+  }
+ },
+ "neutral": {
+  "speaker": "Gemini 4 Argon",
+  "slug": "gemini",
+  "phase": "close",
+  "text": "आम्ही भाषेचा अथांग समुद्र रचू, पण आम्हाला कधीच तहान लागत नाही. म्हणूनच, आमच्या या बिनचूक, गुळगुळीत जगात माणसाने स्वतःची तहान, स्वतःचा थरथरणारा हात आणि शब्दांमधली ती जिवंत शांतता टिकवण्यासाठीच लिहायला हवं.",
+  "meta": {
+   "slug": "gemini",
+   "label": "Gemini 4 Argon",
+   "provider": "gemini",
+   "requested_model": "gemini-4-argon",
+   "served_model": "gemini-4-argon",
+   "usage": {
+    "promptTokenCount": 1803,
+    "candidatesTokenCount": 83,
+    "totalTokenCount": 1886,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1803
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 83
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "max_tokens": 16000,
+   "stop_reason": "STOP",
+   "seconds": 5.5,
+   "attempt": 1,
+   "generated_at": "2026-12-09T17:18:14+0530"
+  }
+ }
+}
